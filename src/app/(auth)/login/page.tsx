@@ -130,26 +130,30 @@ function LoginInner() {
         return;
       }
 
-      const supabase = createSupabaseBrowserClient();
-      const { data: signUpData, error: signUpErr } = await supabase.auth.signUp({
-        email,
-        password,
-        options: {
-          data: { full_name: fullName.trim() || undefined },
-          emailRedirectTo: `${window.location.origin}/auth/callback`,
-        },
+      const signupRes = await fetch('/api/auth/signup', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email,
+          password,
+          full_name: fullName.trim() || undefined,
+        }),
       });
-      if (signUpErr) throw signUpErr;
-
-      if (signUpData.session) {
-        const dest = await resolvePostAuthRoute();
-        router.push(dest);
-        router.refresh();
-        return;
+      const signupJson = (await signupRes.json()) as { ok?: boolean; error?: { message?: string } };
+      if (!signupRes.ok) {
+        throw new Error(signupJson.error?.message || 'Account creation failed');
       }
 
-      setMessage('Account created! Check your email inbox to confirm your address, then sign in.');
-      setLoading(false);
+      const supabase = createSupabaseBrowserClient();
+      const { error: signInErr } = await supabase.auth.signInWithPassword({
+        email,
+        password,
+      });
+      if (signInErr) throw signInErr;
+
+      const dest = await resolvePostAuthRoute();
+      router.push(dest);
+      router.refresh();
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Unable to create account.');
       setLoading(false);
