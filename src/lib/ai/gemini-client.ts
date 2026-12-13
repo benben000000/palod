@@ -31,6 +31,7 @@ import { PROMPTS } from './prompts';
 import { wrapUntrustedDocument } from './prompt-sanitizer';
 
 export function isGeminiConfigured(): boolean {
+  if (process.env.TINGI_USE_AI !== 'true') return false;
   if (process.env.TINGI_SANDBOX_MODE === 'true') return false;
   const key = process.env.GEMINI_API_KEY ?? '';
   return Boolean(key) && !key.includes('dummy') && !key.includes('replace_me');
