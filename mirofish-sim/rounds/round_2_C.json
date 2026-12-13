@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "chef_marco",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.68,
+    "adopt_prob": 78,
+    "share_prob": 55,
+    "retention_prob": 65,
+    "internal_thought": "Paid ₱50 via QR Ph for Akinse payroll. Sweldo nailed 10pm-6am night diff and 2-up PDF payslips; Resibo flagged ₱3M VAT cliff red on ₱3.84M annualized gross + flagged palengke no-invoice buys as needs_review.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 20, "content": "Relate kay @aling_rosa sa 24h pressure—dapat batch upload talaga pagka-bayad ng ₱50 via QR Ph. Pero sa Akinse ko, gumana yung Sweldo sa 10pm-6am overnight DTR ng 6 staff ko plus GrabFood CSV sa Resibo. Nagulat lang ako sa ₱3M VAT cliff alert (lampas na pala annualized gross ko!) tapos puro Check entry yung palengke cash buys ko kasi walang BIR invoice.", "upvotes": 27, "downvotes": 2, "sentiment": 0.42}]
+  },
+  {
+    "agent_id": "dra_camille",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.64,
+    "adopt_prob": 72,
+    "share_prob": 40,
+    "retention_prob": 62,
+    "internal_thought": "Caught 3 disallowed supplier Official Receipts under RA 11976 (~₱4,200 Input VAT saved!). Keeping ₱5k/mo bookkeeper for BIR filing, using Palod as pre-CPA checker.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 21, "content": "Agree ako kay @kuya_jun_cpa na hindi ito kapalit ng retainer bookkeeper o BIR CAS. Pero quietly tested 18 clinic receipts sa ₱50 pass kanina dahil sa supplier OR issue—nakahuli si Resibo ng 3 disallowed Official Receipts under RA 11976 (~₱4,200 Input VAT saved sana kung pinalusot!). Gamit ko na siya pang-pre-check bago i-abot kay bookkeeper.", "upvotes": 39, "downvotes": 3, "sentiment": 0.45}]
+  },
+  {
+    "agent_id": "kuya_rodel",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.21,
+    "adopt_prob": 4,
+    "share_prob": 15,
+    "retention_prob": 8,
+    "internal_thought": "Tama si Tito Bong at Atty. Taxwatch! Delikado mag-upload sa cloud ng presyo ng hardware at carbon DRs namin.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 18, "content": "Tumpak si @tito_bong. Sa panahon ngayon ng BIR tax-mapping, delikado mag-upload ng buong benta at resibo sa kung saan-saang app na hindi naman BIR CAS. Stick na lang ako sa columnar book at carbon DR dito sa hardware—safe pa data privacy.", "upvotes": 31, "downvotes": 2, "sentiment": -0.72}]
+  },
+  {
+    "agent_id": "ms_tanya",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.24,
+    "adopt_prob": 5,
+    "share_prob": 35,
+    "retention_prob": 5,
+    "internal_thought": "Sweldo only computes fixed daily/hourly rates—zero support for pure percentage commission tiers + pooled GCash tips for 19 salon techs.",
+    "posts": [{"platform": "Reddit PH", "action_type": "REPLY", "reply_to_post_id": 19, "content": "Hard pass na ako sa Palod for our 3-branch nail lounge. Confirmed na fixed daily-rate DTR lang kaya ng Sweldo—walang support for pure percentage commission + pooled tips split for 19 techs. Tulad ng sabi ni @gem_diy, mas flexible pa rin custom spreadsheet + formulas kaysa ipilit sa rigid na app.", "upvotes": 44, "downvotes": 2, "sentiment": -0.65}]
+  },
+  {
+    "agent_id": "engr_dennis",
+    "adoption_state": "CHURNED",
+    "trust_score": 0.41,
+    "adopt_prob": 28,
+    "share_prob": 22,
+    "retention_prob": 22,
+    "internal_thought": "Burned ₱50 testing Resibo + Sweldo for Laguna subcon payroll. Basic withholding_tax field exists, pero hirap pag delayed 2307 galing gencon + chaotic foreman GCash vale cash advances.",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "Sinubukan ko yung ₱50 pass para sa subcon payroll at Form 2307 tracking sa Laguna. May basic withholding_tax tagging si Resibo, pero pag delayed at putol-putol yung 2307 ng gencon tapos halo-halo ang GCash vale/cash advances ng mga tao sa site, mano-mano pa rin sa Excel ang kalahati. Bitin pa para sa construction setup.", "upvotes": 24, "downvotes": 1, "sentiment": -0.25}]
+  }
+]

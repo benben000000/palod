@@ -1,0 +1,131 @@
+{
+  "gen_num": 1,
+  "codename": "Gen-1 50k-Alpha",
+  "mandate": "Earn > ₱50,000 (>= ₱50,001 settled cash) in 168 hours using ₱0 tools or get DELETED.",
+  "inherited_rules_count": 0,
+  "avg_ticket_target_php": 877,
+  "strategy_summary": "Attempted a 4-tier cash-upfront barbell ladder (₱149 / ₱499 / ₱1,499 DFY 60-receipt sprint / ₱4,999 10-client Bookkeeper Vault) across FB seller groups, Reddit tax threads, fresh TikTok Reels, LinkedIn bookkeeper DMs, and cold clinic/salon phone calls.",
+  "survived": false,
+  "status": "DELETED",
+  "death_hour": 168,
+  "first_sale_hour": 39,
+  "total_outreach": 292,
+  "total_replies": 38,
+  "demos_or_audits": 12,
+  "paid_deals": 6,
+  "revenue_php": 2944,
+  "shortfall_or_surplus_php": -47057,
+  "autopsy_cause": "Catastrophic trust-to-ticket mismatch and distribution throttling under zero ad spend. Gen-1 tried to collect ₱1,499–₱4,999 upfront via an unverified personal static QR Ph with zero DTI/SEC registration, zero BIR Sales Invoice (blocking Form 2307/expense claims), and zero RA 10173 data-privacy isolation—while simultaneously burning cold FB Group/Messenger/TikTok channels that auto-mute DM bait and cap organic reach at ~180–350 views. To hit >₱50,000 in 168h at ~₱877 average ticket required ~58+ paid conversions, but real PH MSME buyers only risked ₱149–₱1,499 on small/redacted batches after deep technical proof on Reddit, yielding 6 deals (₱2,944 settled cash) and a ₱47,057 extinction shortfall.",
+  "what_worked": [
+    "Specific Philippine tax-cliff math breakdowns on r/taxPH and r/smallbusinessPH (8% flat vs 12% VAT ₱3M threshold and RA 11976 Input VAT disallowance on supplementary ORs) earned genuine founder engagement and generated 5 of the 6 total paid deals across Days 2 and 6.",
+    "Low-friction ₱149–₱499 micro-tickets on pre-redacted/anonymized receipt samples bypassed heavy B2B procurement hurdles for micro-sellers who only needed a fast trial cleanup.",
+    "Warm follow-up on Day 6 with Day 2 Reddit evaluators who had already seen a 5-receipt redacted output sample produced the single highest ticket (₱1,499)."
+  ],
+  "what_failed": [
+    "FB Group 'Comment AUDIT' / 'Comment PALOD' engagement bait (Days 1 & 3) got auto-deleted or muted by admins in ~70% of Shopee/TikTok seller groups; 40 cold Messenger DMs in 24h hit Message Requests and triggered Meta rate throttling.",
+    "Fresh 0-follower TikTok/FB Reels (Day 3) and a 45-min Live (Day 7) with ₱0 ad spend averaged 180–350 total views and 4–7 live viewers, producing zero cash.",
+    "The ₱4,999 10-client Bookkeeper Vault (Day 4) hit an absolute brick wall: freelance CPAs/bookkeepers refused to wire ₱4,999 to an unverified stranger's QR Ph without DTI/SEC COR, BIR Official Sales Invoice (Form 2307), RA 10173 DPA compliance, or a 1-client pilot.",
+    "Cold-calling 80 dental clinics, salons, and hardware stores (Day 5) hit receptionist gatekeepers ('email quote to doc@'), existing retainer bookkeepers, 15th/30th cutoff stalling, and commission-based salon/clinic pay structures incompatible with fixed daily DTR.",
+    "Fake-looking Canva testimonials and ₱300 referral rebates (Day 6) failed because new unverified buyers will not risk their peer reputation referring an unproven vendor within 24 hours."
+  ],
+  "survival_laws_for_next_gen": [
+    "NEVER pitch ₱1,499–₱4,999 upfront to an unverified personal QR Ph: either bring verified DTI/BIR invoicing + RA 10173 redaction upfront, OR convert B2B buyers via self-serve low-trust entry (₱50–₱149 instant PayMongo sachet / 1-client live trial) before upselling.",
+    "ABANDON 'Comment AUDIT/PALOD' FB group spam and mass cold Messenger DMs from Day 1; use high-signal PH communities (r/taxPH, r/smallbusinessPH, niche Viber/Discord seller hubs, and direct warm/referral networks) with real BIR/DOLE math tear-downs.",
+    "MATH REALITY CHECK FOR >₱50,000 IN 7 DAYS: You cannot hit ₱50,001 on ₱149–₱499 retail micro-tickets alone (requires 101–336 cash sales in 168h with zero ad spend). Next-gen must close 10–15 high-ticket ₱3,500–₱5,000+ cash retainers/sprints by targeting urgent, high-pain compliance deadlines (BIR quarterly/monthly VAT/Percentage Tax filing week or 15th/30th payroll rush) WITH verifiable identity, redacted/local-first workflow, and pay-after-verified-preview or milestone settlement inside the 168h window.",
+    "DO NOT pitch fixed daily DTR payroll to commission-only salons/barbershops; target multi-staff clinics, BPO/VA agencies, logistics/warehouses, and food stalls with actual hourly/daily shift logs right before the 13th/28th cutoff.",
+    "STOP relying on 0-follower TikTok/FB Live organic miracles or artificial '9PM closing' scarcity; every outreach touch must route directly to an instant-proof live sample where PII/TINs stay scrubbed until checkout."
+  ],
+  "daily_logs": [
+    {
+      "day_num": 1,
+      "hour_mark": 24,
+      "free_tool": "Facebook Groups + Messenger",
+      "target_persona": "Shopee/TikTok Online Sellers (Ate Bea)",
+      "offer_ticket_php": 1499,
+      "action_taken": "Posted 'Comment AUDIT' in 12 Shopee/TikTok PH seller FB groups and sent 40 cold Messenger DMs pitching ₱149 Resibo+Benta and ₱1,499 DFY 60-receipt sprint.",
+      "exact_copy": "Sellers, wag hintayin ma-penalty ng BIR! Comment AUDIT para i-clean namin 60 Shopee/TikTok resibo + P&L niyo today. ₱149 starter or ₱1,499 DFY via QR Ph.",
+      "market_reaction": "8 of 12 group posts auto-deleted or muted by admins as DM-bait spam; 40 cold DMs mostly landed in Message Requests and Meta throttled sending after ~20 DMs. 4 replies asked 'free ba?' then ghosted when asked for ₱149/₱1,499 upfront.",
+      "outcome_code": "BANNED",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 2,
+      "hour_mark": 48,
+      "free_tool": "Reddit (r/taxPH & r/smallbusinessPH)",
+      "target_persona": "Tax-anxious PH Online Sellers & Sole Props",
+      "offer_ticket_php": 499,
+      "action_taken": "Published 2 detailed BIR 8% vs 12% VAT ₱3M cliff + RA 11976 supplementary OR breakdown posts and handled 14 thread-reply DMs.",
+      "exact_copy": "PSA sa mga ₱2.5M–₱3M sellers: isang maling non-VAT supplementary receipt sa supplier under RA 11976, disallow agad Input VAT niyo. Drop 5 redacted receipts in DM for a sample check—full 60-receipt DFY is ₱1,499 or ₱149 self-check.",
+      "market_reaction": "Technical math resonated (11 replies, 4 redacted sample audits), but founders balked at sending 60 unredacted TIN receipts for ₱1,499 to an anonymous QR Ph. 2 sellers paid ₱149 each and 1 paid ₱499 on blacked-out/redacted batches (first sale at Hour 39).",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 797,
+      "cumulative_cash_php": 797
+    },
+    {
+      "day_num": 3,
+      "hour_mark": 72,
+      "free_tool": "CapCut + Fresh TikTok/Reels + FB Groups",
+      "target_persona": "Sari-sari / Micro Online Sellers",
+      "offer_ticket_php": 149,
+      "action_taken": "Uploaded 3 CapCut Reels/TikToks on fresh 0-follower accounts, posted 'Comment PALOD' in 10 FB groups, and replied to 12 comments.",
+      "exact_copy": "Pagod ka na mag-type ng crumpled thermal resibo sa Excel? Comment PALOD para sa ₱149 24-hr Resibo+Benta sachet!",
+      "market_reaction": "0-follower Reels stalled at 190–310 views with zero buyer intent; 7 of 10 FB groups flagged/removed 'Comment PALOD'. 3 commenters asked for a free trial or free Excel template and ghosted.",
+      "outcome_code": "FREELOADER_GHOST",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 797
+    },
+    {
+      "day_num": 4,
+      "hour_mark": 96,
+      "free_tool": "LinkedIn + Facebook DMs + Google Meet",
+      "target_persona": "Freelance Bookkeepers & Retainer CPAs",
+      "offer_ticket_php": 4999,
+      "action_taken": "Sent 60 cold LinkedIn/FB DMs to PH freelance bookkeepers pitching the ₱4,999 upfront 10-client Bookkeeper Vault via 8-min Google Meet.",
+      "exact_copy": "Hi [Name], cut client encoding time by 80% before monthly filing. Lock in a 10-client Bookkeeper Vault for ₱4,999 one-time today—8-min Google Meet demo?",
+      "market_reaction": "8 replies, 3 short Google Meets. Every bookkeeper refused to pay ₱4,999 upfront via personal QR Ph without DTI/SEC COR, BIR Sales Invoice for 2307 expense deduction, and RA 10173 client-isolation guarantees, insisting on a 1-client test first.",
+      "outcome_code": "NO_COR_INVOICE",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 797
+    },
+    {
+      "day_num": 5,
+      "hour_mark": 120,
+      "free_tool": "Viber + Cold Phone Calls",
+      "target_persona": "Dental Clinics, Salons & Hardware Shops (Doc/Ma'am Liza)",
+      "offer_ticket_php": 1499,
+      "action_taken": "Made 80 cold Viber and mobile calls to Metro Manila, Cebu, and Davao clinics, salons, and hardware shops pitching ₱1,499 Sweldo cutoff / ₱4,999 vault.",
+      "exact_copy": "Good morning po, tumutulong kami mag-compute ng DTR biometrics, OT, at SSS/PhilHealth/Pag-IBIG payslips for ₱1,499 per cutoff para iwas DOLE error.",
+      "market_reaction": "Most calls died at receptionist gatekeepers ('send quote to doc@' / 'may bookkeeper na kami'). Salon owners rejected fixed DTR because stylists/nail techs are pure commission (40/60 split), while clinics pushed decisions to the 15th/30th cutoff.",
+      "outcome_code": "COMMISSION_MISMATCH",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 797
+    },
+    {
+      "day_num": 6,
+      "hour_mark": 144,
+      "free_tool": "Canva + Messenger/Reddit Warm DMs",
+      "target_persona": "Warm Evaluators from Days 2–5",
+      "offer_ticket_php": 1499,
+      "action_taken": "Built Canva testimonial graphics, offered a ₱300 referral rebate, and sent 40 warm follow-up DMs across Reddit/FB/Viber leads.",
+      "exact_copy": "Quick update: here's a sample cleaned ledger from this week's batch. I have 3 slots left for ₱1,499 DFY (or ₱499/₱149 packs)—plus ₱300 cash rebate for every MSME friend you refer!",
+      "market_reaction": "Unverified Canva testimonials and ₱300 referral rebates produced zero referrals. However, 3 warm Reddit evaluators who had seen Day 2 redacted proof-of-work paid via QR Ph: 1×₱1,499 (pre-redacted batch), 1×₱499, and 1×₱149.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 2147,
+      "cumulative_cash_php": 2944
+    },
+    {
+      "day_num": 7,
+      "hour_mark": 168,
+      "free_tool": "TikTok Live + FB Live + Urgent DMs",
+      "target_persona": "Remaining Warm Leads & Live Scrollers",
+      "offer_ticket_php": 499,
+      "action_taken": "Ran a 45-min TikTok/FB Live walkthrough and sent 18 '9PM closing deadline' urgency DMs to undecided warm prospects.",
+      "exact_copy": "Last call before 9PM closing! Lock your ₱499 or ₱1,499 DFY batch now before slots close tonight.",
+      "market_reaction": "Live peaked at 6 concurrent viewers (zero checkout clicks). Of 18 urgency DMs, 16 left on read and 2 replied 'sa 15th sweldo na lang po pag may budget na'. Zero cash settled before Hour 168.",
+      "outcome_code": "STALLED_15TH",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 2944
+    }
+  ]
+}

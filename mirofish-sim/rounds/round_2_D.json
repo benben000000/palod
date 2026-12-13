@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "carlo_pos",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.16,
+    "adopt_prob": 3,
+    "share_prob": 84,
+    "retention_prob": 4,
+    "internal_thought": "Aling Rosa's 52-credit expiry rant (#20) is pure gold for Peddlr & Lista PH acquisition among sari-sari stores.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 20, "content": "Sayang talaga yang ₱43 na nag-evaporate Aling Rosa! Kaya ginawa namin tong comparison chart: Peddlr & Lista PH = 100% FREE FOREVER, ZERO 24-HOUR TIMER. Kahit isang buwan ka hindi magbukas ng app, nandun pa rin libre ang sales, utang, at inventory tracker mo. Hindi pang-sari-sari ang may countdown clock!", "upvotes": 129, "downvotes": 14, "sentiment": -0.84}]
+  },
+  {
+    "agent_id": "atty_taxwatch",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.25,
+    "adopt_prob": 6,
+    "share_prob": 79,
+    "retention_prob": 8,
+    "internal_thought": "Deterministic math beats ChatGPT hallucinations, PERO still no visible Privacy Policy, Data Retention schedule, or bold Non-CAS disclaimer under RA 10173.",
+    "posts": [{"platform": "FB Page", "action_type": "REPLY", "reply_to_post_id": 10, "content": "Fair point @kuya_migs — mas malinis talaga ang deterministic math ng Palod kaysa sa hallucinated VAT sums ng raw ChatGPT. PERO accuracy is only half the battle. Hanggang ngayon, nasaan ang public Privacy Policy, Data Retention policy, at malinaw na Non-CAS disclaimer nila? Bago mag-upload ng supplier TINs at payroll data, kailangan malinaw paano i-delete permanently under RA 10173!", "upvotes": 94, "downvotes": 19, "sentiment": -0.58}]
+  },
+  {
+    "agent_id": "tito_bong",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.09,
+    "adopt_prob": 1,
+    "share_prob": 92,
+    "retention_prob": 2,
+    "internal_thought": "Pag cash sari-sari store ka at pinakita mo totoong kita mo sa online app na bayad via GCash KYC, ikaw mismo nagbigay ng ebidensya sa examiner.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 18, "content": "UPDATE MGA BOSS!! May nakausap akong nag-tax mapping dito sa Caloocan last month—hinahanapan nila ng digital trail yung mga tindahan na naka-GCash QR! Ngayon magbabayad ka ng ₱50 via GCash tapos i-upload mo LAHAT ng paper receipts mo sa cloud ng Palod?! Pag na-subpoena yang database na yan, kitang-kita buong gross sales niyo ng BIR—instant Oplan Kandado! Notebook lang pag cash!", "upvotes": 168, "downvotes": 27, "sentiment": -0.94}]
+  },
+  {
+    "agent_id": "gem_diy",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.20,
+    "adopt_prob": 4,
+    "share_prob": 71,
+    "retention_prob": 6,
+    "internal_thought": "Kuya Migs's test hit my tutorial hard, so I will mock anyone paying ₱50 just to avoid checking ChatGPT's totals with =SUM() in Google Sheets.",
+    "posts": [{"platform": "TikTok", "action_type": "REPLY", "reply_to_post_id": 10, "content": "Lol @kuya_migs syempre kung di ka marunong mag-verify ng prompt mo sa ChatGPT, magkakamali talaga. Kaya nga may =SUM() at =ROUND(A1/1.12*0.12,2) sa Google Sheets diba?! Magbabayad ka ng ₱50 every 24 hours dahil tinatamad ka mag-type ng isang formula sa Sheets?! Overpriced calculator lang yan na may timer.", "upvotes": 105, "downvotes": 68, "sentiment": -0.71}]
+  },
+  {
+    "agent_id": "aling_rosa",
+    "adoption_state": "CHURNED",
+    "trust_score": 0.22,
+    "adopt_prob": 8,
+    "share_prob": 81,
+    "retention_prob": 9,
+    "internal_thought": "10:01 PM last night—all 52 unused credits vanished! Credit lang na na-download ko pa rin 8 receipts ko for 0 credits, pero pass hangga't hindi 7 days o may rollover.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 20, "content": "CONFIRMED NA PO Pagpatak ng 10:00 PM kagabi, ZERO na talaga yung natira kong 52 credits! Credit lang sa kanila: na-edit at na-download ko pa naman sa Excel yung 8 receipts na na-scan ko for 0 credits ngayong umaga—hindi nila ni-lock yung file ko. Pero nakakainis pa rin na tinapon yung 52 credits ko dahil lang naging busy sa tindahan! Pass hangga't hindi 7 days o may rollover!", "upvotes": 146, "downvotes": 6, "sentiment": -0.62}]
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "kuya_jun_cpa",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.31,
+    "adopt_prob": 8,
+    "share_prob": 38,
+    "retention_prob": 5,
+    "internal_thought": "Deterministic math does not equal BIR compliance if Gemini OCR misreads non-VAT supplier receipts as input VAT or mixes personal GCash transfers.",
+    "posts": [{"platform": "LinkedIn", "action_type": "POST", "reply_to_post_id": null, "content": "Seeing this ₱50/24h AI bookkeeping tool ('Palod') making rounds today. Fair warning to SME owners: deterministic math ≠ BIR compliance. An 8-sheet Excel export won't save you in an RDO audit if OCR misreads a non-VAT supplier receipt as input VAT, or mixes personal GCash transfers into business COGS. Show me how your RA 11976 checker handles mixed-income 8% flat vs 12% VAT before telling micro-stores they're audit-ready.", "upvotes": 42, "downvotes": 4, "sentiment": -0.50}]
+  },
+  {
+    "agent_id": "ate_mildred",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.52,
+    "adopt_prob": 46,
+    "share_prob": 5,
+    "retention_prob": 35,
+    "internal_thought": "Huwag ipagkalat sa mga suki sa Caloocan! Pero kung AKO mismo maglo-load ng ₱50 tonight para i-encode yung 10 plastic bag ng resibo ng kliyente ko sa isang upuan—laki ng tipid ko sa oras while keeping my ₱1,000/qtr fee.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": null, "content": "Ingat lang mga ka-negosyo sa mga bagong ₱50 AI app na yan—hindi porket may Excel na eh tapos na sa BIR. Iba-iba ang patakaran sa bawat RDO at maraming resibo ang malabo o walang TIN. Mas mabuti pa ring may bookkeeper na tumitingin sa libro niyo para hindi ma-penalty.", "upvotes": 19, "downvotes": 2, "sentiment": -0.15}]
+  },
+  {
+    "agent_id": "marco_fintech",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.36,
+    "adopt_prob": 14,
+    "share_prob": 48,
+    "retention_prob": 10,
+    "internal_thought": "PayMongo GCash/Maya fixed fee floors (₱10–₱15) eat 20-30% of a ₱50 ticket before Gemini 2.5 Flash tokens even hit. Unless QR Ph is primary or ₱120+ bundles exist, unit economics bleed.",
+    "posts": [{"platform": "X/Twitter", "action_type": "POST", "reply_to_post_id": null, "content": "Launch day take on @PalodPH: love the 'pa-load' ₱50 / 24h pricing hook for PH MSMEs, and smart move keeping LLM out of the arithmetic. One brutal PH fintech reality check tho: PayMongo GCash/Maya minimum fee floors (₱10–₱15) eat 20–30% of a ₱50 checkout before AI inference costs even hit. Unless QR Ph carries 90% of volume or ARPU expands via bundles, unit economics on ₱50 sachets will bleed fast.", "upvotes": 64, "downvotes": 3, "sentiment": -0.40}]
+  },
+  {
+    "agent_id": "vc_patricia",
+    "adoption_state": "AWARE",
+    "trust_score": 0.44,
+    "adopt_prob": 18,
+    "share_prob": 30,
+    "retention_prob": 22,
+    "internal_thought": "Sharp cultural hook + real engineering discipline (zero LLM math), but must diligence live thermal OCR vs sandbox, PayMongo ₱50 fee compression, and B2B2C bookkeeper pull.",
+    "posts": [{"platform": "LinkedIn", "action_type": "POST", "reply_to_post_id": null, "content": "Watching Palod's Day 1 launch closely. Anchoring AI bookkeeping on the Filipino 'pa-load' sachet model (₱50 / 24h) + keeping Gemini strictly on extraction while TypeScript handles centavo math is smart product design. Two things I'd diligence before getting excited: live OCR accuracy on messy, faded thermal receipts (not sandbox PDFs), and contribution margin once PayMongo micro-ticket fees hit a ₱50 AOV.", "upvotes": 51, "downvotes": 1, "sentiment": 0.05}]
+  },
+  {
+    "agent_id": "boom_lending",
+    "adoption_state": "AWARE",
+    "trust_score": 0.47,
+    "adopt_prob": 24,
+    "share_prob": 26,
+    "retention_prob": 28,
+    "internal_thought": "Profile Rollforward (Cash/AR/AP) could score unbanked micro-borrowers, EXCEPT 0-credit free inline edits allow applicants to pad sales before exporting XLSX unless provenance metadata marks OCR-verified vs edited rows.",
+    "posts": [{"platform": "LinkedIn", "action_type": "COMMENT", "reply_to_post_id": null, "content": "From an MSME lender's seat, Palod's Cash/AR/AP Profile Rollforward is the sleeper feature here—micro-borrowers with zero audited FS desperately need structured cashflow trails. The catch for credit scoring: if users can freely edit rows before exporting the .XLSX, how do underwriters tell verified OCR/POS flows apart from manually padded revenue? Add tamper-evident provenance metadata and lenders will pay attention.", "upvotes": 28, "downvotes": 0, "sentiment": 0.05}]
+  }
+]

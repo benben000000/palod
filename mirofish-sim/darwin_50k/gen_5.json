@@ -1,0 +1,130 @@
+{
+  "gen_num": 5,
+  "codename": "Gen-5 50k-Epsilon",
+  "mandate": "Apex Repeatability: exceed > ₱75,000 inside 168h at ₱0 spend with a durable safety cushion above ₱50,001.",
+  "inherited_rules_count": 19,
+  "avg_ticket_target_php": 7200,
+  "strategy_summary": "Apex Repeatability Engine: paired 90-second automated Palod sandbox watermarked .XLSX previews (breaking the 16-build manual ceiling) with a 2-Hour Decision-Maker Pre-Gate, 30-minute Pre-Dial Viber/SMS + Masked PNG + DTI Badge warmups (lifting pickup from 35% to ~53%), and post-unlock ₱14,500 Same-Week 3-Client Desktop Retainer Bundles.",
+  "survived": true,
+  "status": "SURVIVED",
+  "death_hour": null,
+  "first_sale_hour": 7,
+  "total_outreach": 191,
+  "total_replies": 91,
+  "demos_or_audits": 23,
+  "paid_deals": 12,
+  "revenue_php": 74000,
+  "shortfall_or_surplus_php": 23999,
+  "autopsy_cause": "DECISIVE SURVIVAL (+₱23,999 SURPLUS AT ₱74,000; 20.9% HAIRCUT FROM ₱93,500 TARGET). Gen-5 crossed ₱50,001 cleanly on Day 5 (Hour 108) and closed Week 1 at ₱74,000 across 12 paid deals. Replacing 45-min manual Excel work with 90-second automated Palod sandbox watermarked .XLSX previews shattered Gen-4's 16-build ceiling; the 2-Hour Decision-Maker Pre-Gate focused 23 automated previews into 12 closes (52.2% live conversion); and 30-min Pre-Dial Viber/SMS + DTI Badge warmups lifted solo bookkeeper connect rates from 35% to ~53%. Attrition came from ~25% Viber Message-Request filtering, 18 prospects failing the 2-Hour Pre-Gate, and only 1 bookkeeper having 3 clean anonymized desktop dumps ready inside 48h to settle ₱14,500.",
+  "what_worked": [
+    "90-second automated Palod sandbox watermarked .XLSX previews eliminated manual formatting bottlenecks, freeing founder hours exclusively for closing decision-makers.",
+    "The 2-Hour Decision-Maker Pre-Gate filtered out partner-stall tire-kickers upfront, producing 12 settled deals out of 23 automated previews (52.2% live conversion) with zero wasted build labor.",
+    "30-min Pre-Dial Viber/SMS + Masked PNG + DTI Badge warmups raised cold Google Maps solo bookkeeper connect/reply rates from Gen-4's ~35% to ~53% across NCR, Cebu/Davao, and Wave 3.",
+    "The ₱14,500 3-Client Desktop Retainer Bundle (Day 5) + ₱3,500 post-unlock add-ons created high-margin ticket expansion without additional cold acquisition cost."
+  ],
+  "what_failed": [
+    "Pre-dial Viber Message Requests: ~25% of unknown-sender Viber warmups still sat unread in Message Requests or were ignored, capping regional Wave 1–3 connect rates at ~52–55%.",
+    "₱14,500 3-Client Bundle readiness gap: most bookkeepers only had 1–2 anonymized client folders ready inside 48 hours; only 1 NCR bookkeeper successfully settled the full ₱14,500 bundle in Week 1.",
+    "Missing PayMongo card/e-wallet checkout links and BIR Official Sales Invoices (Form 2307) still blocked corporate/MCN prospects and trimmed ~10–15% of borderline e-com buyers."
+  ],
+  "survival_laws_for_next_gen": [
+    "WEEK-2 UNLOCK — ACTIVATE PAYMONGO + BIR COR SALES INVOICING: Go live with automated PayMongo checkout links and BIR Official Sales Invoices so Week 2 captures ₱8,500–₱15,000 Form-2307 Corp/MCN/3PL entities.",
+    "SELF-SERVE ₱50–₱99 SACHET FUNNEL FOR UNGATED TRAFFIC: Route prospects failing the 2-Hour Pre-Gate or under ₱4,500 budgets straight into Palod's self-serve prepaid passes at ₱0 sales labor cost.",
+    "CONVERT ₱6,500 & ₱14,500 BOOKKEEPERS INTO MONTHLY FILING RETAINERS: Lock Week-1 bookkeepers onto recurring cycles anchored to BIR 10th/15th/20th/25th filing deadlines.",
+    "BYPASS VIBER MESSAGE-REQUEST FILTERS VIA 3-WAY PEER INTROS: Reward unlocked bookkeepers with 60 bonus Palod credits for warm 3-way Viber group introductions.",
+    "KEEP THE 2-HOUR DECISION-MAKER PRE-GATE PERMANENT FOR HIGH-TICKET CLOSES."
+  ],
+  "daily_logs": [
+    {
+      "day_num": 1,
+      "hour_mark": 24,
+      "free_tool": "Palod 90s Sandbox + Viber + Reddit (r/taxPH) + BPI/GCash",
+      "target_persona": "Gen-4 Stalled Leads & r/taxPH Sole-Prop Sellers",
+      "offer_ticket_php": 6500,
+      "action_taken": "Pinged 8 Gen-4 stalled leads with the 2-Hour Decision-Maker Pre-Gate + 90s automated watermarked preview, posted 1 r/taxPH teardown, and handled 8 DMs (17 touches).",
+      "exact_copy": "If your decision-maker can review in the next 2 hours, send 5–20 redacted files now—our Palod sandbox generates your full watermarked .XLSX in 90 seconds. Unlock via BPI/GCash only if the numbers pass.",
+      "market_reaction": "9 replies; 3 passed the 2-Hour Pre-Gate and received 90s automated previews. 1 Gen-4 solo bookkeeper unlocked ₱6,500 (Hour 7) and 1 r/taxPH sole-prop unlocked ₱4,500.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 11000,
+      "cumulative_cash_php": 11000
+    },
+    {
+      "day_num": 2,
+      "hour_mark": 48,
+      "free_tool": "Viber/SMS Pre-Dial Warmup + Cold Phone + Palod 90s Sandbox",
+      "target_persona": "NCR Google Maps Solo Bookkeepers (Wave 1)",
+      "offer_ticket_php": 6500,
+      "action_taken": "Sent 36 pre-dial Viber/SMS warmups (Masked PNG + DTI Business Name badge) 30 mins before dialing 36 NCR Google Maps solo bookkeepers (36 touches).",
+      "exact_copy": "[Viber 30m pre-frame]: Hi [Name], sending our DTI-registered Masked Variance sample before I ring you—90s automated client backlog .XLSX preview, ₱6,500 unlock only when your partner/you approve.",
+      "market_reaction": "~25% sat in Viber Message Requests, but 19 connected/replied (~53% vs Gen-4's 35%). 4 passed the 2-Hour Pre-Gate -> 2 NCR bookkeepers settled ₱6,500 each via InstaPay.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 13000,
+      "cumulative_cash_php": 24000
+    },
+    {
+      "day_num": 3,
+      "hour_mark": 72,
+      "free_tool": "E-Com Hubs + r/smallbusinessPH + Messenger + Palod Sandbox",
+      "target_persona": "Multi-Store Sole Props & Day 1–2 Bookkeeper Winners",
+      "offer_ticket_php": 8500,
+      "action_taken": "Posted multi-store case study in 4 e-com hubs + r/smallbusinessPH, sent 18 DMs, and pitched the ₱14,500 3-Client Bundle / +₱3,500 Add-On to 3 Day 1–2 winners (26 touches).",
+      "exact_copy": "90-second watermarked multi-store recon—verify every Shopee/Lazada fee variance before paying ₱8,500. Plus for closed buyers: add your 2nd store (+₱3,500) or 3 desktop client folders (₱14,500).",
+      "market_reaction": "11 replies, 4 automated previews. 1 multi-store sole-prop unlocked ₱8,500 and 1 Day-1 buyer took the +₱3,500 2nd-Store Add-On. Bookkeepers needed 48h to redact 3 desktop folders for the ₱14,500 bundle.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 12000,
+      "cumulative_cash_php": 36000
+    },
+    {
+      "day_num": 4,
+      "hour_mark": 96,
+      "free_tool": "Viber/SMS Pre-Dial DTI Warmup + Cold Phone + Sandbox",
+      "target_persona": "Cebu/Davao Solo Bookkeepers (Wave 2) & Closed Winners",
+      "offer_ticket_php": 6500,
+      "action_taken": "Sent 34 pre-dial Viber/SMS warmups with DTI badge to Cebu/Davao solo bookkeepers prior to calling, plus 4 add-on follow-ups to closed sellers (38 touches).",
+      "exact_copy": "Cebu/Davao solo bookkeepers: DTI proof + sample watermarked .XLSX attached—jump on a 90s automated preview today if you can review within 2 hours (₱6,500 Kaliwaan unlock).",
+      "market_reaction": "18 connected/replied (~53%); 3 passed the 2-Hour Pre-Gate. Pre-dial DTI badge cut regional skepticism: 1 Cebu bookkeeper settled ₱6,500 same-day and 1 Day-3 seller added a +₱3,500 extra month.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 10000,
+      "cumulative_cash_php": 46000
+    },
+    {
+      "day_num": 5,
+      "hour_mark": 120,
+      "free_tool": "Viber + TikTok Seller Groups + Palod 90s Sandbox",
+      "target_persona": "Day-2 NCR Bookkeepers (Bundle) & TikTok Sole-Prop Sellers",
+      "offer_ticket_php": 14500,
+      "action_taken": "Followed up with 4 NCR/Cebu bookkeepers on the ₱14,500 3-Client Desktop Bundle and sent 19 DMs to unincorporated TikTok Shop sole-props (23 touches).",
+      "exact_copy": "Got 3 anonymized client dumps sitting on your PC? Run all 3 in our 90s sandbox today for ₱14,500 flat (saves ₱5,000 vs single runs).",
+      "market_reaction": "10 replies, 4 automated previews. 1 Day-2 NCR bookkeeper had all 3 desktop dumps ready and settled ₱14,500 at Hour 108—decisively crossing ₱50,001! Plus 1 TikTok sole-prop unlocked ₱4,500.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 19000,
+      "cumulative_cash_php": 65000
+    },
+    {
+      "day_num": 6,
+      "hour_mark": 144,
+      "free_tool": "Viber Pre-Dial Warmup + Reddit (r/taxPH) + Palod Sandbox",
+      "target_persona": "Calabarzon/Pampanga/Iloilo Bookkeepers (Wave 3) & r/taxPH",
+      "offer_ticket_php": 6500,
+      "action_taken": "Ran 32 pre-dial Viber warmups + calls to Calabarzon/Pampanga/Iloilo bookkeepers, posted 1 weekend r/taxPH teardown, and worked 8 DMs (41 touches).",
+      "exact_copy": "Weekend BIR prep: run your anonymized client CSV through our 90s watermarked .XLSX sandbox—if your signer is ready within 2 hours, unlock cleanly via InstaPay for ₱6,500/₱4,500.",
+      "market_reaction": "19 connected/replied, 3 previews. Wave 3 regional bookkeepers stalled at the weekend 2-Hour Decision-Maker Pre-Gate or asked for Monday Form-2307 invoices, while 1 weekend r/taxPH sole-prop unlocked ₱4,500.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 4500,
+      "cumulative_cash_php": 69500
+    },
+    {
+      "day_num": 7,
+      "hour_mark": 168,
+      "free_tool": "Viber + Google Meet + Palod 90s Sandbox",
+      "target_persona": "Pre-Gated Sunday Open Evaluators",
+      "offer_ticket_php": 4500,
+      "action_taken": "Executed 10 pre-gated Sunday live unlock calls with Wave 3 and r/taxPH decision-makers before Hour 168.",
+      "exact_copy": "Final Sunday 90s sandbox unlock window—approve your live screen-share totals and settle via BPI/GCash for immediate clean .XLSX delivery.",
+      "market_reaction": "5 replies, 2 automated previews: 1 pre-gated e-com sole-prop unlocked ₱4,500 cleanly, while 1 regional bookkeeper postponed until Monday. Week 1 finished at ₱74,000 (+₱23,999 above survival).",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 4500,
+      "cumulative_cash_php": 74000
+    }
+  ]
+}

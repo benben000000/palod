@@ -1,0 +1,130 @@
+{
+  "gen_num": 4,
+  "codename": "Gen-4 50k-Delta",
+  "mandate": "Earn > ₱50,000 (>= ₱50,001 settled cash) in 168 hours using ₱0 tools + Gen-1..3 survival laws or get DELETED.",
+  "inherited_rules_count": 15,
+  "avg_ticket_target_php": 6500,
+  "strategy_summary": "30-Minute Watermarked Full-Output Kaliwaan + Same-Week Add-On Engine: eliminated buyer upfront wire fear via complete locked/watermarked .XLSX previews before InstaPay unlock, banned Form-2307 MCNs/clinics & PayMongo KYC promises, and focused on solo bookkeepers (₱6.5k) and multi-store sole-props (₱4.5k/₱8.5k) + post-unlock +₱3,500 add-ons.",
+  "survived": true,
+  "status": "SURVIVED",
+  "death_hour": null,
+  "first_sale_hour": 9,
+  "total_outreach": 202,
+  "total_replies": 75,
+  "demos_or_audits": 16,
+  "paid_deals": 10,
+  "revenue_php": 56000,
+  "shortfall_or_surplus_php": 5999,
+  "autopsy_cause": "SURVIVED BY A THIN +₱5,999 MARGIN AT HOUR 161 (36.4% HAIRCUT FROM ₱88,000 TARGET). Switching to 30-Minute Watermarked Full-Output Kaliwaan eliminated buyer wire anxiety and lifted close velocity, while banning Form-2307 MCNs/clinics and focusing 85%+ on solo bookkeepers and sole-prop e-com sellers kept every touch viable. However, survival stayed razor-thin (sitting at ₱49,500 on Day 6 before 1 Day-7 live close pushed it to ₱56,000) because: (1) manual watermarked `.XLSX` builds + screen-shares took 45–60 mins each and ~38% of previewers still stalled ('check with partner/Monday na lang'), capping human output at 16 complete builds across 7 days; and (2) ~65% of cold bookkeeper calls went unanswered while Cebu/Davao leads needed 24–48h DTI verification.",
+  "what_worked": [
+    "30-Minute Watermarked Full-Output Kaliwaan destroyed the 'wire ₱6,500–₱8,500 blind' objection that killed Gen-3, flipping stalled Gen-3 leads on Day 1 (₱11,000 by Hour 24) and achieving 62.5% conversion on completed builds (10 of 16).",
+    "Strict exclusion of Form-2307 MCNs and mid-cycle clinics prevented zero-cash corporate dead-ends; 100% of effort compounded into solo bookkeepers and non-2307 e-com sole-props.",
+    "Post-unlock +₱3,500 2nd-store/client add-on (Day 4) produced instant zero-trust-friction repeat cash inside the same 168-hour sprint."
+  ],
+  "what_failed": [
+    "Unpaid tire-kicker labor drain: 6 of 16 full watermarked `.XLSX` builds (~5 hours of manual reconciliation + screen-shares) stalled on 'partner review / Monday na lang' without settling cash.",
+    "Single-operator throughput ceiling: manual Excel builds, redaction checks, and live screen-shares capped capacity at 16 full builds in 7 days—making the ₱88,000 projection physically impossible for 1 operator.",
+    "Cold mobile/Viber pickup rate: ~65% of NCR Wave 1 (48 calls) and Cebu/Davao Wave 2 (42 calls) ignored unknown numbers, and regional bookkeepers took an extra 24–48h to verify DTI credentials before transferring via InstaPay.",
+    "Fragile survival variance: entering Day 7 at ₱49,500 meant losing just one Day-7 unlock would have triggered extinction (<₱50,001)."
+  ],
+  "survival_laws_for_next_gen": [
+    "AUTOMATE WATERMARKED PREVIEWS TO BREAK THE 16-BUILD CEILING: Replace 45–60 min manual Excel Kaliwaan builds with Tingi's automated 90-second pipeline generating a locked read-only workspace summary + instant PayMongo/QR Ph unlock—scaling capacity from 16 to 50+ builds/week.",
+    "FILTER TIRE-KICKERS WITH A ₱500 CREDITED SLOT DEPOSIT OR AUTOMATED SANDBOX: Never burn 1 hour of human labor on unvetted free builds; either automate the preview 100% or require a ₱500 good-faith deposit (credited toward the ₱6,500–₱8,500 unlock) to eliminate the 38% partner-stall drain.",
+    "PRE-FRAME COLD BOOKKEEPER CALLS VIA VIBER/SMS + DTI BADGE FIRST: Send the masked PNG variance card + DTI Business Name proof 30 minutes before dialing Google Maps bookkeepers so you stop burning 65% of dialing time on unknown-number rejections.",
+    "ACTIVATE PAYMONGO + BIR OFFICIAL SALES INVOICING FOR WEEK 2 SCALE: Clearing PayMongo KYC and issuing BIR Sales Invoices immediately unlocks the banned ₱5,500–₱12,000 Form-2307 corporate/MCN/3PL tier and removes manual bank-transfer friction.",
+    "BUNDLE MULTI-CLIENT BOOKKEEPER RETAINERS ON UNLOCK: Pitch every satisfied ₱6,500 bookkeeper a same-week 3-client/₱15,000 retainer bundle at delivery rather than hunting cold leads on Day 7."
+  ],
+  "daily_logs": [
+    {
+      "day_num": 1,
+      "hour_mark": 24,
+      "free_tool": "Viber + Google Meet + Reddit (r/taxPH) + Named BPI/GCash",
+      "target_persona": "Gen-3 Stalled Kaliwaan Leads & r/taxPH Sole-Prop Sellers",
+      "offer_ticket_php": 6500,
+      "action_taken": "Re-engaged 10 Gen-3 leads who stalled on upfront wire with the new 30-Min Watermarked Kaliwaan offer, posted 1 r/taxPH teardown, and handled 8 thread DMs (19 touches).",
+      "exact_copy": "New rule: send your redacted CSV/receipts, I'll build your COMPLETE watermarked .XLSX workbook in 30 mins, screen-share every tab live, and you only BPI/GCash ₱6,500/₱4,500 after you see your finished numbers.",
+      "market_reaction": "Built 3 full watermarked workbooks (~3 hrs labor): 1 Gen-3 solo bookkeeper unlocked ₱6,500 (Hour 9) and 1 r/taxPH sole-prop unlocked ₱4,500; the 3rd lead stalled ('check ko kay partner').",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 11000,
+      "cumulative_cash_php": 11000
+    },
+    {
+      "day_num": 2,
+      "hour_mark": 48,
+      "free_tool": "Google Maps + Cold Phone/Viber + Google Meet",
+      "target_persona": "NCR Solo Freelance Bookkeepers (Wave 1)",
+      "offer_ticket_php": 6500,
+      "action_taken": "Dialed and Viber-messaged 48 Google Maps solo bookkeepers across Metro Manila pitching the ₱6,500 Desktop Backlog Pass with Watermarked Kaliwaan (48 touches).",
+      "exact_copy": "Zero risk: send 1 anonymized client backlog folder, I build the full 30-COA Trial Balance & P&L watermarked .XLSX in 30 mins—Kaliwaan ₱6,500 via BPI/GCash only when you approve the live screen-share.",
+      "market_reaction": "31 calls unanswered/rejected unknown number (~65% miss rate); 17 connected and 3 sent desktop folders for full watermarked builds. 1 unlocked ₱6,500 immediately; 2 stalled waiting for client/partner sign-off.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 6500,
+      "cumulative_cash_php": 17500
+    },
+    {
+      "day_num": 3,
+      "hour_mark": 72,
+      "free_tool": "E-Com Communities + r/smallbusinessPH + Messenger + Meet",
+      "target_persona": "Sole-Prop Multi-Store Shopee/Lazada/TikTok Sellers",
+      "offer_ticket_php": 8500,
+      "action_taken": "Shared the ₱18,400 RA 11976 multi-store variance case study across 4 seller hubs + r/smallbusinessPH and sent 22 direct DMs offering ₱8,500 Multi-Store Kaliwaan (27 touches).",
+      "exact_copy": "See your full multi-store P&L, disallowed Input VAT, and Shopee payout recon watermarked BEFORE paying a single peso—₱8,500 Kaliwaan unlock via named BPI/GCash.",
+      "market_reaction": "10 replies and 3 full watermarked multi-store builds (~3 hrs operator crunch). 1 multi-store sole-prop settled ₱8,500 on unlock; 2 others stalled after viewing the watermarked screen-share ('Monday na lang pagka-check ng co-owner').",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 8500,
+      "cumulative_cash_php": 26000
+    },
+    {
+      "day_num": 4,
+      "hour_mark": 96,
+      "free_tool": "Messenger/Viber + TikTok Seller Groups",
+      "target_persona": "Days 1–3 Closed Winners & Unincorporated TikTok Sole-Props",
+      "offer_ticket_php": 4500,
+      "action_taken": "Pitched the post-unlock +₱3,500 2nd-Store/Client Add-On to 4 closed buyers and sent 20 targeted DMs to unincorporated TikTok Shop sole-props (24 touches).",
+      "exact_copy": "Since your first workbook cleared cleanly, add your 2nd store or extra month today for +₱3,500 flat—or book a 30-min watermarked TikTok Shop sprint for ₱4,500.",
+      "market_reaction": "9 replies and 2 builds: 1 Day-1/3 buyer immediately added a 2nd store for +₱3,500, and 1 TikTok sole-prop unlocked a ₱4,500 sprint via GCash QR Ph.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 8000,
+      "cumulative_cash_php": 34000
+    },
+    {
+      "day_num": 5,
+      "hour_mark": 120,
+      "free_tool": "Cold Phone/Viber + TikTok Seller FB Groups",
+      "target_persona": "Cebu/Davao Solo Bookkeepers (Wave 2) & TikTok Sole-Props",
+      "offer_ticket_php": 6500,
+      "action_taken": "Executed 42 cold calls/Viber touches to Cebu and Davao solo bookkeepers plus 4 value posts in TikTok seller groups (46 touches).",
+      "exact_copy": "Regional solo bookkeepers: zero upfront transfer—we build your client's full watermarked .XLSX first with matching DTI Business Name proof, then ₱6,500 InstaPay on unlock.",
+      "market_reaction": "15 connected/replied (~64% cold-call miss rate). Built 2 full watermarked files: 1 TikTok sole-prop unlocked ₱4,500 immediately, while the Cebu solo bookkeeper requested 24h to verify DTI credentials before transferring ₱6,500.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 4500,
+      "cumulative_cash_php": 38500
+    },
+    {
+      "day_num": 6,
+      "hour_mark": 144,
+      "free_tool": "Reddit (r/taxPH) + Viber/Phone Follow-ups",
+      "target_persona": "Cebu Regional Bookkeeper & Open Watermarked Leads",
+      "offer_ticket_php": 6500,
+      "action_taken": "Posted a weekend r/taxPH VAT-threshold teardown + 10 DMs and ran 15 follow-up calls on stalled Day 2–5 watermarked builds (26 touches).",
+      "exact_copy": "Your watermarked workbook is already built and verified—clear your ₱6,500/₱4,500 InstaPay transfer today so you enter Monday 100% reconciled.",
+      "market_reaction": "11 replies and 2 new builds: Day 5's Cebu solo bookkeeper completed DTI verification and settled ₱6,500 via InstaPay, and 1 weekend r/taxPH sole-prop unlocked ₱4,500—bringing cumulative cash to ₱49,500 (₱501 short of survival).",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 11000,
+      "cumulative_cash_php": 49500
+    },
+    {
+      "day_num": 7,
+      "hour_mark": 168,
+      "free_tool": "Viber + Google Meet + Named BPI/GCash",
+      "target_persona": "Remaining Stalled Watermarked Builds",
+      "offer_ticket_php": 6500,
+      "action_taken": "Ran 12 final Sunday live screen-share/Viber close sessions on the 4 remaining open watermarked workbooks from Days 2, 3, and 6 before Hour 168.",
+      "exact_copy": "Final 10-min walkthrough of your finished watermarked .XLSX—transfer ₱6,500 via BPI/GCash on the call and I unlock the clean file immediately.",
+      "market_reaction": "5 replies and 1 decisive live Meet close at Hour 161: 1 Day-2 solo bookkeeper finally got client clearance and wired ₱6,500 (crossing ₱50,001 to ₱56,000), while 2 other stalled builds deferred to next week.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 6500,
+      "cumulative_cash_php": 56000
+    }
+  ]
+}

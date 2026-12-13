@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "aling_nena",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.55,
+    "adopt_prob": 60,
+    "share_prob": 28,
+    "retention_prob": 42,
+    "internal_thought": "Batch-uploading 45 supplier receipts at 9 PM worked cleanly for 1701Q, but 12 faded thermal slips failed and 11 credits expired at 24h. Good quarterly tool while Peddlr stays my daily POS.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 31, "content": "Ginawa ko 'tong batching tip mo kagabi Ate Bea para sa 1701Q deadline! Totoo—yung 45 maayos na resibo ko naging malinis na 8-sheet XLSX at balanse agad. Ang sakit lang sa ulo: yung kupas na thermal slips di na kaya ng camera, tapos nag-expire pa 11 credits ko. Solid pang-quarterly close pero Peddlr pa rin ako araw-araw.", "upvotes": 34, "downvotes": 3, "sentiment": 0.25}]
+  },
+  {
+    "agent_id": "mang_boyet",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.08,
+    "adopt_prob": 1,
+    "share_prob": 25,
+    "retention_prob": 1,
+    "internal_thought": "Quarter-end na naman ng BIR. Tama si Tito Bong—95% cashan dito sa Divisoria at walang resibong i-scan. Hard pass habambuhay.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 45, "content": "Lalo ngayong quarter-end ng BIR, tama lang mag-ingat Tito Bong! Dito sa Divisoria 95% cash at walang resibo—bakit kami gagastos ng ₱50 para lang i-record sarili namin sa cloud na hindi naman BIR-accredited? Mas tahimik buhay sa ballpen at notebook.", "upvotes": 48, "downvotes": 4, "sentiment": -0.90}]
+  },
+  {
+    "agent_id": "ate_marites",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.22,
+    "adopt_prob": 5,
+    "share_prob": 20,
+    "retention_prob": 6,
+    "internal_thought": "Wala pa ring 7-day pass or rollover kahit marami nang reklamo! Stay sa Lista PH at Peddlr sa Pavia.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 47, "content": "Tama gid Aling Rosa! Hanggang ngayon walang 7-day pass o rollover—parang pinipilit ka ubusin sa 24 hours kahit may customer sa tindahan o mahina signal sa probinsya. Stay na lang ako sa Lista PH at Peddlr, zero timer at libre habambuhay.", "upvotes": 37, "downvotes": 2, "sentiment": -0.72}]
+  },
+  {
+    "agent_id": "kuya_toto",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.34,
+    "adopt_prob": 18,
+    "share_prob": 12,
+    "retention_prob": 15,
+    "internal_thought": "Umatras muna sa Sweldo sa Davao dahil sa 24h expiry pressure habang nagva-vulcanize + gulo ng cash vale + BIR cloud trail FUD.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 47, "content": "Balak ko sana mag-load ng ₱50 para sa Sweldo payslip ng 3 kong mekaniko ngayong akinse sa Davao, pero umatras muna ako. Bukod sa 24h expiry pressure pag maraming nagpapavulcanize, ang gulo ng cash vale namin at nakaka-praning pa yung usapang BIR cloud trail ni Tito Bong. Pass muna hangga't may 7-day pass.", "upvotes": 22, "downvotes": 2, "sentiment": -0.35}]
+  },
+  {
+    "agent_id": "nanay_lorna",
+    "adoption_state": "CHURNED",
+    "trust_score": 0.42,
+    "adopt_prob": 15,
+    "share_prob": 30,
+    "retention_prob": 12,
+    "internal_thought": "Hindi na nag-reload ngayong akinse dahil nawala yung 34 unused credits after 24h. Pass hangga't hindi 7 days o may rollover.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 47, "content": "Ramdam kita Aling Rosa—hindi na rin ako nag-reload ngayong akinse. Sayang yung 34 credits kong nag-zero out nung isang linggo eh! Kahit accurate yung Resibo Excel (at free ko pa rin na-export yung lumang file ko), pass muna ako hangga't hindi nila ginagawang 7 days o may rollover yung unused credits.", "upvotes": 44, "downvotes": 3, "sentiment": -0.40}]
+  }
+]

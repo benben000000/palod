@@ -1,0 +1,102 @@
+[
+  {
+    "agent_id": "aling_nena",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.68,
+    "adopt_prob": 76,
+    "share_prob": 38,
+    "retention_prob": 72,
+    "internal_thought": "Malaking ginhawa yung 7-day pass, credit rollover, at yung Delete Images button after export—di ko na kailangan magmadali sa gabi at nawala kaba ko sa cloud privacy. Gamit ko pa rin yung libreng Peddlr araw-araw sa bintana, pero tuwing katapusan ng buwan o 1701Q, Palod na talaga gamit ko sa lata ng resibo at sa bagong 1-tap Palengke Non-VAT tag. Sayang lang wala pang direct eBIRForms filing at di pa rin kaya yung sobrang kupas na thermal.",
+    "posts": [
+      {
+        "platform": "FB Group",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 72,
+        "content": "Aling Rosa may 7-day pass na sila at credit rollover via QR Ph, plus may Delete Uploaded Files button na pagka-export ng Excel! Ginawa ko nang monthly/quarterly routine 'to kasama ng bagong Palengke Non-VAT tag—habang Peddlr pa rin ako sa daily POS. Sana lang next time may direct eBIRForms na rin.",
+        "upvotes": 42,
+        "downvotes": 3,
+        "sentiment": 0.58
+      }
+    ]
+  },
+  {
+    "agent_id": "mang_boyet",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.09,
+    "adopt_prob": 1,
+    "share_prob": 20,
+    "retention_prob": 1,
+    "internal_thought": "Kahit lagyan pa nila ng Delete button at Palengke Non-VAT tag, 95% ng benta ko dito sa Divisoria walang resibo at wala akong planong mag-iwan ng QR Ph record para sa simpleng paglilista. Libre notebook, walang internet requirement, walang sabit.",
+    "posts": [
+      {
+        "platform": "FB Group",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 70,
+        "content": "Kahit may Delete button na raw after export Tito Bong, dito sa Divisoria cashan wala naman kaming resibong ii-scan sa 95% ng benta namin. Bakit pa ako magbabayad via QR Ph kung pwede naman sa notebook nang libre at offline?",
+        "upvotes": 33,
+        "downvotes": 4,
+        "sentiment": -0.82
+      }
+    ]
+  },
+  {
+    "agent_id": "ate_marites",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.30,
+    "adopt_prob": 12,
+    "share_prob": 16,
+    "retention_prob": 14,
+    "internal_thought": "Okay, mas makatarungan na yung 7-day pass at rollover kesa dati na 24h expiry. Pero dito sa Pavia mahina pa rin data signal—kailangan pa rin ng upload sa internet at mobile data ang Palod. Kung pang-sari-sari lang na ₱68k/mo, sapat na yung libreng Lista PH at Peddlr na gumagana kahit mahina signal.",
+    "posts": [
+      {
+        "platform": "FB Group",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 68,
+        "content": "Buti naman naglagay na sila ng 7-day pass at rollover, di na gaya nung 24h dati. Pero agree pa rin ako kay Carlo—dito sa Iloilo na mahina signal, hassle pa rin mag-upload ng photos online. Para sa maliit na sari-sari, panalo pa rin yung 100% free na Peddlr at Lista PH.",
+        "upvotes": 26,
+        "downvotes": 2,
+        "sentiment": -0.22
+      }
+    ]
+  },
+  {
+    "agent_id": "kuya_toto",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.45,
+    "adopt_prob": 42,
+    "share_prob": 15,
+    "retention_prob": 32,
+    "internal_thought": "Mas panatag na ko ngayon dahil may Delete Uploaded Files button, Non-CAS working-paper notice, at 7-day pass na walang stress sa oras. Gusto ko na i-testing itong Sabado via QR Ph para sa mga surplus parts receipts at Palengke/informal cash purchases ko. Ang duda ko lang talaga kung kaya ba ng fixed daily-rate Sweldo nila ayusin yung mga cash vale ng mekaniko ko.",
+    "posts": [
+      {
+        "platform": "FB Group",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 69,
+        "content": "Dahil sa Delete-After-Export button, malinaw na Non-CAS banner, at bagong 7-day pass, mukhang susubukan ko na via QR Ph this Saturday sa Davao talyer ko—lalo na yung Palengke/Informal Cash tag sa mga surplus parts. Sana lang di mahirapan yung fixed daily-rate Sweldo nila sa mga cash vale ng 3 mekaniko.",
+        "upvotes": 21,
+        "downvotes": 2,
+        "sentiment": 0.28
+      }
+    ]
+  },
+  {
+    "agent_id": "nanay_lorna",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.62,
+    "adopt_prob": 68,
+    "share_prob": 40,
+    "retention_prob": 64,
+    "internal_thought": "Bumalik ako dahil sa 7-day pass + credit rollover! Hindi na nakaka-pressure ubusin lahat sa isang gabi at walang nasayang na credits. Sobrang laking tulong din nung 1-tap Palengke Non-VAT tag para sa mga itlog, gata, at dahon ng saging na walang resibo. Manual pa rin nga lang pag-file sa eBIRForms at ini-edit ko pa rin Benta captions para may Kapampangan touch.",
+    "posts": [
+      {
+        "platform": "FB Group",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 72,
+        "content": "Update Aling Rosa: bumalik ako dahil sa bagong 7-day pass + rollover via QR Ph! Di na nasayang yung credits ko habang nagbe-bake ako ng weekend batch, at panalo yung 1-tap Palengke / Informal Cash tag para sa mga pamalengke sa Pampanga na walang resibo. Manual pa rin eBIRForms filing pero laking bawas sa sakit ng ulo.",
+        "upvotes": 39,
+        "downvotes": 2,
+        "sentiment": 0.54
+      }
+    ]
+  }
+]

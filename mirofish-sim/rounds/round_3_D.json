@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "carlo_pos",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.14,
+    "adopt_prob": 2,
+    "share_prob": 87,
+    "retention_prob": 3,
+    "internal_thought": "Marco Fintech exposed the PayMongo fee floor and Palod still keeps 24h expiry. Perfect moment to push Peddlr/Lista zero-cost permanence.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 50, "content": "Spot on @marco_fintech! ₱10–₱15 agad kinakain ng PayMongo fee sa bawat ₱50, tapos hanggang ngayon hindi pa rin binabago ng Palod yung 24-hour expiration kahit quarter-end tax rush na! Sa Peddlr at Lista PH na lang kayo: ₱0 forever, walang PayMongo tax, walang countdown timer!", "upvotes": 141, "downvotes": 17, "sentiment": -0.86}]
+  },
+  {
+    "agent_id": "atty_taxwatch",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.27,
+    "adopt_prob": 7,
+    "share_prob": 83,
+    "retention_prob": 9,
+    "internal_thought": "Math is accurate per Kuya Jun CPA, but quarter-end rush amplifies missing RA 10173 Delete My Data button and explicit Non-CAS warning.",
+    "posts": [{"platform": "FB Page", "action_type": "REPLY", "reply_to_post_id": 48, "content": "I respect Kuya Jun CPA's audit (#48)—matino talaga yung deterministic accounting math nila compared to raw LLMs. Pero ngayong BIR quarter-end rush, mas lalong delikado yung katahimikan ng Palod sa compliance side: WALA pa ring explicit RA 10173 'Delete My Data' button, walang transparent Data Retention schedule, at walang bold Non-CAS disclaimer sa exports!", "upvotes": 118, "downvotes": 15, "sentiment": -0.61}]
+  },
+  {
+    "agent_id": "tito_bong",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.08,
+    "adopt_prob": 1,
+    "share_prob": 93,
+    "retention_prob": 2,
+    "internal_thought": "Using @atty_taxwatch's missing Delete My Data warning to terrify cash sellers away from uploading 3 months of quarter-end receipts.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 45, "content": "BABALA SA QUARTER-END RUSH!! Nabasa niyo ba sabi ni @atty_taxwatch (#44)? WALA PALANG 'DELETE MY DATA' BUTTON YUNG PALOD!! Nagpa-panic kayo ngayon sa 1701Q, i-upload niyo 3 months ng resibo, tapos hindi niyo pala mabubura sa server nila?! Instant Oplan Kandado risk pag na-subpoena! Huwag magpa-trap!", "upvotes": 194, "downvotes": 34, "sentiment": -0.95}]
+  },
+  {
+    "agent_id": "gem_diy",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.16,
+    "adopt_prob": 6,
+    "share_prob": 54,
+    "retention_prob": 7,
+    "internal_thought": "Commenters calling out my Sheets formula on 50 crumpled receipts, so defending by advising 5-receipt mini-batches in ChatGPT.",
+    "posts": [{"platform": "TikTok", "action_type": "REPLY", "reply_to_post_id": 36, "content": "Sa mga nagko-comment na nag-fail daw yung Google Sheets formula ko sa 50 quarter-end receipts vs @kuya_migs (#36)—malamang sabay-sabay niyo pinasok sa isang prompt yung 50 photos! Batch niyo lang ng tag-5 receipts per prompt, tapos manual check VAT-exempt items. Libre pa rin kaysa sa ₱50 na nag-eexpire in 24h!", "upvotes": 67, "downvotes": 92, "sentiment": -0.49}]
+  },
+  {
+    "agent_id": "aling_rosa",
+    "adoption_state": "CHURNED",
+    "trust_score": 0.24,
+    "adopt_prob": 18,
+    "share_prob": 76,
+    "retention_prob": 11,
+    "internal_thought": "Peddlr/Lista works daily for free, pero 1701Q quarter-end encoding of 45 crumpled supplier slips is miserable without Resibo—still won't buy 24h expiry though.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 43, "content": "Naka-Peddlr at Lista na rin ako ngayon dahil libre at walang nakaka-stress na 24-hour countdown! Pero magpapakatotoo lang ako ngayong 1701Q rush—nakakabaliw pa rin mag-encode isa-isa ng 45 na gusot na supplier receipts! Doon ko na-miss yung Resibo Trial Balance ng Palod. Kung ginawa lang sana nilang 7 days o kahit 72 hours yung ₱50 sachet nila instead of 24h expiry, bumili na ulit ako kagabi!", "upvotes": 162, "downvotes": 8, "sentiment": -0.34}]
+  }
+]

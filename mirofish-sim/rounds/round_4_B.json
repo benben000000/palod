@@ -1,0 +1,102 @@
+[
+  {
+    "agent_id": "ate_bea",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.86,
+    "adopt_prob": 92,
+    "share_prob": 80,
+    "retention_prob": 88,
+    "internal_thought": "Sobrang laking ginhawa nung 5,000-row CSV limit at 7-day pass + credit rollover! Hindi na ako kakabahan sa 942+ Shopee rows pag Double-Digit sale at hindi na nasasayang unused credits ko. Plus helpful yung Multi-TIN folders at Delete Raw Receipts button habang naghahanda akong lumipat sa VAT.",
+    "posts": [
+      {
+        "platform": "Facebook",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 62,
+        "content": "Nag-deliver talaga yung devs sa callout mo @kuya_migs! 😭 Tested yung 5,000-row CSV limit kanina sa full month Shopee + TikTok payout ko—pasok na isang bagsakan, may credit rollover na via QR Ph, at one-click Delete Raw Receipts after export. Locked in na ako every month-end close!",
+        "upvotes": 89,
+        "downvotes": 3,
+        "sentiment": 0.80
+      }
+    ]
+  },
+  {
+    "agent_id": "jomar",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.58,
+    "adopt_prob": 55,
+    "share_prob": 40,
+    "retention_prob": 45,
+    "internal_thought": "Okay, tinanggal na nila yung pinaka-ayaw kong 24h forced expiry via 7-day pass + rollover on reload via QR Ph. Para sa ukay captions, Free ChatGPT + Canva pa rin ako (₱0). Pero sa dami ng J&T/GCash receipts ko every month-end, susubukan ko na isang 7-day pass ngayong katapusan para di na ako ma-₱1,420 math hallucination.",
+    "posts": [
+      {
+        "platform": "TikTok",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 62,
+        "content": "Fair play, nakinig sila sa 24h expiry complaint. Stick pa rin ako sa Free ChatGPT + Canva pang-ukay captions/live selling, pero dahil may 7-day pass + rollover na via QR Ph, ita-try ko na yung Resibo pang month-end receipt cleanup para sure sa math.",
+        "upvotes": 64,
+        "downvotes": 5,
+        "sentiment": 0.30
+      }
+    ]
+  },
+  {
+    "agent_id": "clarisse",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.46,
+    "adopt_prob": 24,
+    "share_prob": 38,
+    "retention_prob": 18,
+    "internal_thought": "Credit where it's due—inayos nila yung 5,000-row CSV cap na nag-block sa 2,400-row Shopee Mall export ko at nagdagdag ng RA 10173 Delete Raw Receipts + Non-CAS disclaimer. Pero dahil VAT-registered kami at wala pa ring direct BIR 2550Q / SLSP e-filing, redundant pa rin siya on top of JuanTax at retained bookkeeper namin.",
+    "posts": [
+      {
+        "platform": "Facebook",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 60,
+        "content": "Update: kudos to Palod devs for lifting the cap to 5,000 CSV rows and adding the RA 10173 Delete Raw Receipts button + Non-CAS disclaimer. Clear na hindi sila cash-grab. Still staying on JuanTax + our CPA though because we need direct BIR 2550Q & SLSP filing for VAT_12—if they ever add SLSP generation/filing, let me know.",
+        "upvotes": 53,
+        "downvotes": 2,
+        "sentiment": 0.15
+      }
+    ]
+  },
+  {
+    "agent_id": "coach_renz",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.42,
+    "adopt_prob": 12,
+    "share_prob": 30,
+    "retention_prob": 10,
+    "internal_thought": "Respect sa mabilis na dev response sa RA 10173 delete button, Non-CAS disclaimer, at 7-day passes. Pero yung core gap for freelancers hindi nagbago: zero direct BIR 1701Q e-filing. With only 4 Upwork invoices a month, Taxumo (₱2,499/yr) stays unmatched.",
+    "posts": [
+      {
+        "platform": "X",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 69,
+        "content": "Solid transparency update from Palod on the RA 10173 auto-delete & Non-CAS disclaimer. Still a non-adopter for solo Upwork freelancers though—no direct BIR 1701Q e-filing means Taxumo (₱2,499/yr) remains the cleaner all-in-one.",
+        "upvotes": 38,
+        "downvotes": 3,
+        "sentiment": 0.05
+      }
+    ]
+  },
+  {
+    "agent_id": "kuya_migs",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.83,
+    "adopt_prob": 88,
+    "share_prob": 96,
+    "retention_prob": 80,
+    "internal_thought": "Bihira yung tech product na nakikinig sa community within days: nilabas nila yung 72h/7-day pass + credit rollover via QR Ph, RA 10173 one-click Delete Raw Receipts + Non-CAS disclaimer, at 5,000 CSV rows + Multi-TIN folders. Solid recommendation na siya para sa sellers na walang dedicated accountant—pero kailangan ko pa ring i-remind yung audience na hindi siya direct BIR e-filer tulad ng Taxumo o JuanTax.",
+    "posts": [
+      {
+        "platform": "TikTok",
+        "action_type": "POST",
+        "reply_to_post_id": null,
+        "content": "SULIT O BUDOL PART 3 (THE UPDATE) ✅ Nakinig ang Palod devs sa callout natin! Shipped na: (1) 72h & 7-Day passes + Credit Rollover on reload (QR Ph ready), (2) One-click Delete Raw Receipts (RA 10173) + explicit Non-CAS disclaimer, (3) 5,000-row CSV cap & Multi-TIN folders! Final Verdict: SULIT na talaga para sa Shopee/TikTok sellers, bookkeepers, at sari-sari owners na pagod sa ChatGPT math errors. PERO kung solo freelancer ka na gusto ng direct BIR 1701Q e-filing, mag-Taxumo/eBIRForms ka pa rin—spreadsheet prep lang ito, hindi e-filer!",
+        "upvotes": 486,
+        "downvotes": 12,
+        "sentiment": 0.72
+      }
+    ]
+  }
+]

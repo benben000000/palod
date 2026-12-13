@@ -1,0 +1,147 @@
+[
+  {
+    "agent_id": "aling_nena",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.71,
+    "adopt_prob": 78,
+    "share_prob": 42,
+    "retention_prob": 75,
+    "internal_thought": "Dalawang buwan na at klaro na pwesto ng Palod sa tindahan ko: libreng Peddlr pa rin sa araw-araw na benta, tapos isang 7-day rollover pass via QR Ph tuwing buwanang close at quarter-end para sa Resibo, Palengke Non-VAT tag, at 8-sheet Excel. Pinipindot ko agad yung Delete Images button after export. ₱50 to ₱60 sulit na para sa 60–80 credits na may rollover; pag umabot ng ₱149 mahal na para sa sari-sari.",
+    "pricing_vote": {
+      "too_cheap_php": 20,
+      "bargain_php": 50,
+      "getting_expensive_php": 99,
+      "too_expensive_php": 149,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 100,
+      "rationale": "At ₱95k/mo gross sari-sari revenue (~15-20% net margin), ₱50–₱60 for a 7-day 60–80 credit rollover pass via QR Ph is an easy monthly/quarterly close expense alongside free Peddlr; ₱149+ feels like a regular subscription I'd avoid."
+    },
+    "posts": [
+      {
+        "platform": "FB Group",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 97,
+        "content": "Pareho tayo ng diskarte Aling Rosa! Day 60 na at ito na talaga naging sistema ko sa Cavite: Peddlr (free) sa daily counter, tapos Palod 7-day rollover pass via QR Ph tuwing katapusan ng buwan para sa Resibo + Palengke Non-VAT tag + Delete files after export. Basta nasa ₱50–₱60 ang 7-day 60–80 credit pass, sulit na sulit.",
+        "upvotes": 47,
+        "downvotes": 3,
+        "sentiment": 0.56
+      }
+    ]
+  },
+  {
+    "agent_id": "mang_boyet",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.07,
+    "adopt_prob": 1,
+    "share_prob": 18,
+    "retention_prob": 1,
+    "internal_thought": "Tama si Tito Bong—kahit may 'One-Click Delete' pa yan, sino nakakasiguro sa cloud backups? Dito sa Divisoria 95% cashan at walang resibo, wala rin akong budget na ilalaan kahit piso sa mga accounting app. Notebook at ballpen pa rin.",
+    "pricing_vote": {
+      "too_cheap_php": 0,
+      "bargain_php": 0,
+      "getting_expensive_php": 0,
+      "too_expensive_php": 0,
+      "preferred_model": "none",
+      "max_monthly_spend_php": 0,
+      "rationale": "Operates 95% unreceipted cash in Divisoria with high BIR/audit paranoia; zero use case for receipt OCR or cloud working papers at any price."
+    },
+    "posts": [
+      {
+        "platform": "FB Group",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 95,
+        "content": "Korek Tito Bong, hindi mo makikita kung may soft delete o backup sa cloud yan. Sa aming mga 95% cashan sa Divisoria na walang resibo, kahit gawin pang ₱10 yan hindi kami magbabayad para mag-upload ng records online. Papel at ballpen pa rin ang pinakaligtas.",
+        "upvotes": 39,
+        "downvotes": 7,
+        "sentiment": -0.85
+      }
+    ]
+  },
+  {
+    "agent_id": "ate_marites",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.28,
+    "adopt_prob": 8,
+    "share_prob": 15,
+    "retention_prob": 8,
+    "internal_thought": "Pang-malakihang tindahan o may bookkeeper siguro bagay yang Palod, pero sa ₱68k/mo sari-sari ko sa Pavia na laging mahina signal, mas praktikal pa rin yung libreng Lista PH at Peddlr. Ayoko magbayad para sa app na kailangan pa ng malakas na data upload.",
+    "pricing_vote": {
+      "too_cheap_php": 0,
+      "bargain_php": 0,
+      "getting_expensive_php": 0,
+      "too_expensive_php": 0,
+      "preferred_model": "none",
+      "max_monthly_spend_php": 0,
+      "rationale": "At ₱68k/mo in rural Iloilo with weak mobile signal, free Peddlr and Lista PH already cover daily tracking; paying for cloud uploads offers zero ROI."
+    },
+    "posts": [
+      {
+        "platform": "FB Group",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 93,
+        "content": "Agree pa rin kay Carlo. Sa mga maliliit na sari-sari sa probinsya na mahina signal gaya dito sa Pavia, hindi namin kailangan magbayad para sa 8-sheet Excel. Yung libreng Peddlr at Lista PH na gumagana kahit mahina data, sapat na sapat na sa ₱0.",
+        "upvotes": 28,
+        "downvotes": 3,
+        "sentiment": -0.28
+      }
+    ]
+  },
+  {
+    "agent_id": "kuya_toto",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.50,
+    "adopt_prob": 46,
+    "share_prob": 18,
+    "retention_prob": 45,
+    "internal_thought": "Sinubukan ko na nung isang Sabado sa talyer: okay yung Resibo + Palengke Non-VAT tag para sa mga pinamiling patch, balbula, at surplus parts—malinis yung expense summary. Pero yung Sweldo module iniwan ko na rin kasi di tugma yung fixed daily DTR sa mga pa-vale at porsyento ng tatlo kong mekaniko. Gagamitin ko lang 'to pa-minsan-minsan sa Resibo kung may extra pera, mas okay pa sana kung parang Smart Magic Data na walang expiry talaga kahit di mag-reload.",
+    "pricing_vote": {
+      "too_cheap_php": 25,
+      "bargain_php": 50,
+      "getting_expensive_php": 85,
+      "too_expensive_php": 120,
+      "preferred_model": "magic_no_expiry_credits",
+      "max_monthly_spend_php": 50,
+      "rationale": "Only uses Resibo sporadically for auto/vulcanizing parts expenses after dropping Sweldo (weekly cash vales don't fit fixed daily DTR); strongly prefers no-expiry credits capped at ₱50/mo."
+    },
+    "posts": [
+      {
+        "platform": "FB Group",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 87,
+        "content": "Honest Day-60 feedback galing Davao talyer: tinuloy ko lang yung Resibo + Palengke Non-VAT tag para sa surplus parts at gulong supplies, pero binitawan ko na yung Sweldo dahil puro cash vale at porsyento mga mekaniko ko (di akma sa fixed daily DTR). Okay yung ₱50 7-day rollover pass, pero sana magkaroon din ng parang Magic Data no-expiry credits.",
+        "upvotes": 31,
+        "downvotes": 2,
+        "sentiment": 0.16
+      }
+    ]
+  },
+  {
+    "agent_id": "nanay_lorna",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.64,
+    "adopt_prob": 66,
+    "share_prob": 38,
+    "retention_prob": 62,
+    "internal_thought": "Sakto sa seasonal pastry business ko yung 7-day 60–80 credit rollover pass via QR Ph—kapag peak orders lang ako naglo-load ng ₱50–₱60, tapos pag matumal na linggo ₱0 gastos ako at naghihintay lang yung na-rollover pag reload ko ulit. Ginagamit ko yung Resibo + Palengke tag sa asukal at gata, at pinipindot Delete after export. Yung Benta captions manual ko pa rin inaayos at manual pa rin eBIRForms.",
+    "pricing_vote": {
+      "too_cheap_php": 25,
+      "bargain_php": 60,
+      "getting_expensive_php": 100,
+      "too_expensive_php": 150,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 120,
+      "rationale": "Seasonal pastry orders spike 1-2 weeks per month; a ₱50–₱60 7-day 60–80 credit rollover pass via QR Ph fits peak weeks cleanly while allowing ₱0 spend during slow weeks."
+    },
+    "posts": [
+      {
+        "platform": "FB Group",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 87,
+        "content": "Tumpak Kuya Migs! Day 60 ko bilang pastry reseller sa Pampanga: bumibili lang ako ng 7-day rollover pass via QR Ph kapag malakas ang order sa weekend, tapos ₱0 gastos pag matumal. Panalo yung Palengke Non-VAT tag at Delete button, kahit manual pa rin ako mag-edit ng Benta Taglish captions at mag-file sa eBIRForms. ₱50–₱60 ang pinaka-sweet spot.",
+        "upvotes": 43,
+        "downvotes": 2,
+        "sentiment": 0.50
+      }
+    ]
+  }
+]

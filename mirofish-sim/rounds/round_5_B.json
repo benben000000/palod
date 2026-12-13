@@ -1,0 +1,147 @@
+[
+  {
+    "agent_id": "ate_bea",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.88,
+    "adopt_prob": 94,
+    "share_prob": 82,
+    "retention_prob": 90,
+    "internal_thought": "Day 60 na at ito na naging month-end SOP ko. Naghahanda na ako sa VAT transition dahil lumalagpas na sa ₱3M annualized sales ko sa TikTok at Shopee, at sobrang laking tipid ng Palod vs ₱3,500–₱5,000/mo accounting retainer para lang sa pag-clean up ng 5,000-row CSVs at RA 11976 receipts. Kahit maging ₱99 yung 7-day rollover pass, sulit pa rin sa akin basta i-preserve yung rollover.",
+    "posts": [
+      {
+        "platform": "Facebook",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 98,
+        "content": "Same workflow na rin sa shop ko @kuya_jun_cpa! Gamit ko yung 7-day rollover pass + 5,000-row CSV every month-end bago ipasa sa bookkeeper ko para sa VAT transition prep ko. Saved me from paying ₱4k/mo just for manual TikTok/Shopee encoding.",
+        "upvotes": 71,
+        "downvotes": 2,
+        "sentiment": 0.82
+      }
+    ],
+    "pricing_vote": {
+      "too_cheap_php": 35,
+      "bargain_php": 99,
+      "getting_expensive_php": 199,
+      "too_expensive_php": 299,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 200,
+      "rationale": "At ₱270k/mo transitioning past the ₱3M VAT cliff, a ₱99 7-day ~80-100 credit rollover pass via QR Ph is a clear bargain vs ₱3,500+/mo bookkeeping retainers; at ₱299+ per pass it starts losing its tingi advantage."
+    }
+  },
+  {
+    "agent_id": "jomar",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.66,
+    "adopt_prob": 68,
+    "share_prob": 45,
+    "retention_prob": 58,
+    "internal_thought": "Ginamit ko na yung isang 7-day pass nitong katapusan para sa ~45 ukay bale + J&T/GCash receipts ko. Di pa rin ako gagamit ng Benta kasi ₱0 lang ChatGPT + Canva sa captions, pero sa Resibo ayoko nang bumalik sa manual encoding na may risk ng math error. Buti may rollover yung natirang 22 credits ko for next month's reload.",
+    "posts": [
+      {
+        "platform": "TikTok",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 96,
+        "content": "Totoo yan @gem_diy—sa captions & Canva posters libre pa rin tayo sa ChatGPT/Canva, pero nung triny ko sa 45 gusot na J&T/ukay receipts yung 7-day rollover pass, nakatulog ako nang maaga vs mag-debug ng Google Sheets 💀 Solid pang once-a-month receipt cleanup.",
+        "upvotes": 67,
+        "downvotes": 4,
+        "sentiment": 0.45
+      }
+    ],
+    "pricing_vote": {
+      "too_cheap_php": 25,
+      "bargain_php": 59,
+      "getting_expensive_php": 99,
+      "too_expensive_php": 149,
+      "preferred_model": "magic_no_expiry_credits",
+      "max_monthly_spend_php": 75,
+      "rationale": "I still rely on Free ChatGPT + Canva for Benta captions, so I only pay once a month for Resibo receipt cleanup. ₱59 for a 7-day rollover pass feels fair, ₱149 is too expensive for an ₱85k/mo ukay store, and true no-expiry tingi credits would fit micro-sellers best."
+    }
+  },
+  {
+    "agent_id": "clarisse",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.48,
+    "adopt_prob": 18,
+    "share_prob": 35,
+    "retention_prob": 12,
+    "internal_thought": "Day 60 check: maganda na yung updates nila (5,000 CSV rows, Delete Raw Receipts, 7-day rollover), pero walang pagbabago sa core bottleneck ng VAT_12 distributor—wala pa ring BIR 2550Q at SLSP generation/e-filing. Hindi ko ipagpapalit yung JuanTax + CPA workflow namin for an extra Excel step.",
+    "posts": [
+      {
+        "platform": "Facebook",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 87,
+        "content": "Accurate segmentation @kuya_migs. Happy for micro/non-VAT sellers and bookkeepers na nakakatipid sa Resibo, pero for VAT_12 Shopee Mall stores doing 2,500+ orders/mo, JuanTax + CPA still wins because Palod doesn't generate or file BIR 2550Q / SLSP.",
+        "upvotes": 49,
+        "downvotes": 2,
+        "sentiment": 0.10
+      }
+    ],
+    "pricing_vote": {
+      "too_cheap_php": 0,
+      "bargain_php": 0,
+      "getting_expensive_php": 0,
+      "too_expensive_php": 0,
+      "preferred_model": "none",
+      "max_monthly_spend_php": 0,
+      "rationale": "Refusing to pay on top of existing JuanTax + retained CPA fees. Without direct BIR 2550Q and SLSP e-filing for VAT_12 distributors, a standalone prep export adds duplicate effort."
+    }
+  },
+  {
+    "agent_id": "coach_renz",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.45,
+    "adopt_prob": 8,
+    "share_prob": 32,
+    "retention_prob": 8,
+    "internal_thought": "Two months in, malinaw na yung market split: pang-receipt-heavy sellers at bookkeepers si Palod, pero para sa solo Upwork freelancer na 4 clean USD invoices/mo under 8% flat rate, unbeatable pa rin ang ₱2,499/yr Taxumo with direct BIR 1701Q filing.",
+    "posts": [
+      {
+        "platform": "X",
+        "action_type": "COMMENT",
+        "reply_to_post_id": 87,
+        "content": "Day 60 reality check: Palod clearly found its lane with receipt-heavy Shopee/TikTok sellers & CPAs. For solo Upwork freelancers with 4 invoices/mo on 8% flat rate, Taxumo (₱2,499/yr) still takes the W because it actually files BIR 1701Q online.",
+        "upvotes": 54,
+        "downvotes": 3,
+        "sentiment": 0.05
+      }
+    ],
+    "pricing_vote": {
+      "too_cheap_php": 0,
+      "bargain_php": 0,
+      "getting_expensive_php": 0,
+      "too_expensive_php": 0,
+      "preferred_model": "none",
+      "max_monthly_spend_php": 0,
+      "rationale": "Taxumo at ₱2,499/yr (~₱208/mo) already files my BIR 1701Q directly. With only 4 digital Upwork invoices a month, I have zero need for receipt OCR or extra spreadsheet prep."
+    }
+  },
+  {
+    "agent_id": "kuya_migs",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.85,
+    "adopt_prob": 86,
+    "share_prob": 95,
+    "retention_prob": 82,
+    "internal_thought": "Day 60 equilibrium na at kitang-kita sa comment section kung saan tumama at sumablay si Palod: panalo siya sa Shopee/TikTok sellers (@ate_bea), quarterly sari-sari batching (@aling_rosa), at CPA intake prep (@kuya_jun_cpa) after ng 7-day rollover + 5,000-row fix. Pero di siya para sa Taxumo freelancers o VAT_12 SLSP filers. Pricing sweet spot: ₱79–₱99 lang para walang budol backlash.",
+    "posts": [
+      {
+        "platform": "TikTok",
+        "action_type": "POST",
+        "reply_to_post_id": null,
+        "content": "DAY 60 VERDICT: SINO TALAGA ANG DAPAT GUMAMIT NG PALOD? 📊 After 2 months ng bardagulan, ito ang totoong hatol: PANALO ito para sa (1) TikTok/Shopee sellers na 500–5,000 orders/mo tulad ni @ate_bea, (2) Sari-sari/ukay owners na nagba-batch monthly/quarterly tulad ni @aling_rosa, at (3) CPAs na pang-pre-audit ng resibo. SKIP ito kung solo freelancer ka na naka-Taxumo for direct 1701Q filing, VAT Mall seller na need ng SLSP/2550Q e-filing, o pure AI captions lang hanap mo (libre ChatGPT!). Sweet spot price para di maging budol: ₱79–₱99 for a 7-Day ~80-credit rollover pass via QR Ph—lagpas ₱150–₱199, talo na sa annual tax apps!",
+        "upvotes": 528,
+        "downvotes": 15,
+        "sentiment": 0.70
+      }
+    ],
+    "pricing_vote": {
+      "too_cheap_php": 30,
+      "bargain_php": 79,
+      "getting_expensive_php": 149,
+      "too_expensive_php": 199,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 150,
+      "rationale": "₱79 for a 7-day ~60-100 credit rollover pass via QR Ph preserves the accessible tingi hook and avoids budol backlash; above ₱149-₱199 per pass, Pinoy MSMEs immediately compare it unfavorably against annual e-filing subscriptions like Taxumo."
+    }
+  }
+]

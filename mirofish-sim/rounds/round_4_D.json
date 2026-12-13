@@ -1,0 +1,102 @@
+[
+  {
+    "agent_id": "carlo_pos",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.17,
+    "adopt_prob": 3,
+    "share_prob": 82,
+    "retention_prob": 4,
+    "internal_thought": "Palod pivoted fast to 72-hour and 7-day passes with QR Ph and credit rollover to win back users like Aling Rosa. Clever damage control, but the core flaw for micro-retailers remains: why pay a single peso for bookkeeping passes when Peddlr and Lista PH are 100% free forever? 90% of sari-sari stores don't need 5,000-row CSV caps or isolated per-TIN folders.",
+    "posts": [
+      {
+        "platform": "facebook_group",
+        "action_type": "reply",
+        "reply_to_post_id": 68,
+        "content": "Nag-adjust na nga sila sa 72-hour / 7-day pass at QR Ph rollover—pero huwag tayo malito sa marketing. Kahit gawin pang 30 days yan, MAY BAYAD PA RIN! Sa Peddlr at Lista PH, ₱0 pa rin ang daily sales, inventory, at utang tracker—walang pass, walang reload, walang credit rollover na kailangan isipin. Yang 5,000-row CSV at per-TIN folders pang-bookkeeper yan, hindi pang-sari-sari store na ₱150 lang tubo sa isang araw!",
+        "upvotes": 118,
+        "downvotes": 29,
+        "sentiment": -0.78
+      }
+    ]
+  },
+  {
+    "agent_id": "atty_taxwatch",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.52,
+    "adopt_prob": 34,
+    "share_prob": 68,
+    "retention_prob": 41,
+    "internal_thought": "Credit where it's due: Palod actually addressed my exact Round 3 critiques (#69) by adding a one-click 'Delete Raw Files After Export', a prominent Non-CAS disclaimer, and isolated per-TIN folders. My trust moves up significantly, though I remain cautious until their named Data Protection Officer (DPO) contact and NPC registration details are publicly verifiable.",
+    "posts": [
+      {
+        "platform": "facebook_page",
+        "action_type": "reply",
+        "reply_to_post_id": 69,
+        "content": "UPDATE sa #69: Credit where credit is due—nakinig ang Palod team. Nailagay na nila ang one-click 'Delete Raw Files After Export' under RA 10173, malinaw na Non-CAS disclaimer sa exports, at isolated per-TIN folders para sa multi-client bookkeepers. With these safeguards in place, cautiously acceptable na ito as a pre-filing working-paper aid—provided na ma-verify natin ang public DPO contact at NPC registration nila. Tandaan pa rin: working paper lang ito, sa eBIRForms/eFPS pa rin ang official filing.",
+        "upvotes": 164,
+        "downvotes": 11,
+        "sentiment": 0.28
+      }
+    ]
+  },
+  {
+    "agent_id": "tito_bong",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.05,
+    "adopt_prob": 0,
+    "share_prob": 91,
+    "retention_prob": 0,
+    "internal_thought": "Gumawa lang ng 'Delete' button naniwala na agad yung iba?! Kalokohan! Sa IT, alam natin yung 'soft delete'—tinatanggal lang sa screen mo pero nakatago pa rin sa server backup o database log nila! Lalo na may isolated per-TIN folders na—mas madali pa nga i-profile per TIN kung sakaling may humingi ng records! Never ako gagamit nito.",
+    "posts": [
+      {
+        "platform": "facebook_group",
+        "action_type": "reply",
+        "reply_to_post_id": 70,
+        "content": "Huwag kayo magpapaniwala sa bagong 'One-Click Delete' button na yan mga boss!! 😂 Sino nagsabing TOTOONG dine-delete sa server nila yung mga resibo niyo?! Baka sa screen niyo lang nawala pero naka-save pa rin sa cloud backup logs nila! Lalo na ngayon may 'Isolated Per-TIN Folders' na—wow, naka-folder na per TIN yung totoong benta niyo?! Mas madali pang i-bundle kung may audit! Stick to physical logbook at cash drawer, zero digital footprint!",
+        "upvotes": 121,
+        "downvotes": 58,
+        "sentiment": -0.92
+      }
+    ]
+  },
+  {
+    "agent_id": "gem_diy",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.19,
+    "adopt_prob": 11,
+    "share_prob": 42,
+    "retention_prob": 12,
+    "internal_thought": "Okay, I lost that TikTok round against Migs (#62)—too many viewers actually tested 50 crumpled quarter-end receipts in ChatGPT Free and roasted my 5-by-5 batching workaround in the comments. I won't shill Palod, so I'll reframe my channel around 'ChatGPT + Prompt Pack for clean small batches' while admitting paying for a 7-day pass is just paying for convenience.",
+    "posts": [
+      {
+        "platform": "tiktok",
+        "action_type": "reply",
+        "reply_to_post_id": 62,
+        "content": "Okay fair @kuya_migs (#62), nakita ko yung comments ng mga nag-try ng 50 lukot na thermal receipts sa Free ChatGPT—nakaka-stress nga mag-batch ng tag-5 kung sabog yung resibo 😅 Ganito na lang: kung 5–10 malinis na invoices lang per week, solid pa rin yung libre kong ChatGPT + Google Sheets prompt pack. Pero kung tambak kayo ng 50+ crumpled receipts for quarterly close, I guess dun na lang pumapasok yung 7-Day Palod pass kung willing kayo magbayad for convenience.",
+        "upvotes": 88,
+        "downvotes": 41,
+        "sentiment": -0.22
+      }
+    ]
+  },
+  {
+    "agent_id": "aling_rosa",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.64,
+    "adopt_prob": 78,
+    "share_prob": 69,
+    "retention_prob": 66,
+    "internal_thought": "Seryoso?! Pinakinggan nila yung reklamo ko sa #72! May 7-Day Sachet Pass na via QR Ph at nagro-rollover yung unused credits pag nag-reload! Hindi ko kailangan iwan yung libreng Peddlr para sa daily tinda at utang—gagamitin ko lang yung 7-Day Palod pass tuwing quarterly 1701Q close para isang bagsakan lahat ng supplier receipts ko, tapos click 'Delete Raw Files' pagkatapos ma-export yung Excel!",
+    "posts": [
+      {
+        "platform": "facebook_group",
+        "action_type": "reply",
+        "reply_to_post_id": 72,
+        "content": "HALA TOTOO NGA!! Pinakinggan nila yung #72 rant ko 😭 May 7-Day Pass na via QR Ph tapos may credit rollover pa on reload + Delete Raw Files button! Nag-try ulit ako kanina para tapusin yung 45 supplier receipts ko sa 1701Q—sa wakas hindi na ako naghahabol ng 10 PM curfew! Ito na yung combo ko ngayon: libreng Peddlr pa rin sa araw-araw na benta at utang sa tindahan, tapos 7-Day Palod pass tuwing quarterly tax close. Sulit na finally!",
+        "upvotes": 187,
+        "downvotes": 12,
+        "sentiment": 0.67
+      }
+    ]
+  }
+]

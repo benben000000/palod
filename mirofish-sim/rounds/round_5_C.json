@@ -1,0 +1,147 @@
+[
+  {
+    "agent_id": "chef_marco",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.83,
+    "adopt_prob": 94,
+    "share_prob": 75,
+    "retention_prob": 90,
+    "internal_thought": "Day 60 check: two full Akinse/Katapusan payroll cycles and quarter-end close done cleanly. Sweldo overnight DTR + GrabFood CSV + 1-tap Palengke cash tag is now muscle memory on payday, and the ₱3M VAT cliff gauge forced me to actually start setting aside cash for VAT registration next quarter. A 7-day rollover pass around ₱99–₱149 twice a month fits carinderia margins without hurting.",
+    "pricing_vote": {
+      "too_cheap_php": 49,
+      "bargain_php": 99,
+      "getting_expensive_php": 199,
+      "too_expensive_php": 299,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 250,
+      "rationale": "At ₱99 for a 7-day rollover pass, loading twice a month for Akinse and Katapusan (₱198/mo) easily beats spending my Sunday night manually computing overnight kitchen DTRs and 40 daily palengke slips; above ₱250/mo it starts eating into thin carinderia margins."
+    },
+    "posts": [
+      {
+        "platform": "facebook",
+        "action_type": "reply",
+        "reply_to_post_id": 98,
+        "content": "Day 60 update: dalawang full Akinse/Katapusan cycles na akong naka-7-day rollover pass. Yung combo ng Sweldo overnight DTR, GrabFood CSV, at 1-tap Palengke Cash tag ang nagpabilis ng close namin—pati VAT prep nakapag-budget na ako. For me ₱99–₱129 per 7-day pass ang sweet spot.",
+        "upvotes": 41,
+        "downvotes": 1,
+        "sentiment": 0.75
+      }
+    ]
+  },
+  {
+    "agent_id": "dra_camille",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.84,
+    "adopt_prob": 92,
+    "share_prob": 68,
+    "retention_prob": 89,
+    "internal_thought": "Day 60 and our clinic workflow is completely dialed in: my receptionist scans dental supply and lab invoices across the week on the 7-day pass, we export the 8-sheet .XLSX to our ₱5k/mo retainer bookkeeper, and immediately hit 'Delete Uploaded Files After Export' for patient/clinic privacy. Saving ~₱4k+ per quarter in disallowed Input VAT makes even ₱149–₱199 per 7-day pass a no-brainer, as long as it remains a pre-bookkeeper hygiene tool.",
+    "pricing_vote": {
+      "too_cheap_php": 50,
+      "bargain_php": 149,
+      "getting_expensive_php": 349,
+      "too_expensive_php": 550,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 500,
+      "rationale": "Saving ~₱4,200/quarter on disallowed RA 11976 Input VAT makes ₱149/7-day pass a clear bargain for a VAT dental clinic, but since I still pay ₱5,000/mo to my retainer bookkeeper, anything past ₱500/mo feels overpriced for a working-paper tool."
+    },
+    "posts": [
+      {
+        "platform": "facebook",
+        "action_type": "reply",
+        "reply_to_post_id": 94,
+        "content": "Day 60 clinic update @atty_taxwatch: staying strictly as a pre-bookkeeper hygiene tool with immediate 'Delete Uploaded Files After Export' works well for us. Nakaka-save kami ng ~₱4k+ in disallowed Input VAT vs ₱5k/mo retainer fee. Willing kami up to ₱149–₱199 for a 7-day rollover pass.",
+        "upvotes": 38,
+        "downvotes": 2,
+        "sentiment": 0.70
+      }
+    ]
+  },
+  {
+    "agent_id": "kuya_rodel",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.45,
+    "adopt_prob": 45,
+    "share_prob": 10,
+    "retention_prob": 45,
+    "internal_thought": "Natapos din yung 7-day testing ng anak ko sa mga supplier Sales Invoices ng hardware. Aminado akong nakakita siya ng dalawang lumang Official Receipt ng supplier na bawal na pala sa RA 11976, tapos binura niya agad yung uploaded photos pagkatapos i-export. Payag na akong gamitin niya 'to strictly sa supplier SIs once a quarter bago mag-2551Q, pero hinding-hindi papasok yung cash drawer at carbon DRs ko rito—at mas gusto ko sana kung walang expiration yung credits.",
+    "pricing_vote": {
+      "too_cheap_php": 30,
+      "bargain_php": 75,
+      "getting_expensive_php": 150,
+      "too_expensive_php": 220,
+      "preferred_model": "magic_no_expiry_credits",
+      "max_monthly_spend_php": 100,
+      "rationale": "My daughter only runs supplier Sales Invoices once a quarter or light monthly checks while my carbon DRs stay offline; a 7-day timer still feels wasteful for hardware volume, so no-expiry credits around ₱75–₱100 per batch are all I will tolerate."
+    },
+    "posts": [
+      {
+        "platform": "facebook",
+        "action_type": "post",
+        "reply_to_post_id": null,
+        "content": "Day 60 verdict galing sa hardware namin: nakakita yung anak ko ng 2 invalid supplier ORs sa 7-day test niya, tapos dinelete agad yung files after export. Sige, papayagan ko na siyang gamitin ito strictly sa supplier SIs bago mag-quarter-end—pero bawal pa rin ipasok carbon DRs at kaha ledger ko. Mas okay sana kung no-expiry credits na around ₱75.",
+        "upvotes": 29,
+        "downvotes": 2,
+        "sentiment": 0.05
+      }
+    ]
+  },
+  {
+    "agent_id": "ms_tanya",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.21,
+    "adopt_prob": 2,
+    "share_prob": 20,
+    "retention_prob": 2,
+    "internal_thought": "Day 60 and two more messy Akinse/Katapusan payrolls across my 3 nail lounge branches. Palod Sweldo still has zero support for percentage service commissions, tier quotas, or pooled GCash tip splits. Zero reason to spend a single peso on it.",
+    "pricing_vote": {
+      "too_cheap_php": 0,
+      "bargain_php": 0,
+      "getting_expensive_php": 0,
+      "too_expensive_php": 0,
+      "preferred_model": "none",
+      "max_monthly_spend_php": 0,
+      "rationale": "Sweldo still lacks pure percentage commission and pooled tips support for 19 salon techs across 3 branches; completely unusable for our business model at any price."
+    },
+    "posts": [
+      {
+        "platform": "reddit",
+        "action_type": "post",
+        "reply_to_post_id": null,
+        "content": "Day 60 check-in: still ₱0 spent on Palod for our 3-branch nail lounge. Unless Sweldo adds percentage commission + pooled GCash tips calculation, kahit gawin pang ₱20 yan hindi pa rin siya applicable sa salons at spas.",
+        "upvotes": 32,
+        "downvotes": 1,
+        "sentiment": -0.60
+      }
+    ]
+  },
+  {
+    "agent_id": "engr_dennis",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.60,
+    "adopt_prob": 70,
+    "share_prob": 32,
+    "retention_prob": 65,
+    "internal_thought": "Day 60 close for our Laguna subcon: Resibo on a 7-day pass is officially part of my pre-2550Q routine strictly for screening cement, rebar, and aggregates Sales Invoices (plus wiping files after export). Still completely skipping Sweldo—until they build proper site vale/cash advance tracking and delayed client Form 2307 reconciliation, construction payroll stays in Excel.",
+    "pricing_vote": {
+      "too_cheap_php": 50,
+      "bargain_php": 120,
+      "getting_expensive_php": 280,
+      "too_expensive_php": 450,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 300,
+      "rationale": "Since I only use Resibo for 2550Q material invoice screening and still cannot use Sweldo for site vale or Form 2307 tracking, ₱100–₱149 per 7-day batch pass (around ₱250–₱300/mo max) is fair value; higher than that and I might as well let my bookkeeper sort it."
+    },
+    "posts": [
+      {
+        "platform": "facebook",
+        "action_type": "reply",
+        "reply_to_post_id": 87,
+        "content": "Agree kay @kuya_migs sa Resibo side—sa Day 60 close namin sa Laguna, sulit yung 7-day rollover pass + Delete Files purely pang-screen ng cement at rebar SIs bago mag-2550Q. Pass pa rin ako sa Sweldo dahil sa site vale at delayed Form 2307, kaya ₱100–₱149 per 7-day pass ang makatarungang presyo for Resibo-only users.",
+        "upvotes": 26,
+        "downvotes": 0,
+        "sentiment": 0.32
+      }
+    ]
+  }
+]

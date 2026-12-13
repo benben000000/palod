@@ -1,0 +1,5 @@
+transaction_date,description,reference_no,debit_php,credit_php,running_balance_php
+2026-12-04,Walk-in Retail Sales Deposit,SI-SAMPLE1,0.00,11200.00,36200.00
+2026-12-04,Meralco Bayad Center Bills Pay,MER-SAMPLE,4480.00,0.00,31720.00
+2026-12-03,Bayanihan Collection Deposit,CR-SAMPLE,0.00,5000.00,36720.00
+2026-12-03,InstaPay Transfer Fee,FEE-01,15.00,0.00,36705.00

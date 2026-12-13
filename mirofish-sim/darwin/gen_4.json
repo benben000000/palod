@@ -1,0 +1,121 @@
+{
+  "gen_num": 4,
+  "codename": "Gen-4 Delta-Scale",
+  "mandate": "Achieve Repeatability Escape Velocity (>= ₱1,500, >= 8 paid txns, >= 2 Land-and-Expand upsells) in 168h at ₱0 or get DELETED.",
+  "inherited_rules_count": 13,
+  "strategy_summary": "Zero-Budget Repeatability & Land-and-Expand Machine: replaced custom 30s Looms with a 10s automated Python/HTML Watermarked PNG generator + 1 reusable Template Loom, enforced >=30 orders/mo pre-qualification, respected r/phclassifieds 7-day cooldown with 1 anchor post, and ran post-delivery +₱150 Multi-Store & +₱350 Shared Multi-TIN upsells alongside RA 10173 deletion proof.",
+  "survived": true,
+  "status": "SURVIVED",
+  "death_hour": null,
+  "first_sale_hour": 19,
+  "total_outreach": 150,
+  "total_replies": 49,
+  "free_samples_given": 28,
+  "paid_conversions": 11,
+  "revenue_php": 1792,
+  "autopsy_cause": "Apex Survival Cleared with Realistic Haircut (₱1,792 across 11 paid transactions, 3 post-delivery upsells, 28.6% preview close rate): Replacing manual custom Looms with an automated 10s Python/HTML Masked Variance + Watermarked PNG preview paired with 1 reusable 30s Template Loom tripled preview throughput (28 previews delivered with zero concierge burnout), while the >=30 monthly orders / >=₱25k filter eliminated low-variance tire-kickers. Although template Loom skepticism (~15% hesitant leads), 2–3 day LinkedIn VA CSV-gathering lag, and slow referral conversion trimmed ~27% off optimistic projections (₱1,792 vs ₱2,441), Land-and-Expand post-delivery upsells (+₱150 Multi-Store x2, +₱350 Shared Multi-TIN Practitioner x1) decisively carried Gen-4 past all three Apex thresholds at ₱0 spend.",
+  "what_worked": [
+    "10s Python/HTML Watermarked PNG + 1 Reusable Template Loom broke the concierge bottleneck completely, scaling output to 28 previews across 7 days while holding a 28.6% initial preview-to-paid conversion rate (8 initial paid buyers).",
+    "Upfront Pre-Qualification Filter (>=30 orders/month or >=₱25k sales) ensured previews surfaced ₱900–₱3,800 fee/shipping leaks instead of ignorable ₱100 variances.",
+    "Land-and-Expand Post-Delivery Pitch (+₱150 Multi-Store and +₱350 Shared Multi-TIN Practitioner Bundle triggered right alongside the timestamped RA 10173 deletion screenshot) generated ₱650 (36.3% of total revenue) across 3 upsells.",
+    "Strict Subreddit Discipline (1 r/phclassifieds anchor post on Day 1 + daily <24h thread capture on r/ShopeePH, r/taxPH, r/buhaydigital, and TikTok comments) kept account standing 100% clean with zero post removals."
+  ],
+  "what_failed": [
+    "Template Loom Skepticism: ~15% of suspicious Redditors and LinkedIn bookkeepers flagged the reusable 30s Loom as 'pre-recorded / generic', slightly depressing individual close rates from ~40% to 28.6%.",
+    "VA & Bookkeeper Expansion Lag: Multi-client VAs who loved Store #1 took 2–3 full days to collect Client #2/#3 CSVs, delaying expected Day 3–4 expansion cash until Days 6–7.",
+    "Manual GCash Verification & Referral Friction: Personal GCash screenshot verification still caused multi-hour payment delays on busy nights, and the Day 5 referral loop converted only 1 referred co-seller by Day 7.",
+    "Static Personal QR Ph Ceiling: Larger SME/practitioner buyers still hesitated without automated PayMongo/self-serve credit packs and official invoicing."
+  ],
+  "survival_laws_for_next_gen": [
+    "INJECT DYNAMIC STORE METADATA INTO THE 10s HTML PREVIEW: Stamp the buyer's exact anonymized store stats (order count, date range, exact ₱ variance, masked order IDs) onto the watermarked HTML/PNG header so it feels 100% bespoke without recording custom Looms.",
+    "PRODUCTIZE INTO SELF-SERVE PREPAID SACHETS (PAYMONGO + CREDIT BOUNCER): Graduate from manual GCash screenshots + chat file handoffs to a self-serve Next.js + Supabase Credit Bouncer with instant PayMongo QR Ph/GCash checkout and deterministic server-side .XLSX generation.",
+    "BUILD DEDICATED PRACTITIONER / VA MULTI-TIN DASHBOARD: Since +₱350 Shared Multi-TIN upsells produced the highest single-ticket jump, create a clean multi-workspace view so bookkeepers can batch-process 5–10 client CSVs without waiting days between chats.",
+    "AUTOMATE DAY-2 VA EXPANSION NUDGE: Schedule an explicit 48-hour follow-up reminder with a client-ready Zero-PII CSV request template VAs can forward straight to their store owners."
+  ],
+  "daily_logs": [
+    {
+      "day_num": 1,
+      "hour_mark": 12,
+      "free_tool": "r/phclassifieds + Reddit Chat + 10s Python PNG Preview + 30s Template Loom",
+      "target_persona": "1 r/phclassifieds post + 15 <24h r/ShopeePH/r/taxPH threads + 3 Gen-3 warm follow-ups",
+      "action_taken": "Published the week's single r/phclassifieds [FOR HIRE] anchor post (requiring >=30 monthly orders), DM'd 15 <24h Shopee/tax panic threads, and pinged 3 Gen-3 warm leads using the 10s automated PNG + 1 reusable Loom.",
+      "exact_copy": "[FOR HIRE] Async 10s Shopee/TikTok Payout Leak & VAT Cliff Audit (For sellers w/ 30+ orders/mo). Zero-PII CSV + 3-Step Mobile Chrome PNG. Get your automated Masked Variance PNG + 30s walkthrough in chat first -> ₱99/₱149 GCash only if you see real ₱ savings + RA 10173 delete proof.",
+      "market_reaction": "7 replies, 4 qualified CSVs run in <1 minute total via Python script. 1 Redditor hesitated ('generic ba tong Loom video?'), 2 stalled, and 1 omni-channel Shopee+TikTok seller saw a ₱2,150 fee/shipping variance, paid ₱149 via GCash at Hour 19, and promised to send her TikTok CSV mid-week.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 149,
+      "cumulative_cash_php": 149
+    },
+    {
+      "day_num": 2,
+      "hour_mark": 36,
+      "free_tool": "TikTok Comments + r/buhaydigital/r/taxPH + Python PNG Preview",
+      "target_persona": "18 TikTok 'kaltas/negative payout' sellers + 10 <24h r/buhaydigital/r/taxPH threads",
+      "action_taken": "Replied to 18 TikTok Shop sellers complaining about platform/shipping deductions with the Mobile CSV PNG and engaged 10 <24h Reddit tax/freelance threads (pre-filtering >=30 orders / >=₱25k sales).",
+      "exact_copy": "Kung 30+ orders/mo ka sa TikTok/Shopee at ramdam mo yung kaltas sa payout, drop your Zero-PII Income CSV (Mobile PNG attached). Papakita ko exact masked ₱ variance in 10 seconds—₱99 single check or ₱149 Full Leak + ₱3M VAT Cliff bundle, zero calls.",
+      "market_reaction": "9 replies, 5 automated previews delivered in under 2 minutes total. 3 didn't convert (2 small variances/stalls, 1 ghost), while 1 TikTok seller paid ₱99 and 1 r/taxPH Lazada/Shopee seller paid ₱149 for the Full Leak + RA 11976 bundle.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 248,
+      "cumulative_cash_php": 397
+    },
+    {
+      "day_num": 3,
+      "hour_mark": 60,
+      "free_tool": "r/SmallBusinessPH + LinkedIn Free Tier + Python PNG + Land-and-Expand Pitch",
+      "target_persona": "r/SmallBusinessPH readers + 20 LinkedIn e-com VAs/bookkeepers + Day 1 buyer upsell",
+      "action_taken": "Posted a fresh ₱2,150 Payout Leak case study on r/SmallBusinessPH, sent 20 LinkedIn DMs pitching Store #1 at ₱149 (no cold ₱299 pitch), and delivered Day 1 buyer's post-delivery +₱150 Multi-Store expansion.",
+      "exact_copy": "Land at ₱149 for Store #1 first—zero risk, 10s masked PNG preview before GCash + RA 10173 deletion screenshot. Once you see the 8-sheet .XLSX, you can add 2 more stores anytime for just +₱150.",
+      "market_reaction": "7 replies, 4 previews. 1 LinkedIn e-com VA loved Store #1's automated PNG and paid ₱149, noting she needed 2–3 days to gather Client #2/#3 CSVs. Simultaneously, Day 1's omni-channel seller came back with her TikTok CSV and paid the +₱150 Multi-Store upsell (#1).",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 299,
+      "cumulative_cash_php": 696
+    },
+    {
+      "day_num": 4,
+      "hour_mark": 84,
+      "free_tool": "LinkedIn Free Tier + Python PNG + Template Loom",
+      "target_persona": "22 LinkedIn freelance bookkeepers and multi-store SME finance admins",
+      "action_taken": "Sent 22 targeted LinkedIn DMs to freelance bookkeepers/admins handling >=₱25k/mo e-com clients, pitching ₱149 Store #1 entry with optional +₱350 Shared Multi-TIN upgrade.",
+      "exact_copy": "For PH freelance bookkeepers reconciling Shopee/TikTok clients: skip manual CSV cleanup. Test 1 client store Zero-PII at ₱149 (masked preview first), then upgrade to the 5-Store Shared Multi-TIN Practitioner Pack (+₱350).",
+      "market_reaction": "6 replies, 4 previews. Template Loom skepticism hit 2 skeptical bookkeepers ('looks pre-recorded, is this automated or real accounting?'), and 1 micro-seller under 30 orders was filtered out. 1 freelance bookkeeper tested 1 client store and paid ₱149.",
+      "outcome_code": "TRUST_BLOCKED",
+      "cash_delta_php": 149,
+      "cumulative_cash_php": 845
+    },
+    {
+      "day_num": 5,
+      "hour_mark": 108,
+      "free_tool": "TikTok Comments/DMs + Messenger/Reddit Referral Loop",
+      "target_persona": "5 past paid buyers (referral loop) + 15 high-volume TikTok/Shopee comment threads",
+      "action_taken": "Launched the '+1 free store credit on any paid referral' loop to all 5 paid buyers so far and captured 15 fresh >=30-order TikTok/Shopee seller complaint threads.",
+      "exact_copy": "Quick thank-you perk: if you refer 1 co-seller (>=30 orders/mo) who unlocks a ₱149 audit, your next store audit is 100% FREE—just have them drop your initials in chat!",
+      "market_reaction": "6 replies, 4 previews. Past buyers responded warmly ('sige share ko sa GC namin!') but referral conversion lagged initially. From the 15 fresh seller threads, 1 high-volume TikTok seller saw a ₱1,920 shipping clawback variance and paid ₱149.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 149,
+      "cumulative_cash_php": 994
+    },
+    {
+      "day_num": 6,
+      "hour_mark": 132,
+      "free_tool": "r/ShopeePH + r/taxPH Comments + LinkedIn Follow-ups (Zero r/phclassifieds repost)",
+      "target_persona": "Day 3–4 LinkedIn VAs (post-lag follow-up) + 22 weekend Shopee/TikTok sellers",
+      "action_taken": "Respected r/phclassifieds cooldown (0 reposts); drove traffic strictly via 22 helpful <24h r/ShopeePH/r/taxPH comments, weekend TikTok DMs, and 48-hour follow-ups to Day 3–4 VAs.",
+      "exact_copy": "Weekend Payout Check (No Calls, 10s Preview): Ready na ba Client #2 & #3 CSVs? Drop them now for your +₱150 Multi-Store bundle—delivering clean 8-sheet .XLSX files before Monday payouts.",
+      "market_reaction": "8 replies, 4 previews. Day 3's LinkedIn VA finished gathering her other 2 client CSVs after the 3-day lag and paid the +₱150 Multi-Store expansion (Upsell #2)! A weekend Shopee seller (>=₱25k/mo) also converted at ₱149.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 299,
+      "cumulative_cash_php": 1293
+    },
+    {
+      "day_num": 7,
+      "hour_mark": 160,
+      "free_tool": "LinkedIn + Reddit Chat + Verified GCash/QR Ph + Python PNG",
+      "target_persona": "Day 4 freelance bookkeeper + Day 5–6 warm previews + 10 Sunday night r/taxPH threads",
+      "action_taken": "Ran Sunday Night Close across 18 touches: pitched the +₱350 Shared Multi-TIN Practitioner upgrade to Day 4's bookkeeper, closed Day 5's referral pipeline, and answered 10 urgent Sunday tax threads.",
+      "exact_copy": "Sunday Night Practitioner Close: Since Store #1 worked cleanly for your client, upgrade tonight for +₱350 (completing the ₱499 5-Store Shared Multi-TIN Pack) before Monday BIR/client reporting—same RA 10173 deletion guarantee.",
+      "market_reaction": "6 replies, 3 previews. Day 4's freelance bookkeeper upgraded to the +₱350 Shared Multi-TIN Practitioner Pack (Upsell #3) for 4 more client stores, and 1 referred co-seller from Day 2's TikTok seller finally sent her CSV and paid ₱149 (with the referrer's +1 bonus store fulfilled)—closing Hour 168 at ₱1,792 across 11 paid transactions.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 499,
+      "cumulative_cash_php": 1792
+    }
+  ]
+}

@@ -1,0 +1,1893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiroFish OASIS Simulation · Palod PH MSME Forecast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F4F6F9;
+      --surface: #FFFFFF;
+      --surface-alt: #EAEFF5;
+      --cobalt: #1D3557;
+      --cobalt-soft: #2B4C7E;
+      --mango: #E5A00D;
+      --mango-bg: #FEF6E0;
+      --cattleya: #7E22CE;
+      --cattleya-bg: #F5ECFD;
+      --crimson: #B91C1C;
+      --crimson-bg: #FEE2E2;
+      --ink: #111827;
+      --muted: #4B5563;
+      --border: #D1D9E4;
+      --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+      --font-sans: 'DM Sans', system-ui, sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .topbar {
+      background: var(--cobalt);
+      color: #FFFFFF;
+      border-bottom: 4px solid var(--mango);
+      padding: 14px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: #D7E2F0;
+      margin: 2px 0 0;
+    }
+    .topbar-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .pill-link {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: #FFFFFF;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 6px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .pill-link:hover { background: rgba(255,255,255,0.22); }
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 20px 20px 48px;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--cobalt);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+    .kpi-card.mango { border-top-color: var(--mango); }
+    .kpi-card.cattleya { border-top-color: var(--cattleya); }
+    .kpi-card.crimson { border-top-color: var(--crimson); }
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .kpi-value {
+      font-family: var(--font-mono);
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--cobalt);
+      margin: 4px 0;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      border-bottom: 2px solid var(--cobalt);
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border: 1px solid var(--border);
+      border-bottom: none;
+      border-radius: 8px 8px 0 0;
+      background: var(--surface-alt);
+      color: var(--cobalt);
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--cobalt);
+      color: #FFFFFF;
+      border-color: var(--cobalt);
+    }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .card-title {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--cobalt);
+      margin: 0 0 6px;
+    }
+    .card-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 14px;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+      gap: 16px;
+    }
+    .three-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      background: #FAFBFD;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-alt);
+      color: var(--cobalt);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    td.mono, th.mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+    .tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .tag-cobalt { background: #E3EBF6; color: var(--cobalt); }
+    .tag-mango { background: var(--mango-bg); color: #8A5B00; }
+    .tag-cattleya { background: var(--cattleya-bg); color: var(--cattleya); }
+    .tag-crimson { background: var(--crimson-bg); color: var(--crimson); }
+    .tag-slate { background: #E5E7EB; color: #374151; }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    select, input[type="range"] {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      padding: 6px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #FFFFFF;
+      color: var(--ink);
+    }
+    .feed-list {
+      display: grid;
+      gap: 10px;
+      max-height: 760px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .post-card {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--cobalt);
+      border-radius: 6px;
+      padding: 12px 14px;
+      background: #FFFFFF;
+    }
+    .post-card.neg { border-left-color: var(--crimson); }
+    .post-card.pos { border-left-color: var(--mango); }
+    .post-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .post-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .post-body {
+      font-size: 13.5px;
+      color: var(--ink);
+      margin: 6px 0;
+    }
+    .thought-box {
+      margin-top: 8px;
+      padding: 8px 10px;
+      background: var(--surface-alt);
+      border-radius: 4px;
+      font-size: 12px;
+      color: #374151;
+    }
+    .whatif-grid {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 860px) {
+      .whatif-grid { grid-template-columns: 1fr; }
+      .two-col { grid-template-columns: 1fr; }
+    }
+    .slider-group {
+      margin-bottom: 12px;
+    }
+    .slider-group label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .slider-group input[type="range"] { width: 100%; padding: 0; }
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 8px 0;
+      font-size: 13px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1 class="brand-title">MiroFish OASIS Forecast · Palod (Tingi PH MSME Platform)</h1>
+      <p class="brand-sub">5-Round Multi-Agent Simulation (N=25 Archetypes, 127 SQLite Posts) + 42-Node Market KG + Van Westendorp + 5,000-Node × 90-Day Monte Carlo</p>
+    </div>
+    <div class="topbar-links">
+      <a class="pill-link" href="http://localhost:3000" target="_blank">Open Palod Live Demo (:3000)</a>
+      <span class="pill-link" id="dbStatusBadge">SQLite Live Connected</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="kpi-grid" id="topKpis"></section>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="overview">1. Forecast &amp; 5-Round Trajectory</button>
+      <button class="tab-btn" data-tab="kg">2. 42-Node Market Knowledge Graph</button>
+      <button class="tab-btn" data-tab="feed">3. OASIS Social Feed (127 Posts)</button>
+      <button class="tab-btn" data-tab="pricing">4. Van Westendorp &amp; Live What-If Lab</button>
+      <button class="tab-btn" data-tab="montecarlo">5. 5,000-Node Monte Carlo &amp; Cohort Matrix</button>
+      <button class="tab-btn" data-tab="darwin" style="border-top:3px solid var(--crimson);">6. 7-Day Zero-Peso Extinction Arena (Gen 1–4)</button>
+      <button class="tab-btn" data-tab="darwin50k" style="border-top:3px solid var(--mango);">7. &gt;₱50,000 Gauntlet (Gen 1–5)</button>
+      <button class="tab-btn" data-tab="discovery" style="border-top:3px solid var(--cattleya);">8. Next-Agent Discovery Tournament (M8)</button>
+    </nav>
+
+    <!-- TAB 1: OVERVIEW -->
+    <section id="tab-overview" class="panel active">
+      <div class="two-col">
+        <div class="card">
+          <h2 class="card-title">5-Round OASIS Emergence Curve (Rounds 1–5)</h2>
+          <p class="card-desc">Notice the Round 1–3 stall on 24h expiry &amp; BIR privacy FUD, followed by the Round 4–5 counterfactual breakout after 7-day rollover, QR Ph, and RA 10173 Delete-After-Export shipped.</p>
+          <canvas id="roundChart" width="620" height="310"></canvas>
+        </div>
+        <div class="card">
+          <h2 class="card-title">Adoption State Shifts Across Rounds 1–5 (N=25 Agents)</h2>
+          <p class="card-desc">Tracks how honest non-fits (7/25 = 28% structural Non-Adopters) separate cleanly from recurring Habitual/Active cohorts (14/25 = 56% by Day 60).</p>
+          <canvas id="stateStackChart" width="620" height="310"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">Round-by-Round SQLite Ledger Metrics</h2>
+        <div style="overflow-x:auto;">
+          <table id="roundMetricsTable"></table>
+        </div>
+      </div>
+
+      <div class="three-col">
+        <div class="card">
+          <h3 class="card-title">Where Palod Clearly Wins (Beachhead)</h3>
+          <p class="card-desc">High compliance burden + paper/CSV pain where deterministic trial balance &amp; RA 11976 OR-vs-SI screening yield instant ROI.</p>
+          <ul style="margin:0;padding-left:18px;font-size:13px;" id="winnersList"></ul>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Partial / Narrow Fits</h3>
+          <p class="card-desc">Adopt Resibo ONLY for supplier SI/receipt sweeps while actively rejecting Sweldo or Benta due to vertical workflow gaps.</p>
+          <ul style="margin:0;padding-left:18px;font-size:13px;" id="partialList"></ul>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Structural Rejectors (28% Non-WTP)</h3>
+          <p class="card-desc">Anti-sycophantic proof: offline cash, weak rural signal, Peddlr/Lista ₱0 parity, direct Taxumo/JuanTax e-filing, and salon commissions do NOT convert.</p>
+          <ul style="margin:0;padding-left:18px;font-size:13px;" id="rejectorsList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: KNOWLEDGE GRAPH -->
+    <section id="tab-kg" class="panel">
+      <div class="card">
+        <div class="controls-row" style="justify-content:space-between;">
+          <div>
+            <h2 class="card-title" style="margin-bottom:2px;">Philippine MSME Ecosystem Knowledge Graph (42 Market Nodes + 25 Agent Nodes)</h2>
+            <p class="card-desc" style="margin:0;">Click any node to inspect its causal links, competitors, tax regulations, and agent relationships.</p>
+          </div>
+          <select id="kgFilter">
+            <option value="all">Show All Categories (67 Nodes)</option>
+            <option value="agent">25 Persona Agents Only</option>
+            <option value="competitor">Competitors &amp; Alternatives</option>
+            <option value="compliance">BIR / DOLE / Privacy</option>
+            <option value="payment_rail">Payment Rails &amp; Economics</option>
+            <option value="product">Palod Product Nodes</option>
+          </select>
+        </div>
+        <div class="whatif-grid" style="grid-template-columns: 1fr 340px;">
+          <canvas id="kgCanvas" width="840" height="520"></canvas>
+          <div class="card" style="margin:0;background:var(--surface-alt);" id="kgInspector">
+            <h3 class="card-title">Node Inspector</h3>
+            <p class="card-desc">Click a node on the canvas to inspect connected causal edges and polarity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: SOCIAL FEED -->
+    <section id="tab-feed" class="panel">
+      <div class="card">
+        <div class="controls-row">
+          <label>Round:
+            <select id="feedRoundFilter">
+              <option value="all">All Rounds (1–5)</option>
+              <option value="1">Round 1 · Launch Day</option>
+              <option value="2">Round 2 · BIR FUD &amp; ChatGPT Fail</option>
+              <option value="3">Round 3 · Q-End Crunch vs 24h Revolt</option>
+              <option value="4">Round 4 · Counter-Fixes Response</option>
+              <option value="5">Round 5 · Day-60 Pricing Verdict</option>
+            </select>
+          </label>
+          <label>Cohort:
+            <select id="feedGroupFilter">
+              <option value="all">All 5 Cohorts (A–E)</option>
+              <option value="A">Group A · Grassroots Retail</option>
+              <option value="B">Group B · E-Com &amp; Creators</option>
+              <option value="C">Group C · Payroll Employers &amp; SMEs</option>
+              <option value="D">Group D · Adversaries &amp; Competitors</option>
+              <option value="E">Group E · CPAs, Bookkeepers, Fintech &amp; VC</option>
+            </select>
+          </label>
+          <label>Sentiment:
+            <select id="feedSentFilter">
+              <option value="all">All Sentiments</option>
+              <option value="pos">Positive (&gt; +0.15)</option>
+              <option value="neu">Mixed / Conditional (-0.15..+0.15)</option>
+              <option value="neg">Hostile / Critical (&lt; -0.15)</option>
+            </select>
+          </label>
+          <label style="display:flex;align-items:center;gap:6px;font-weight:600;">
+            <input type="checkbox" id="showThoughtsToggle" checked /> Show Private Internal Thought
+          </label>
+        </div>
+        <div class="feed-list" id="feedList"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: PRICING & WHAT-IF -->
+    <section id="tab-pricing" class="panel">
+      <div class="two-col">
+        <div class="card">
+          <h2 class="card-title">Van Westendorp Price Sensitivity Meter (N=18 Evaluators)</h2>
+          <p class="card-desc">Excludes 7/25 (28%) structural zero-WTP rejectors. Shows exact empirical PMC (₱52.9), Zero-Rejection OPP Band (₱55–₱115, midpoint ₱85), IPP (₱98.5), and PME (₱196.0).</p>
+          <canvas id="vwChart" width="620" height="320"></canvas>
+        </div>
+        <div class="card">
+          <h2 class="card-title">GCash Fee Floor vs QR Ph Net Margin &amp; Profit Curve (₱29–₱299)</h2>
+          <p class="card-desc">At ₱50, GCash's ₱15 floor leaves only 60.4% margin. Moving to QR Ph (~1%) lifts ₱79 margin to 89.1% and ₱99 margin to 91.3%, with peak monthly net contribution at ₱129 before micro-MSME drop-off at ₱149.</p>
+          <canvas id="sweepChart" width="620" height="320"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">Live Counterfactual What-If Pricing &amp; Product Simulator (Server `/api/whatif`)</h2>
+        <p class="card-desc">Adjust sachet price, expiry window, payment rail, privacy delete button, and Multi-TIN Bookkeeper Wallet below to re-run the Python cohort Monte Carlo solver live.</p>
+        <div class="whatif-grid">
+          <div class="card" style="margin:0;background:var(--surface-alt);">
+            <div class="slider-group">
+              <label><span>Sachet Price (PHP)</span><span class="mono" id="lblPrice">₱79</span></label>
+              <input type="range" id="inPrice" min="29" max="249" step="5" value="79" />
+            </div>
+            <div class="slider-group">
+              <label><span>Validity Window</span><span class="mono" id="lblVal">7 Days</span></label>
+              <input type="range" id="inVal" min="1" max="14" step="1" value="7" />
+            </div>
+            <div class="slider-group">
+              <label><span>B2B Bookkeeper Shared Wallet (PHP/mo)</span><span class="mono" id="lblB2b">₱499</span></label>
+              <input type="range" id="inB2bPrice" min="199" max="1500" step="50" value="499" />
+            </div>
+            <label class="check-row"><input type="checkbox" id="inRollover" checked /> Unused Credit Rollover on Reload</label>
+            <label class="check-row"><input type="checkbox" id="inQrph" checked /> QR Ph Default (~1% MDR vs ₱15 GCash floor)</label>
+            <label class="check-row"><input type="checkbox" id="inDelete" checked /> RA 10173 Delete Files Button + Non-CAS Banner</label>
+            <label class="check-row"><input type="checkbox" id="inB2b" checked /> Shared Multi-TIN Practitioner Wallet</label>
+          </div>
+          <div>
+            <div class="kpi-grid" id="whatifKpis"></div>
+            <div class="card" style="margin:0;" id="whatifComparisonNote"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">Full Price Sweep Table (Per 1,000 Addressable+Informal PH MSME Cohort / Month)</h2>
+        <div style="overflow-x:auto;">
+          <table id="sweepTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: MONTE CARLO & COHORTS -->
+    <section id="tab-montecarlo" class="panel">
+      <div class="two-col">
+        <div class="card">
+          <h2 class="card-title">5,000-Node × 90-Day Active Paying Users (Mean Trajectory, 30 Trials)</h2>
+          <p class="card-desc">Payday (15th/30th) and BIR quarterly pulses drive episodic surges; 7-Day Rollover + B2B2C holds 2,312 active D90 payers vs 932 under strict 24h expiry and only 338 under ₱1,499/mo flat SaaS.</p>
+          <canvas id="mcChart" width="620" height="330"></canvas>
+        </div>
+        <div class="card">
+          <h2 class="card-title">4-Model 90-Day Monte Carlo Comparison (N=5,000 PH MSMEs)</h2>
+          <div style="overflow-x:auto;">
+            <table id="mcTable"></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">25 Persona Final Equilibrium &amp; Van Westendorp Pricing Matrix (Round 5)</h2>
+        <div style="overflow-x:auto;">
+          <table id="agentsTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: DARWINIAN 7-DAY ZERO-PESO EXTINCTION ARENA -->
+    <section id="tab-darwin" class="panel">
+      <div class="card">
+        <h2 class="card-title">7-Day Zero-Peso Darwinian Survival Lineage (Gen-1 -> Gen-4)</h2>
+        <p class="card-desc">Each generation starts with ₱0.00, 168 hours, and only free tools. Agents that finish Hour 168 at ₱0 (or miss escalated survival thresholds) are DELETED, passing their failure/win genome in ancestral_memory.json to the next fresh agent.</p>
+        <div class="kpi-grid" id="darwinGenCards"></div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h2 class="card-title">1,000-Trial Survival Probability Across 168 Hours</h2>
+          <p class="card-desc">Cumulative probability P(Cash >= ₱1) over Hours 1–168 across 1,000 stochastic trials per generation. Gen-1 dies 81.1% of the time; Gen-4 hits 100.0% survival and 93.9% chance of >= ₱600.</p>
+          <canvas id="darwinSurvChart" width="620" height="300"></canvas>
+        </div>
+        <div class="card">
+          <h2 class="card-title">Expected 7-Day Cash Trajectory (Mean PHP, 1,000 Trials)</h2>
+          <p class="card-desc">Shows how Async Kaliwaan, Mobile CSV Cheat Sheets, >=30 Orders/mo filtering, and Post-Delivery +₱150/+₱350 upsells bend the 7-day revenue curve from ₱11.7 (Gen-1) to ₱1,493 (Gen-4 Mean / ₱1,792 Observed).</p>
+          <canvas id="darwinCashChart" width="620" height="300"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">1,000-Trial Monte Carlo Funnel Comparison</h2>
+        <div style="overflow-x:auto;">
+          <table id="darwinMcTable"></table>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="controls-row" style="justify-content:space-between;">
+            <div>
+              <h2 class="card-title" style="margin-bottom:2px;">Day-by-Day Field Log &amp; Verbatim Scripts</h2>
+              <p class="card-desc" style="margin:0;">Inspect exact free tools, verbatim copy, buyer/mod reactions, and PHP deltas.</p>
+            </div>
+            <select id="darwinGenSelect">
+              <option value="1">Gen-1 · Alpha-Sachet (DELETED · ₱0)</option>
+              <option value="2">Gen-2 · Beta-Shield (SURVIVED · ₱248)</option>
+              <option value="3">Gen-3 · Gamma-Async (SURVIVED · ₱645)</option>
+              <option value="4" selected>Gen-4 · Delta-Scale (SURVIVED · ₱1,792)</option>
+            </select>
+          </div>
+          <div class="feed-list" id="darwinDailyLogs"></div>
+        </div>
+        <div class="card">
+          <h2 class="card-title">Ancestral Genome Vault (Mutated Survival Laws)</h2>
+          <p class="card-desc">The exact failure autopsies and inherited rules passed from deleted/prior agents to each successor.</p>
+          <div class="feed-list" id="darwinGenomeVault"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 7: >₱50,000 DARWINIAN GAUNTLET (GEN 1–5) -->
+    <section id="tab-darwin50k" class="panel">
+      <div class="card">
+        <h2 class="card-title">&gt;₱50,000 in 7 Days · Zero-Peso Darwinian Gauntlet (Gen-1 -&gt; Gen-5)</h2>
+        <p class="card-desc">Strict Extinction Rule: collect &gt; ₱50,000 (≥ ₱50,001 settled cash) in 168 hours at ₱0 spend or be DELETED. Verbal promises, Tranche-B delays, and Form-2307 holdbacks count as ₱0.</p>
+        <div class="kpi-grid" id="d50Cards"></div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h2 class="card-title">1,000-Trial Mean 7-Day Cash vs ₱50,000 Extinction Line</h2>
+          <p class="card-desc">Red dashed floor = ₱50,001 survival threshold. Shows why Gen-1–3 stay submerged while Gen-4 crosses barely (₱63.6k mean) and Gen-5 dominates cleanly (₱102.4k mean).</p>
+          <canvas id="d50CashChart" width="620" height="305"></canvas>
+        </div>
+        <div class="card">
+          <h2 class="card-title">1,000-Trial Probability of Exceeding ₱50,000 (`P(Rev &gt; ₱50k)`)</h2>
+          <p class="card-desc">Cumulative statistical survival odds over 168 hours: Gen-1/2 = 0.0%, Gen-3 = 35.0%, Gen-4 = 80.5%, Gen-5 = 95.8%.</p>
+          <canvas id="d50ProbChart" width="620" height="305"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">Gen-1 to Gen-5 Quantitative Extinction &amp; Repeatability Ledger</h2>
+        <div style="overflow-x:auto;">
+          <table id="d50McTable"></table>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="controls-row" style="justify-content:space-between;">
+            <div>
+              <h2 class="card-title" style="margin-bottom:2px;">&gt;₱50k Field Logs &amp; Rejection Diagnostics</h2>
+              <p class="card-desc" style="margin:0;">Inspect exact tickets, scripts, BIR Form 2307 / Tranche-B blocks, and cash deltas.</p>
+            </div>
+            <select id="d50GenSelect">
+              <option value="1">Gen-1 · 50k-Alpha (DELETED · ₱2,944)</option>
+              <option value="2">Gen-2 · 50k-Beta (DELETED · ₱21,750)</option>
+              <option value="3">Gen-3 · 50k-Gamma (DELETED · ₱45,000)</option>
+              <option value="4">Gen-4 · 50k-Delta (SURVIVED · ₱56,000)</option>
+              <option value="5" selected>Gen-5 · 50k-Epsilon (SURVIVED · ₱74,000)</option>
+            </select>
+          </div>
+          <div class="feed-list" id="d50DailyLogs"></div>
+        </div>
+        <div class="card">
+          <h2 class="card-title">&gt;₱50k Ancestral Genome Mutations (Gen-1 -&gt; Gen-5)</h2>
+          <p class="card-desc">How each dead agent's ₱50k shortfall mutated the next agent's pricing, Kaliwaan, and channel physics.</p>
+          <div class="feed-list" id="d50GenomeVault"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 8: NEXT-AGENT DISCOVERY TOURNAMENT -->
+    <section id="tab-discovery" class="panel">
+      <div class="kpi-grid" id="discoveryKpis"></div>
+
+      <div class="whatif-grid">
+        <div class="card">
+          <h2 class="card-title">5-Criteria Impulse-Buy Weight Lab</h2>
+          <p class="card-desc">Adjust your strategic priorities across the 300 SQLite persona votes (N=25 PH MSMEs x 12 Candidates) to re-rank winners live.</p>
+          <div class="slider-group">
+            <label><span>1. Acute / Urgent Need ("really need badly")</span><span id="wUrgencyVal" class="mono">25%</span></label>
+            <input id="wUrgency" type="range" min="0" max="60" value="25">
+          </div>
+          <div class="slider-group">
+            <label><span>2. Expensive to Hire Human Pro</span><span id="wHireVal" class="mono">20%</span></label>
+            <input id="wHire" type="range" min="0" max="60" value="20">
+          </div>
+          <div class="slider-group">
+            <label><span>3. Complex to DIY / ChatGPT Moat</span><span id="wMoatVal" class="mono">20%</span></label>
+            <input id="wMoat" type="range" min="0" max="60" value="20">
+          </div>
+          <div class="slider-group">
+            <label><span>4. Universal Business Need (PH TAM)</span><span id="wTamVal" class="mono">20%</span></label>
+            <input id="wTam" type="range" min="0" max="60" value="20">
+          </div>
+          <div class="slider-group">
+            <label><span>5. Speed &amp; Price-Insensitive Impulse Buy</span><span id="wSpeedVal" class="mono">15%</span></label>
+            <input id="wSpeed" type="range" min="0" max="60" value="15">
+          </div>
+          <div class="controls-row" style="margin-top:10px;">
+            <select id="discViewMode" style="width:100%;">
+              <option value="blended">Ranking Mode: Blended (55% DTI TAM + 45% Unweighted B2B Depth)</option>
+              <option value="dti">Ranking Mode: Mass PH MSME Market (100% DTI/PSA Weighted)</option>
+              <option value="unweighted">Ranking Mode: Employer &amp; CPA High-ARPU (Unweighted N=25)</option>
+            </select>
+          </div>
+          <div id="discRecommendationBox" class="thought-box" style="margin-top:12px;border-left:3px solid var(--cattleya);"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">ChatGPT Defensibility vs. Urgent Hiring-Cost Moat</h2>
+          <p class="card-desc">Notice why Benta v1 (8% moat) and copy-only Benta 2.0 (14%) trap Palod in the Free-ChatGPT Graveyard, while deterministic tax/HR/collections/costing desks dominate the Top-Right No-Brainer Zone.</p>
+          <canvas id="discoveryQuadrantChart" width="760" height="360"></canvas>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h2 class="card-title">10,000-MSME x 90-Day Lineup Monte Carlo (A vs B vs C vs D)</h2>
+          <p class="card-desc">Replacing weak Benta v1 with Presyo Margin Guard + upgrading Sweldo to DOLE HR Pro + adding BIR/Singil/Kontrata lifts 90-day net profit by 6.29x.</p>
+          <canvas id="discoveryLineupChart" width="620" height="300"></canvas>
+        </div>
+        <div class="card">
+          <h2 class="card-title">Lineup Portfolio Comparison (N=10,000 PH MSMEs)</h2>
+          <div style="overflow-x:auto;">
+            <table id="discoveryLineupTable"></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">Ranked 12-Candidate Agent Blueprint Table &amp; UPL Guardrails</h2>
+        <p class="card-desc">Live re-scored against your 5 criteria sliders. Click or inspect the 3 deterministic Action Cards and UPL/BIR CAS boundaries for each winning desk.</p>
+        <div style="overflow-x:auto;">
+          <table id="discoveryLeaderboardTable"></table>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="controls-row" style="justify-content:space-between;">
+            <div>
+              <h2 class="card-title" style="margin-bottom:2px;">25-Persona Debate &amp; ChatGPT Kill-Test Feed</h2>
+              <p class="card-desc" style="margin:0;">Raw cohort verbatims, impulse buys, and why free ChatGPT/Peddlr kill shallow wrappers.</p>
+            </div>
+            <select id="discGroupFilter">
+              <option value="ALL">All Cohorts (Groups A–E)</option>
+              <option value="A">Group A · Sari-Sari, Trades &amp; Carinderia</option>
+              <option value="B">Group B · E-Com, Creators &amp; Coaches</option>
+              <option value="C">Group C · Employers, Clinics &amp; Contractors</option>
+              <option value="D">Group D · Adversaries, UPL &amp; ChatGPT Testers</option>
+              <option value="E">Group E · CPAs, Bookkeepers, VC &amp; Lenders</option>
+            </select>
+          </div>
+          <div class="feed-list" id="discoveryDebatesFeed"></div>
+        </div>
+        <div class="card">
+          <h2 class="card-title">Top Action-Card Architectures &amp; Organic Wildcard Discoveries</h2>
+          <p class="card-desc">Exact 3-Card specs for top winners + unprompted acute pains surfaced by the 25 personas.</p>
+          <div class="feed-list" id="discoveryBlueprintsFeed"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const STATE = { summary: null, graph: null, rounds: null, agents: null, darwin: null, darwin50k: null, discovery: null, selectedKgNode: null };
+    const FMT_PHP = (v) => '₱' + Math.round(v).toLocaleString('en-US');
+
+    async function fetchJson(url) {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error(url + ' failed: ' + r.status);
+      return r.json();
+    }
+
+    function stateTag(st) {
+      const map = {
+        HABITUAL: 'tag-cobalt',
+        ACTIVE: 'tag-mango',
+        TRIAL_PENDING: 'tag-cattleya',
+        AWARE: 'tag-slate',
+        SKEPTIC: 'tag-crimson',
+        CHURNED: 'tag-crimson',
+        NON_ADOPTER: 'tag-slate',
+      };
+      return `<span class="tag ${map[st] || 'tag-slate'}">${st}</span>`;
+    }
+
+    function setupTabs() {
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+          document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+          btn.classList.add('active');
+          document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+          if (btn.dataset.tab === 'kg') drawKg();
+          if (btn.dataset.tab === 'pricing') { drawVanWestendorp(); drawPriceSweep(); }
+          if (btn.dataset.tab === 'montecarlo') drawMonteCarlo();
+          if (btn.dataset.tab === 'darwin') drawDarwinCharts();
+          if (btn.dataset.tab === 'darwin50k') drawDarwin50kCharts();
+          if (btn.dataset.tab === 'discovery') drawDiscoveryCharts();
+        });
+      });
+    }
+
+    function renderTopKpis() {
+      const s = STATE.summary;
+      const r1 = s.round_metrics[0];
+      const r5 = s.round_metrics[s.round_metrics.length - 1];
+      const vw = s.van_westendorp;
+      const baseMc = s.monte_carlo_scenarios.baseline_24h;
+      const hybMc = s.monte_carlo_scenarios.hybrid_b2b2c_bundle;
+      const netLift = (hybMc.cum_90d_net_php.mean / baseMc.cum_90d_net_php.mean).toFixed(1);
+
+      document.getElementById('topKpis').innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">R1 -> R5 Mean Trust</div>
+          <div class="kpi-value">${r1.avg_trust.toFixed(2)} -> ${r5.avg_trust.toFixed(2)}</div>
+          <div class="kpi-note">Stalled at 0.392 in R3 before 7d/Delete fixes</div>
+        </div>
+        <div class="kpi-card mango">
+          <div class="kpi-label">Day-60 Cohort Adoption</div>
+          <div class="kpi-value">${r5.avg_adopt_prob}%</div>
+          <div class="kpi-note">14/25 Active/Habitual · 7/25 Structural Rejectors</div>
+        </div>
+        <div class="kpi-card cattleya">
+          <div class="kpi-label">Van Westendorp Sweet Spot</div>
+          <div class="kpi-value">₱${vw.opp_php} – ₱${Math.round(vw.ipp_php)}</div>
+          <div class="kpi-note">0%-Rejection Band: ₱${vw.opp_zero_rejection_band_php[0]}–₱${vw.opp_zero_rejection_band_php[1]} (PMC ₱${vw.pmc_php})</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">5k-MSME D90 Active (Hybrid)</div>
+          <div class="kpi-value">${Math.round(hybMc.d90_active_payers.mean).toLocaleString()}</div>
+          <div class="kpi-note">vs ${Math.round(baseMc.d90_active_payers.mean).toLocaleString()} in 24h Baseline (+${Math.round(hybMc.b2b2c_indirect_client_tins_d90).toLocaleString()} B2B TINs)</div>
+        </div>
+        <div class="kpi-card mango">
+          <div class="kpi-label">90d Net Profit Lift</div>
+          <div class="kpi-value">${netLift}x (${FMT_PHP(hybMc.cum_90d_net_php.mean)})</div>
+          <div class="kpi-note">${hybMc.blended_net_margin_pct}% Net Margin vs ${baseMc.blended_net_margin_pct}% GCash 24h</div>
+        </div>
+      `;
+    }
+
+    function renderOverview() {
+      const rm = STATE.summary.round_metrics;
+      // Round metrics table
+      document.getElementById('roundMetricsTable').innerHTML = `
+        <thead><tr>
+          <th>Round</th><th>Scenario Event</th><th class="mono">Trust</th>
+          <th class="mono">Adopt %</th><th class="mono">Retention %</th>
+          <th class="mono">Avg Sentiment</th><th class="mono">Active+Habitual</th>
+          <th>State Breakdown</th>
+        </tr></thead>
+        <tbody>
+          ${rm.map(r => `<tr>
+            <td class="mono" style="text-align:left;">R${r.round}</td>
+            <td><strong>${r.label}</strong></td>
+            <td class="mono">${r.avg_trust.toFixed(3)}</td>
+            <td class="mono">${r.avg_adopt_prob}%</td>
+            <td class="mono">${r.avg_retention_prob}%</td>
+            <td class="mono">${r.avg_sentiment >= 0 ? '+' : ''}${r.avg_sentiment.toFixed(3)}</td>
+            <td class="mono">${r.active_or_habitual_count}/25</td>
+            <td style="font-size:12px;">${Object.entries(r.state_counts).map(([k,v]) => `${k}:${v}`).join(' · ')}</td>
+          </tr>`).join('')}
+        </tbody>`;
+
+      // Winners / Partial / Rejectors lists from Round 5
+      const agents = STATE.agents.agents;
+      const win = [], part = [], rej = [];
+      for (const a of agents) {
+        const last = a.history[a.history.length - 1];
+        const v = a.pricing_vote || {};
+        if (last.adoption_state === 'HABITUAL') {
+          win.push(`<li><strong>${a.name}</strong> (${a.segment}): WTP ${FMT_PHP(v.bargain_php || 0)}/pass · max ${FMT_PHP(v.max_monthly_spend_php || 0)}/mo</li>`);
+        } else if (last.adoption_state === 'ACTIVE') {
+          part.push(`<li><strong>${a.name}</strong> (${a.segment}): Resibo-only / episodic (${v.preferred_model})</li>`);
+        } else if (last.adoption_state === 'NON_ADOPTER') {
+          rej.push(`<li><strong>${a.name}</strong> (${a.segment}): ${v.rationale ? v.rationale.slice(0, 95) + '...' : 'Zero WTP'}</li>`);
+        }
+      }
+      document.getElementById('winnersList').innerHTML = win.join('');
+      document.getElementById('partialList').innerHTML = part.join('');
+      document.getElementById('rejectorsList').innerHTML = rej.join('');
+
+      drawRoundChart();
+      drawStateStackChart();
+    }
+
+    function drawRoundChart() {
+      const canvas = document.getElementById('roundChart');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+      const rm = STATE.summary.round_metrics;
+      const pad = { l: 48, r: 24, t: 28, b: 36 };
+      const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+
+      ctx.strokeStyle = '#E5E7EB'; ctx.lineWidth = 1;
+      for (let g = 0; g <= 5; g++) {
+        const y = pad.t + ph * (1 - g / 5);
+        ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+        ctx.fillStyle = '#4B5563'; ctx.font = '12px "IBM Plex Mono"';
+        ctx.fillText((g * 20) + '%', 6, y + 4);
+      }
+
+      const xs = rm.map((_, i) => pad.l + (i / (rm.length - 1)) * pw);
+      const drawLine = (vals, color, label, legendX) => {
+        ctx.strokeStyle = color; ctx.lineWidth = 3;
+        ctx.beginPath();
+        vals.forEach((v, i) => {
+          const y = pad.t + ph * (1 - v / 100);
+          i === 0 ? ctx.moveTo(xs[i], y) : ctx.lineTo(xs[i], y);
+        });
+        ctx.stroke();
+        vals.forEach((v, i) => {
+          const y = pad.t + ph * (1 - v / 100);
+          ctx.fillStyle = color; ctx.beginPath(); ctx.arc(xs[i], y, 4.5, 0, Math.PI * 2); ctx.fill();
+        });
+        ctx.fillStyle = color; ctx.font = 'bold 12px "DM Sans"';
+        ctx.fillText(label, legendX, 18);
+      };
+      drawLine(rm.map(r => r.avg_trust * 100), '#1D3557', '● Trust (x100)', 48);
+      drawLine(rm.map(r => r.avg_adopt_prob), '#E5A00D', '● Adopt %', 180);
+      drawLine(rm.map(r => r.avg_retention_prob), '#7E22CE', '● Retention %', 290);
+
+      rm.forEach((r, i) => {
+        ctx.fillStyle = '#111827'; ctx.font = 'bold 12px "IBM Plex Mono"';
+        ctx.fillText('R' + r.round, xs[i] - 8, H - 12);
+      });
+    }
+
+    function drawStateStackChart() {
+      const canvas = document.getElementById('stateStackChart');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+      const rm = STATE.summary.round_metrics;
+      const order = ['HABITUAL', 'ACTIVE', 'TRIAL_PENDING', 'AWARE', 'SKEPTIC', 'CHURNED', 'NON_ADOPTER'];
+      const colors = {
+        HABITUAL: '#1D3557', ACTIVE: '#E5A00D', TRIAL_PENDING: '#7E22CE',
+        AWARE: '#94A3B8', SKEPTIC: '#F97316', CHURNED: '#DC2626', NON_ADOPTER: '#4B5563'
+      };
+      const pad = { l: 44, r: 16, t: 38, b: 36 };
+      const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+      const bw = 62;
+
+      let lx = 20;
+      order.forEach(st => {
+        ctx.fillStyle = colors[st]; ctx.fillRect(lx, 10, 10, 10);
+        ctx.fillStyle = '#111827'; ctx.font = '11px "DM Sans"';
+        ctx.fillText(st, lx + 14, 19);
+        lx += ctx.measureText(st).width + 24;
+      });
+
+      rm.forEach((r, i) => {
+        const x = pad.l + (i + 0.5) * (pw / rm.length) - bw / 2;
+        let yBottom = pad.t + ph;
+        order.forEach(st => {
+          const cnt = r.state_counts[st] || 0;
+          if (!cnt) return;
+          const barH = (cnt / 25) * ph;
+          ctx.fillStyle = colors[st];
+          ctx.fillRect(x, yBottom - barH, bw, barH);
+          if (cnt >= 2) {
+            ctx.fillStyle = '#FFFFFF'; ctx.font = 'bold 11px "IBM Plex Mono"';
+            ctx.fillText(String(cnt), x + bw / 2 - 4, yBottom - barH / 2 + 4);
+          }
+          yBottom -= barH;
+        });
+        ctx.fillStyle = '#111827'; ctx.font = 'bold 12px "IBM Plex Mono"';
+        ctx.fillText('Round ' + r.round, x + 6, H - 12);
+      });
+    }
+
+    function renderFeed() {
+      const rF = document.getElementById('feedRoundFilter').value;
+      const gF = document.getElementById('feedGroupFilter').value;
+      const sF = document.getElementById('feedSentFilter').value;
+      const showT = document.getElementById('showThoughtsToggle').checked;
+
+      const thoughts = {};
+      for (const s of STATE.rounds.agent_round_states) {
+        thoughts[s.round_num + ':' + s.agent_id] = s;
+      }
+
+      const filtered = STATE.rounds.posts.filter(p => {
+        if (rF !== 'all' && String(p.round_num) !== rF) return false;
+        if (gF !== 'all' && p.group_code !== gF) return false;
+        if (sF === 'pos' && p.sentiment <= 0.15) return false;
+        if (sF === 'neg' && p.sentiment >= -0.15) return false;
+        if (sF === 'neu' && (p.sentiment > 0.15 || p.sentiment < -0.15)) return false;
+        return true;
+      });
+
+      document.getElementById('feedList').innerHTML = filtered.map(p => {
+        const cls = p.sentiment >= 0.15 ? 'pos' : (p.sentiment <= -0.15 ? 'neg' : '');
+        const stObj = thoughts[p.round_num + ':' + p.agent_id];
+        return `<div class="post-card ${cls}">
+          <div class="post-head">
+            <div>
+              <strong>${p.agent_name}</strong> <span class="post-meta">@${p.agent_id} · Group ${p.group_code} · ${p.segment}</span>
+              ${stObj ? stateTag(stObj.adoption_state) : ''}
+            </div>
+            <div class="post-meta">
+              #${p.id} · Round ${p.round_num} · ${p.platform} ${p.reply_to_post_id ? '-> reply to #' + p.reply_to_post_id : ''} · +${p.upvotes}/-${p.downvotes} · sent ${p.sentiment >= 0 ? '+' : ''}${Number(p.sentiment).toFixed(2)}
+            </div>
+          </div>
+          <div class="post-body">${p.content}</div>
+          ${showT && stObj ? `<div class="thought-box"><strong>Private Thought (Trust ${Number(stObj.trust_score).toFixed(2)}, Adopt ${stObj.adopt_prob}%):</strong> ${stObj.internal_thought}</div>` : ''}
+        </div>`;
+      }).join('');
+    }
+
+    function drawKg() {
+      const canvas = document.getElementById('kgCanvas');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+      const filter = document.getElementById('kgFilter').value;
+      const g = STATE.graph;
+
+      // Combine 42 KG nodes + 25 Agent nodes with deterministic radial cluster coordinates
+      const allNodes = [];
+      const catCenters = {
+        product: [W * 0.50, H * 0.48],
+        compliance: [W * 0.25, H * 0.24],
+        competitor: [W * 0.78, H * 0.25],
+        payment_rail: [W * 0.76, H * 0.74],
+        pain_point: [W * 0.22, H * 0.74],
+        channel: [W * 0.50, H * 0.18],
+        agent: [W * 0.50, H * 0.80],
+      };
+
+      const addNode = (id, label, category, meta) => {
+        if (filter !== 'all' && category !== filter) return;
+        const idx = allNodes.length;
+        const center = catCenters[category] || [W * 0.5, H * 0.5];
+        const angle = (idx * 2.39996);
+        const r = category === 'agent' ? 140 + (idx % 5) * 28 : 55 + (idx % 4) * 32;
+        const x = Math.max(42, Math.min(W - 42, center[0] + Math.cos(angle) * r));
+        const y = Math.max(32, Math.min(H - 32, center[1] + Math.sin(angle) * (r * 0.65)));
+        allNodes.push({ id, label, category, x, y, meta });
+      };
+
+      g.kg_nodes.forEach(n => addNode(n.id, n.label, n.category, n));
+      g.agents.forEach(a => addNode(a.id, a.name, 'agent', a));
+
+      const nodeById = {};
+      allNodes.forEach(n => { nodeById[n.id] = n; });
+
+      // Edges
+      g.kg_edges.forEach(e => {
+        const s = nodeById[e.source], t = nodeById[e.target];
+        if (!s || !t) return;
+        ctx.strokeStyle = e.polarity < 0 ? 'rgba(185,28,28,0.35)' : (e.polarity > 0 ? 'rgba(29,53,87,0.35)' : 'rgba(107,114,128,0.28)');
+        ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.moveTo(s.x, s.y); ctx.lineTo(t.x, t.y); ctx.stroke();
+      });
+
+      const catColor = {
+        product: '#1D3557', compliance: '#7E22CE', competitor: '#B91C1C',
+        payment_rail: '#E5A00D', pain_point: '#6B7280', channel: '#2B4C7E', agent: '#0F172A'
+      };
+      allNodes.forEach(n => {
+        const sel = STATE.selectedKgNode && STATE.selectedKgNode.id === n.id;
+        ctx.fillStyle = n.category === 'agent'
+          ? (n.meta.r5_state === 'HABITUAL' ? '#1D3557' : (n.meta.r5_state === 'NON_ADOPTER' ? '#6B7280' : '#E5A00D'))
+          : (catColor[n.category] || '#1D3557');
+        const radius = sel ? 11 : (n.category === 'product' ? 10 : 7);
+        ctx.beginPath(); ctx.arc(n.x, n.y, radius, 0, Math.PI * 2); ctx.fill();
+        if (sel) { ctx.strokeStyle = '#E5A00D'; ctx.lineWidth = 3; ctx.stroke(); }
+        ctx.fillStyle = '#111827'; ctx.font = '11px "DM Sans"';
+        ctx.fillText(n.label.slice(0, 18), n.x + 9, n.y + 4);
+      });
+
+      canvas._nodes = allNodes;
+    }
+
+    function initKgEvents() {
+      const canvas = document.getElementById('kgCanvas');
+      canvas.addEventListener('click', (ev) => {
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width, scaleY = canvas.height / rect.height;
+        const mx = (ev.clientX - rect.left) * scaleX, my = (ev.clientY - rect.top) * scaleY;
+        const nodes = canvas._nodes || [];
+        let best = null, bestD = 9999;
+        for (const n of nodes) {
+          const d = Math.hypot(n.x - mx, n.y - my);
+          if (d < bestD && d < 26) { bestD = d; best = n; }
+        }
+        if (!best) return;
+        STATE.selectedKgNode = best;
+        drawKg();
+        const relEdges = STATE.graph.kg_edges.filter(e => e.source === best.id || e.target === best.id);
+        document.getElementById('kgInspector').innerHTML = `
+          <h3 class="card-title">${best.label}</h3>
+          <div style="margin-bottom:8px;"><span class="tag tag-cobalt">${best.category}</span></div>
+          <p class="card-desc" style="color:#111827;">${best.meta.summary || (best.meta.segment + ' · ' + best.meta.tax_regime + ' · Day-60: ' + best.meta.r5_state)}</p>
+          <div style="font-size:12px;"><strong>Connected Edges (${relEdges.length}):</strong>
+            <ul style="padding-left:16px;margin:6px 0;">
+              ${relEdges.slice(0, 12).map(e => `<li>${e.source} <em>${e.relation}</em> ${e.target} (${e.polarity > 0 ? '+' : ''}${e.polarity})</li>`).join('') || '<li>Persona cohort node</li>'}
+            </ul>
+          </div>`;
+      });
+      document.getElementById('kgFilter').addEventListener('change', drawKg);
+    }
+
+    function drawVanWestendorp() {
+      const canvas = document.getElementById('vwChart');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+      const vw = STATE.summary.van_westendorp;
+      const curves = vw.curves.filter(c => c.price_php <= 360);
+      const pad = { l: 48, r: 22, t: 38, b: 36 };
+      const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+
+      // Zero rejection OPP zone shading
+      const band = vw.opp_zero_rejection_band_php;
+      const x1 = pad.l + ((band[0] - 10) / 350) * pw;
+      const x2 = pad.l + ((band[1] - 10) / 350) * pw;
+      ctx.fillStyle = 'rgba(229,160,13,0.16)';
+      ctx.fillRect(x1, pad.t, x2 - x1, ph);
+
+      ctx.strokeStyle = '#E5E7EB'; ctx.lineWidth = 1;
+      for (let g = 0; g <= 5; g++) {
+        const y = pad.t + ph * (1 - g / 5);
+        ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+        ctx.fillStyle = '#4B5563'; ctx.font = '12px "IBM Plex Mono"';
+        ctx.fillText((g * 20) + '%', 6, y + 4);
+      }
+
+      const mapX = (p) => pad.l + ((p - 10) / 350) * pw;
+      const drawSeries = (key, color, label, lx) => {
+        ctx.strokeStyle = color; ctx.lineWidth = 2.6;
+        ctx.beginPath();
+        curves.forEach((c, i) => {
+          const x = mapX(c.price_php), y = pad.t + ph * (1 - c[key] / 100);
+          i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+        });
+        ctx.stroke();
+        ctx.fillStyle = color; ctx.font = 'bold 11.5px "DM Sans"';
+        ctx.fillText(label, lx, 18);
+      };
+      drawSeries('too_cheap_pct', '#6B7280', '— Too Cheap', 42);
+      drawSeries('not_bargain_pct', '#7E22CE', '— Not Bargain', 150);
+      drawSeries('getting_expensive_pct', '#E5A00D', '— Expensive', 275);
+      drawSeries('too_expensive_pct', '#B91C1C', '— Too Expensive', 385);
+
+      [50, 79, 99, 150, 200, 300].forEach(p => {
+        const x = mapX(p);
+        ctx.fillStyle = '#111827'; ctx.font = '12px "IBM Plex Mono"';
+        ctx.fillText('₱' + p, x - 14, H - 12);
+      });
+      ctx.fillStyle = '#1D3557'; ctx.font = 'bold 12px "IBM Plex Mono"';
+      ctx.fillText(`0% Rej Band: ₱${band[0]}–₱${band[1]} | IPP ₱${vw.ipp_php}`, x1 + 6, pad.t + 18);
+    }
+
+    function drawPriceSweep() {
+      const canvas = document.getElementById('sweepChart');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+      const rows = STATE.summary.price_sweep;
+      const pad = { l: 58, r: 22, t: 34, b: 36 };
+      const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+      const maxNet = Math.max(...rows.map(r => r.net_monthly_contribution_qrph_1k_php)) * 1.1;
+
+      ctx.fillStyle = '#1D3557'; ctx.font = 'bold 12px "DM Sans"';
+      ctx.fillText('■ QR Ph Net Profit / 1k MSME', 48, 18);
+      ctx.fillStyle = '#B91C1C';
+      ctx.fillText('■ GCash ₱15-Floor Net Profit', 260, 18);
+
+      const step = pw / rows.length;
+      rows.forEach((r, i) => {
+        const x = pad.l + i * step;
+        const bw = step * 0.36;
+        const h1 = (r.net_monthly_contribution_qrph_1k_php / maxNet) * ph;
+        const h2 = (r.net_monthly_contribution_gcash_1k_php / maxNet) * ph;
+        ctx.fillStyle = r.price_php === 79 || r.price_php === 99 || r.price_php === 129 ? '#E5A00D' : '#1D3557';
+        ctx.fillRect(x + 2, pad.t + ph - h1, bw, h1);
+        ctx.fillStyle = '#B91C1C';
+        ctx.fillRect(x + 4 + bw, pad.t + ph - h2, bw, h2);
+        if (i % 2 === 0 || r.price_php === 79 || r.price_php === 99 || r.price_php === 129) {
+          ctx.fillStyle = '#111827'; ctx.font = '11px "IBM Plex Mono"';
+          ctx.fillText('₱' + r.price_php, x + 2, H - 12);
+        }
+      });
+    }
+
+    function renderPricingTable() {
+      const rows = STATE.summary.price_sweep;
+      document.getElementById('sweepTable').innerHTML = `
+        <thead><tr>
+          <th class="mono">Price</th><th class="mono">Conversion</th><th class="mono">Payers / 1k</th>
+          <th class="mono">GCash Fee</th><th class="mono">QR Ph Blended</th>
+          <th class="mono">Unit Net (QR Ph)</th><th class="mono">Net Margin</th>
+          <th class="mono">Net Profit / 1k / mo</th>
+        </tr></thead>
+        <tbody>
+          ${rows.map(r => `<tr style="${(r.price_php === 79 || r.price_php === 99 || r.price_php === 129) ? 'background:#FEF6E0;font-weight:600;' : ''}">
+            <td class="mono">₱${r.price_php}</td>
+            <td class="mono">${r.addressable_conversion_pct}%</td>
+            <td class="mono">${r.payers_per_1000_msme}</td>
+            <td class="mono">₱${r.gcash_fee_php.toFixed(2)}</td>
+            <td class="mono">₱${r.qrph_blended_fee_php.toFixed(2)}</td>
+            <td class="mono">₱${r.unit_net_qrph_php.toFixed(2)}</td>
+            <td class="mono">${r.net_margin_qrph_pct}%</td>
+            <td class="mono">${FMT_PHP(r.net_monthly_contribution_qrph_1k_php)}</td>
+          </tr>`).join('')}
+        </tbody>`;
+    }
+
+    let whatifTimer = null;
+    async function runWhatIf() {
+      const price = document.getElementById('inPrice').value;
+      const val = document.getElementById('inVal').value;
+      const b2bPrice = document.getElementById('inB2bPrice').value;
+      const rollover = document.getElementById('inRollover').checked ? 1 : 0;
+      const qrph = document.getElementById('inQrph').checked ? 1 : 0;
+      const del = document.getElementById('inDelete').checked ? 1 : 0;
+      const b2b = document.getElementById('inB2b').checked ? 1 : 0;
+
+      document.getElementById('lblPrice').textContent = '₱' + price;
+      document.getElementById('lblVal').textContent = val + (val === '1' ? ' Day' : ' Days');
+      document.getElementById('lblB2b').textContent = '₱' + b2bPrice;
+
+      const url = `/api/whatif?price=${price}&validity_days=${val}&rollover=${rollover}&qrph=${qrph}&delete_btn=${del}&b2b_pack=${b2b}&b2b_price=${b2bPrice}`;
+      const res = await fetchJson(url);
+      const base = STATE.summary.monte_carlo_scenarios.baseline_24h;
+      const lift = (res.cum_90d_net_php.mean / base.cum_90d_net_php.mean).toFixed(2);
+
+      document.getElementById('whatifKpis').innerHTML = `
+        <div class="kpi-card"><div class="kpi-label">D90 Active Payers (5k Sim)</div><div class="kpi-value">${Math.round(res.d90_active_payers.mean).toLocaleString()}</div><div class="kpi-note">P10 ${Math.round(res.d90_active_payers.p10)} – P90 ${Math.round(res.d90_active_payers.p90)}</div></div>
+        <div class="kpi-card mango"><div class="kpi-label">90d Net Revenue (Mean)</div><div class="kpi-value">${FMT_PHP(res.cum_90d_net_php.mean)}</div><div class="kpi-note">${lift}x vs ₱50/24h Baseline</div></div>
+        <div class="kpi-card cattleya"><div class="kpi-label">Blended Net Margin</div><div class="kpi-value">${res.blended_net_margin_pct}%</div><div class="kpi-note">Gateway Fee ₱${res.gateway_fee_per_b2c_php.toFixed(2)} / B2C tx</div></div>
+        <div class="kpi-card"><div class="kpi-label">B2B2C Client TINs Enabled</div><div class="kpi-value">${Math.round(res.b2b2c_indirect_client_tins_d90).toLocaleString()}</div><div class="kpi-note">D90 Survival: ${res.d90_survival_pct}%</div></div>`;
+
+      document.getElementById('whatifComparisonNote').innerHTML = `
+        <strong>Counterfactual Interpretation:</strong> Running <strong>${res.label}</strong> across 5,000 PH MSMEs yields
+        <strong>${FMT_PHP(res.cum_90d_gross_php.mean)}</strong> gross and <strong>${FMT_PHP(res.cum_90d_net_php.mean)}</strong> net contribution over 90 days
+        (<strong>${res.blended_net_margin_pct}%</strong> margin after gateway fee of ₱${res.gateway_fee_per_b2c_php.toFixed(2)} + ₱4.80 Gemini Flash COGS).`;
+    }
+
+    function setupWhatIf() {
+      ['inPrice','inVal','inB2bPrice','inRollover','inQrph','inDelete','inB2b'].forEach(id => {
+        document.getElementById(id).addEventListener('input', () => {
+          clearTimeout(whatifTimer);
+          whatifTimer = setTimeout(runWhatIf, 160);
+        });
+      });
+      runWhatIf();
+    }
+
+    function drawMonteCarlo() {
+      const canvas = document.getElementById('mcChart');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+      const scMap = STATE.summary.monte_carlo_scenarios;
+      const pad = { l: 54, r: 24, t: 36, b: 36 };
+      const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+      const maxY = 2600;
+
+      ctx.strokeStyle = '#E5E7EB'; ctx.lineWidth = 1;
+      for (let g = 0; g <= 5; g++) {
+        const val = Math.round((maxY * g) / 5);
+        const y = pad.t + ph * (1 - g / 5);
+        ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+        ctx.fillStyle = '#4B5563'; ctx.font = '12px "IBM Plex Mono"';
+        ctx.fillText(String(val), 6, y + 4);
+      }
+
+      const defs = [
+        ['hybrid_b2b2c_bundle', '#1D3557', 'Hybrid B2B2C', 48],
+        ['postfix_7d_rollover', '#E5A00D', 'Post-Fix 7d', 175],
+        ['baseline_24h', '#B91C1C', '24h Baseline', 295],
+        ['flat_saas_1499', '#7E22CE', '₱1,499 SaaS', 415],
+      ];
+
+      defs.forEach(([key, color, label, lx]) => {
+        const series = scMap[key].daily_series;
+        ctx.strokeStyle = color; ctx.lineWidth = 2.8;
+        ctx.beginPath();
+        series.forEach((pt, i) => {
+          const x = pad.l + (i / (series.length - 1)) * pw;
+          const y = pad.t + ph * (1 - pt.mean / maxY);
+          i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+        });
+        ctx.stroke();
+        ctx.fillStyle = color; ctx.font = 'bold 12px "DM Sans"';
+        ctx.fillText('— ' + label, lx, 18);
+      });
+      [1, 15, 30, 45, 60, 75, 90].forEach(d => {
+        const x = pad.l + ((d - 1) / 89) * pw;
+        ctx.fillStyle = '#111827'; ctx.font = '12px "IBM Plex Mono"';
+        ctx.fillText('D' + d, x - 10, H - 12);
+      });
+    }
+
+    function renderMonteCarloAndAgents() {
+      const scMap = STATE.summary.monte_carlo_scenarios;
+      document.getElementById('mcTable').innerHTML = `
+        <thead><tr>
+          <th>Model</th><th class="mono">D90 Payers (P10–P90)</th>
+          <th class="mono">90d Gross</th><th class="mono">90d Net</th>
+          <th class="mono">Net Margin</th><th class="mono">D90 Survival</th><th class="mono">B2B TINs</th>
+        </tr></thead>
+        <tbody>
+          ${Object.values(scMap).map(s => `<tr>
+            <td><strong>${s.label}</strong></td>
+            <td class="mono">${Math.round(s.d90_active_payers.mean).toLocaleString()} (${Math.round(s.d90_active_payers.p10)}–${Math.round(s.d90_active_payers.p90)})</td>
+            <td class="mono">${FMT_PHP(s.cum_90d_gross_php.mean)}</td>
+            <td class="mono">${FMT_PHP(s.cum_90d_net_php.mean)}</td>
+            <td class="mono">${s.blended_net_margin_pct}%</td>
+            <td class="mono">${s.d90_survival_pct}%</td>
+            <td class="mono">${Math.round(s.b2b2c_indirect_client_tins_d90).toLocaleString()}</td>
+          </tr>`).join('')}
+        </tbody>`;
+
+      document.getElementById('agentsTable').innerHTML = `
+        <thead><tr>
+          <th>Persona</th><th>Group / Segment</th><th>R1 -> R3 -> R5 State</th>
+          <th class="mono">Trust (R5)</th><th class="mono">VW Band (TC/B/GE/TE)</th>
+          <th>Pref Model</th><th class="mono">Max Spend/mo</th>
+        </tr></thead>
+        <tbody>
+          ${STATE.agents.agents.map(a => {
+            const h = a.history;
+            const r1 = h[0]?.adoption_state || '-';
+            const r3 = h[2]?.adoption_state || '-';
+            const r5 = h[h.length - 1]?.adoption_state || '-';
+            const v = a.pricing_vote || {};
+            const band = v.too_expensive_php > 0 ? `₱${v.too_cheap_php}/₱${v.bargain_php}/₱${v.getting_expensive_php}/₱${v.too_expensive_php}` : '₱0 (Rejects)';
+            return `<tr>
+              <td><strong>${a.name}</strong><div style="font-size:11px;color:#6B7280;">@${a.id} · ${a.tax_regime}</div></td>
+              <td>G${a.group_code} · ${a.segment}</td>
+              <td><span style="font-size:11px;color:#6B7280;">${r1} -> ${r3} -></span> ${stateTag(r5)}</td>
+              <td class="mono">${Number(h[h.length - 1]?.trust_score || 0).toFixed(2)}</td>
+              <td class="mono">${band}</td>
+              <td style="font-family:var(--font-mono);font-size:12px;">${v.preferred_model || '-'}</td>
+              <td class="mono">${FMT_PHP(v.max_monthly_spend_php || 0)}</td>
+            </tr>`;
+          }).join('')}
+        </tbody>`;
+    }
+
+    function renderDarwin() {
+      const d = STATE.darwin;
+      if (!d || !d.generations) return;
+      const gens = d.generations;
+      const mcMap = d.survival_monte_carlo || {};
+
+      document.getElementById('darwinGenCards').innerHTML = gens.map(g => {
+        const isDead = g.status === 'DELETED';
+        const mc = mcMap['gen_' + g.gen_num] || {};
+        return `<div class="kpi-card ${isDead ? 'crimson' : (g.gen_num === 4 ? 'mango' : '')}">
+          <div class="kpi-label">Gen-${g.gen_num} · ${g.codename}</div>
+          <div class="kpi-value" style="color:${isDead ? 'var(--crimson)' : 'var(--cobalt)'};">${g.status} · ${FMT_PHP(g.revenue_php)}</div>
+          <div class="kpi-note">
+            ${isDead ? 'Died at Hr ' + g.death_hour + ' · ' : '1st Sale Hr ' + g.first_sale_hour + ' · '}
+            ${g.paid_conversions} paid (${g.total_replies}/${g.total_outreach} replies)<br/>
+            1k-MC Survival: <strong>${mc.survival_prob_7d_pct ?? '-'}%</strong> · P(&gt;=₱600): ${mc.prob_clear_600_pct ?? '-'}%
+          </div>
+        </div>`;
+      }).join('');
+
+      document.getElementById('darwinMcTable').innerHTML = `
+        <thead><tr>
+          <th>Generation</th><th>Actual Outcome</th><th class="mono">Observed Rev</th>
+          <th class="mono">1k-MC Survival</th><th class="mono">P(&gt;=₱600)</th>
+          <th class="mono">P(&gt;=₱1,500)</th><th class="mono">MC Mean (P10–P90)</th>
+        </tr></thead>
+        <tbody>
+          ${gens.map(g => {
+            const mc = mcMap['gen_' + g.gen_num] || {};
+            return `<tr>
+              <td><strong>${g.codename}</strong><div style="font-size:11px;color:#6B7280;">Inherited ${g.inherited_rules_count} laws</div></td>
+              <td>${g.status === 'DELETED' ? '<span class="tag tag-crimson">DELETED @ H168</span>' : '<span class="tag tag-cobalt">SURVIVED @ H' + g.first_sale_hour + '</span>'}</td>
+              <td class="mono">${FMT_PHP(g.revenue_php)} (${g.paid_conversions} txns)</td>
+              <td class="mono">${mc.survival_prob_7d_pct ?? '-'}%</td>
+              <td class="mono">${mc.prob_clear_600_pct ?? '-'}%</td>
+              <td class="mono">${mc.prob_clear_1500_pct ?? '-'}%</td>
+              <td class="mono">${FMT_PHP(mc.rev_mean_php || 0)} (${FMT_PHP(mc.rev_p10_php || 0)}–${FMT_PHP(mc.rev_p90_php || 0)})</td>
+            </tr>`;
+          }).join('')}
+        </tbody>`;
+
+      document.getElementById('darwinGenomeVault').innerHTML = gens.map(g => `
+        <div class="post-card ${g.status === 'DELETED' ? 'neg' : 'pos'}">
+          <div class="post-head">
+            <div><strong>Gen-${g.gen_num} (${g.codename})</strong></div>
+            <div class="post-meta">${g.status} · Revenue ${FMT_PHP(g.revenue_php)}</div>
+          </div>
+          <div class="post-body"><strong>Autopsy:</strong> ${g.autopsy_cause}</div>
+          <div class="thought-box">
+            <strong>Mutated Laws Passed Forward:</strong>
+            <ul style="margin:4px 0 0;padding-left:16px;">
+              ${(g.inherited_genome || []).map(law => `<li>${law}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('darwinGenSelect').addEventListener('change', renderDarwinLogs);
+      renderDarwinLogs();
+    }
+
+    function renderDarwinLogs() {
+      const sel = Number(document.getElementById('darwinGenSelect').value);
+      const logs = (STATE.darwin?.daily_logs || []).filter(l => l.gen_num === sel);
+      document.getElementById('darwinDailyLogs').innerHTML = logs.map(l => {
+        const cls = l.cash_delta_php > 0 ? 'pos' : (['BANNED','TRUST_BLOCKED','FREELOADER_GHOST'].includes(l.outcome_code) ? 'neg' : '');
+        return `<div class="post-card ${cls}">
+          <div class="post-head">
+            <div><strong>Day ${l.day_num} (Hr ${l.hour_mark})</strong> · <span class="tag tag-slate">${l.outcome_code}</span></div>
+            <div class="post-meta">+${FMT_PHP(l.cash_delta_php)} · Cum: <strong>${FMT_PHP(l.cumulative_cash_php)}</strong></div>
+          </div>
+          <div style="font-size:12px;color:#4B5563;margin-bottom:4px;"><strong>Tools:</strong> ${l.free_tool} · <strong>Target:</strong> ${l.target_persona}</div>
+          <div class="post-body"><strong>Action:</strong> ${l.action_taken}</div>
+          <div class="thought-box"><strong>Verbatim Copy:</strong> "${l.exact_copy}"</div>
+          <div class="post-body" style="margin-top:6px;"><strong>Market Reaction:</strong> ${l.market_reaction}</div>
+        </div>`;
+      }).join('');
+    }
+
+    function drawDarwinCharts() {
+      const mcMap = STATE.darwin?.survival_monte_carlo || {};
+      const defs = [
+        ['gen_1', '#B91C1C', 'Gen-1 (₱0)', 48],
+        ['gen_2', '#7E22CE', 'Gen-2 (₱248)', 160],
+        ['gen_3', '#E5A00D', 'Gen-3 (₱645)', 290],
+        ['gen_4', '#1D3557', 'Gen-4 (₱1,792)', 415],
+      ];
+
+      const plot = (canvasId, key, maxY, unitSuffix) => {
+        const canvas = document.getElementById(canvasId);
+        const ctx = canvas.getContext('2d');
+        const W = canvas.width, H = canvas.height;
+        ctx.clearRect(0, 0, W, H);
+        const pad = { l: 54, r: 24, t: 34, b: 34 };
+        const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+
+        ctx.strokeStyle = '#E5E7EB'; ctx.lineWidth = 1;
+        for (let g = 0; g <= 5; g++) {
+          const val = Math.round((maxY * g) / 5);
+          const y = pad.t + ph * (1 - g / 5);
+          ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+          ctx.fillStyle = '#4B5563'; ctx.font = '11.5px "IBM Plex Mono"';
+          ctx.fillText(unitSuffix === '%' ? (val + '%') : ('₱' + val), 4, y + 4);
+        }
+
+        defs.forEach(([k, color, label, lx]) => {
+          const arr = mcMap[k]?.[key] || [];
+          if (!arr.length) return;
+          ctx.strokeStyle = color; ctx.lineWidth = 2.8;
+          ctx.beginPath();
+          arr.forEach((v, i) => {
+            const x = pad.l + (i / (arr.length - 1)) * pw;
+            const y = pad.t + ph * (1 - Math.min(maxY, v) / maxY);
+            i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+          });
+          ctx.stroke();
+          ctx.fillStyle = color; ctx.font = 'bold 11.5px "DM Sans"';
+          ctx.fillText('— ' + label, lx, 18);
+        });
+
+        [1, 24, 48, 72, 96, 120, 144, 168].forEach(h => {
+          const x = pad.l + ((h - 1) / 167) * pw;
+          ctx.fillStyle = '#111827'; ctx.font = '11.5px "IBM Plex Mono"';
+          ctx.fillText('H' + h, x - 10, H - 10);
+        });
+      };
+
+      plot('darwinSurvChart', 'hourly_survival_pct', 100, '%');
+      plot('darwinCashChart', 'hourly_mean_cash_php', 1600, '₱');
+    }
+
+    function renderDarwin50k() {
+      const d = STATE.darwin50k;
+      if (!d || !d.generations) return;
+      const gens = d.generations;
+      const mcMap = d.survival_monte_carlo || {};
+
+      document.getElementById('d50Cards').innerHTML = gens.map(g => {
+        const isDead = g.status === 'DELETED';
+        const mc = mcMap['gen_' + g.gen_num] || {};
+        const diff = g.shortfall_or_surplus_php;
+        const diffStr = (diff >= 0 ? '+' : '-') + FMT_PHP(Math.abs(diff));
+        return `<div class="kpi-card ${isDead ? 'crimson' : (g.gen_num === 5 ? 'mango' : '')}">
+          <div class="kpi-label">Gen-${g.gen_num} · ${g.codename}</div>
+          <div class="kpi-value" style="color:${isDead ? 'var(--crimson)' : 'var(--cobalt)'};">${g.status} · ${FMT_PHP(g.revenue_php)}</div>
+          <div class="kpi-note">
+            vs ₱50,001: <strong style="color:${diff>=0?'var(--cobalt)':'var(--crimson)'};">${diffStr}</strong> · ${g.paid_deals} deals (${g.total_replies}/${g.total_outreach} replies)<br/>
+            1k-MC P(&gt;₱50k): <strong>${mc.survival_50k_prob_pct ?? '-'}%</strong> · P(&gt;=₱75k): ${mc.prob_75k_pct ?? '-'}%
+          </div>
+        </div>`;
+      }).join('');
+
+      document.getElementById('d50McTable').innerHTML = `
+        <thead><tr>
+          <th>Generation</th><th>Verdict</th><th class="mono">Observed Rev</th>
+          <th class="mono">vs ₱50,001</th><th class="mono">P(&gt;₱50k)</th>
+          <th class="mono">P(&gt;=₱75k)</th><th class="mono">1k-MC Mean (P10–P90)</th>
+        </tr></thead>
+        <tbody>
+          ${gens.map(g => {
+            const mc = mcMap['gen_' + g.gen_num] || {};
+            const dval = g.shortfall_or_surplus_php;
+            return `<tr>
+              <td><strong>${g.codename}</strong><div style="font-size:11px;color:#6B7280;">Target Avg Ticket: ${FMT_PHP(g.avg_ticket_target_php)} · ${g.demos_or_audits} demos</div></td>
+              <td>${g.status === 'DELETED' ? '<span class="tag tag-crimson">DELETED @ H168</span>' : '<span class="tag tag-cobalt">SURVIVED</span>'}</td>
+              <td class="mono">${FMT_PHP(g.revenue_php)} (${g.paid_deals})</td>
+              <td class="mono" style="color:${dval>=0?'var(--cobalt)':'var(--crimson)'};font-weight:700;">${dval>=0?'+':'-'}${FMT_PHP(Math.abs(dval))}</td>
+              <td class="mono">${mc.survival_50k_prob_pct ?? '-'}%</td>
+              <td class="mono">${mc.prob_75k_pct ?? '-'}%</td>
+              <td class="mono">${FMT_PHP(mc.rev_mean_php || 0)} (${FMT_PHP(mc.rev_p10_php || 0)}–${FMT_PHP(mc.rev_p90_php || 0)})</td>
+            </tr>`;
+          }).join('')}
+        </tbody>`;
+
+      document.getElementById('d50GenomeVault').innerHTML = gens.map(g => `
+        <div class="post-card ${g.status === 'DELETED' ? 'neg' : 'pos'}">
+          <div class="post-head">
+            <div><strong>Gen-${g.gen_num} (${g.codename})</strong></div>
+            <div class="post-meta">${g.status} · ${FMT_PHP(g.revenue_php)} (${g.shortfall_or_surplus_php >= 0 ? '+' : ''}${g.shortfall_or_surplus_php})</div>
+          </div>
+          <div class="post-body"><strong>Autopsy:</strong> ${g.autopsy_cause}</div>
+          <div class="thought-box">
+            <strong>Mutated Laws Passed Forward:</strong>
+            <ul style="margin:4px 0 0;padding-left:16px;">
+              ${(g.inherited_genome || []).map(law => `<li>${law}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('d50GenSelect').addEventListener('change', renderD50Logs);
+      renderD50Logs();
+    }
+
+    function renderD50Logs() {
+      const sel = Number(document.getElementById('d50GenSelect').value);
+      const logs = (STATE.darwin50k?.daily_logs || []).filter(l => l.gen_num === sel);
+      document.getElementById('d50DailyLogs').innerHTML = logs.map(l => {
+        const cls = l.cash_delta_php > 0 ? 'pos' : (['BANNED','TRUST_BLOCKED','FREELOADER_GHOST','NO_COR_INVOICE','COMMISSION_MISMATCH'].includes(l.outcome_code) ? 'neg' : '');
+        return `<div class="post-card ${cls}">
+          <div class="post-head">
+            <div><strong>Day ${l.day_num} (Hr ${l.hour_mark})</strong> · <span class="tag tag-slate">${l.outcome_code}</span> · Offer ${FMT_PHP(l.offer_ticket_php)}</div>
+            <div class="post-meta">+${FMT_PHP(l.cash_delta_php)} · Cum: <strong>${FMT_PHP(l.cumulative_cash_php)}</strong></div>
+          </div>
+          <div style="font-size:12px;color:#4B5563;margin-bottom:4px;"><strong>Tools:</strong> ${l.free_tool} · <strong>Persona:</strong> ${l.target_persona}</div>
+          <div class="post-body"><strong>Action:</strong> ${l.action_taken}</div>
+          <div class="thought-box"><strong>Verbatim Copy:</strong> "${l.exact_copy}"</div>
+          <div class="post-body" style="margin-top:6px;"><strong>Market Reaction:</strong> ${l.market_reaction}</div>
+        </div>`;
+      }).join('');
+    }
+
+    function drawDarwin50kCharts() {
+      const mcMap = STATE.darwin50k?.survival_monte_carlo || {};
+      const defs = [
+        ['gen_1', '#B91C1C', 'G1 (₱2.9k)', 44],
+        ['gen_2', '#F97316', 'G2 (₱21.8k)', 142],
+        ['gen_3', '#7E22CE', 'G3 (₱45.0k)', 250],
+        ['gen_4', '#E5A00D', 'G4 (₱56.0k)', 360],
+        ['gen_5', '#1D3557', 'G5 (₱74.0k)', 470],
+      ];
+
+      const plot = (canvasId, key, maxY, unitSuffix, drawThreshold50k) => {
+        const canvas = document.getElementById(canvasId);
+        const ctx = canvas.getContext('2d');
+        const W = canvas.width, H = canvas.height;
+        ctx.clearRect(0, 0, W, H);
+        const pad = { l: 58, r: 22, t: 34, b: 34 };
+        const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+
+        ctx.strokeStyle = '#E5E7EB'; ctx.lineWidth = 1;
+        for (let g = 0; g <= 5; g++) {
+          const val = Math.round((maxY * g) / 5);
+          const y = pad.t + ph * (1 - g / 5);
+          ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+          ctx.fillStyle = '#4B5563'; ctx.font = '11.5px "IBM Plex Mono"';
+          ctx.fillText(unitSuffix === '%' ? (val + '%') : ('₱' + Math.round(val / 1000) + 'k'), 6, y + 4);
+        }
+
+        if (drawThreshold50k) {
+          const y50 = pad.t + ph * (1 - 50000 / maxY);
+          ctx.save();
+          ctx.setLineDash([6, 4]);
+          ctx.strokeStyle = '#B91C1C';
+          ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.moveTo(pad.l, y50); ctx.lineTo(W - pad.r, y50); ctx.stroke();
+          ctx.restore();
+          ctx.fillStyle = '#B91C1C'; ctx.font = 'bold 11.5px "IBM Plex Mono"';
+          ctx.fillText('EXTINCTION BAR: ₱50,001', pad.l + 8, y50 - 6);
+        }
+
+        defs.forEach(([k, color, label, lx]) => {
+          const arr = mcMap[k]?.[key] || [];
+          if (!arr.length) return;
+          ctx.strokeStyle = color; ctx.lineWidth = 2.8;
+          ctx.beginPath();
+          arr.forEach((v, i) => {
+            const x = pad.l + (i / (arr.length - 1)) * pw;
+            const y = pad.t + ph * (1 - Math.min(maxY, v) / maxY);
+            i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+          });
+          ctx.stroke();
+          ctx.fillStyle = color; ctx.font = 'bold 11px "DM Sans"';
+          ctx.fillText('— ' + label, lx, 18);
+        });
+
+        [1, 24, 48, 72, 96, 120, 144, 168].forEach(h => {
+          const x = pad.l + ((h - 1) / 167) * pw;
+          ctx.fillStyle = '#111827'; ctx.font = '11.5px "IBM Plex Mono"';
+          ctx.fillText('H' + h, x - 10, H - 10);
+        });
+      };
+
+      plot('d50CashChart', 'hourly_mean_cash_php', 110000, '₱', true);
+      plot('d50ProbChart', 'hourly_prob_over_50k', 100, '%', false);
+    }
+
+    const DISC_SEG_WEIGHTS = {
+      sari_sari_retail: 0.44, online_sellers: 0.24, food_carinderia: 0.15,
+      services_contractors: 0.09, clinics_salons: 0.05, bookkeepers_kols: 0.03
+    };
+
+    function getDiscoveryWeights() {
+      const raw = [
+        Number(document.getElementById('wUrgency').value),
+        Number(document.getElementById('wHire').value),
+        Number(document.getElementById('wMoat').value),
+        Number(document.getElementById('wTam').value),
+        Number(document.getElementById('wSpeed').value),
+      ];
+      const total = raw.reduce((a, b) => a + b, 0) || 1;
+      const norm = raw.map(v => v / total);
+      document.getElementById('wUrgencyVal').textContent = Math.round(norm[0] * 100) + '%';
+      document.getElementById('wHireVal').textContent = Math.round(norm[1] * 100) + '%';
+      document.getElementById('wMoatVal').textContent = Math.round(norm[2] * 100) + '%';
+      document.getElementById('wTamVal').textContent = Math.round(norm[3] * 100) + '%';
+      document.getElementById('wSpeedVal').textContent = Math.round(norm[4] * 100) + '%';
+      return { urgency: norm[0], hire: norm[1], moat: norm[2], tam: norm[3], speed: norm[4] };
+    }
+
+    function computeLiveCandidates() {
+      const disc = STATE.discovery;
+      if (!disc || !disc.candidates) return [];
+      const w = getDiscoveryWeights();
+      const mode = document.getElementById('discViewMode').value;
+      const votesByCand = {};
+      (disc.votes || []).forEach(v => {
+        if (!votesByCand[v.candidate_code]) votesByCand[v.candidate_code] = [];
+        votesByCand[v.candidate_code].push(v);
+      });
+
+      const segCounts = {};
+      (STATE.agents?.agents || []).forEach(a => {
+        segCounts[a.segment] = (segCounts[a.segment] || 0) + 1;
+      });
+
+      const rows = disc.candidates.map(c => {
+        const vs = votesByCand[c.candidate_code] || [];
+        let sumU = 0, sumDti = 0, uU = 0, uH = 0, uM = 0, uT = 0, uS = 0;
+        vs.forEach(v => {
+          const score = v.urgency_score * w.urgency + v.hire_cost_score * w.hire +
+            v.complexity_moat_score * w.moat + v.universal_need_score * w.tam + v.impulse_speed_score * w.speed;
+          const pw = (DISC_SEG_WEIGHTS[v.segment] || 0) / Math.max(1, segCounts[v.segment] || 1);
+          sumU += score;
+          sumDti += score * pw;
+          uU += v.urgency_score; uH += v.hire_cost_score; uM += v.complexity_moat_score;
+          uT += v.universal_need_score; uS += v.impulse_speed_score;
+        });
+        const n = Math.max(1, vs.length);
+        const unwt = sumU / n;
+        const dti = sumDti;
+        const blended = 0.55 * dti + 0.45 * unwt;
+        const activeScore = mode === 'dti' ? dti : (mode === 'unweighted' ? unwt : blended);
+        return {
+          ...c,
+          live_unwt: unwt,
+          live_dti: dti,
+          live_blended: blended,
+          live_score: activeScore,
+          avg_u: uU / n, avg_h: uH / n, avg_m: uM / n, avg_t: uT / n, avg_s: uS / n,
+        };
+      });
+      rows.sort((a, b) => b.live_score - a.live_score);
+      return rows;
+    }
+
+    function renderDiscovery() {
+      const disc = STATE.discovery;
+      if (!disc || !disc.candidates) return;
+      const mc = disc.summary?.monte_carlo_lineups?.lineups || [];
+      const luA = mc[0] || {};
+      const luD = mc[mc.length - 1] || {};
+      const rows = computeLiveCandidates();
+      const top1 = rows[0];
+      const top3Names = rows.slice(0, 3).map(r => r.name.split(' (')[0]).join(' · ');
+
+      document.getElementById('discoveryKpis').innerHTML = `
+        <div class="kpi-card cattleya">
+          <div class="kpi-label">#1 Overall Discovery Winner</div>
+          <div class="kpi-value">${top1.candidate_code.replace('AGT_','')} (${top1.live_score.toFixed(1)})</div>
+          <div class="kpi-note">${top1.impulse_buy_rate_pct}% Impulse · ${top1.chatgpt_defensibility_pct}% ChatGPT Moat · ${top1.human_cost_savings_x}x Fee Saved</div>
+        </div>
+        <div class="kpi-card mango">
+          <div class="kpi-label">Lineup D (4-Desk OS) 90d Net</div>
+          <div class="kpi-value">${FMT_PHP(luD.net_margin_90d_php?.mean || 0)}</div>
+          <div class="kpi-note">${luD.net_lift_vs_baseline_x || 0}x vs Current Baseline (${FMT_PHP(luA.net_margin_90d_php?.mean || 0)})</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Day-1 Impulse Conversion</div>
+          <div class="kpi-value">${luA.day1_impulse_conv_pct || 0}% -> ${luD.day1_impulse_conv_pct || 0}%</div>
+          <div class="kpi-note">NegosyoAllDesks Attach: ${luA.all_desks_attach_pct || 0}% -> ${luD.all_desks_attach_pct || 0}%</div>
+        </div>
+        <div class="kpi-card crimson">
+          <div class="kpi-label">Benta v1 vs Benta 2.0 Impulse</div>
+          <div class="kpi-value">0.0% · Killed by ChatGPT</div>
+          <div class="kpi-note">Replace with Presyo True-Margin Guard (84% Impulse)</div>
+        </div>
+      `;
+
+      document.getElementById('discRecommendationBox').innerHTML =
+        `<strong>Live Top 3 Under Current Weights:</strong> ${top3Names}<br>` +
+        `<span style="color:#4B5563;">Lineup D fuses <strong>Resibo &amp; BIR Shield</strong> + <strong>Sweldo &amp; DOLE HR Pro</strong> + <strong>Singil &amp; Kontrata Legal</strong> + <strong>Presyo Margin Guard</strong> (replacing shallow Benta).</span>`;
+
+      document.getElementById('discoveryLeaderboardTable').innerHTML = `
+        <thead><tr>
+          <th>#</th><th>Candidate Agent</th><th>Human Role Replaced</th>
+          <th class="mono">Score</th><th class="mono">Impulse %</th><th class="mono">ChatGPT Moat</th>
+          <th class="mono">Fee Saved</th><th class="mono">Speedup</th><th class="mono">Sachet / Bundle</th>
+          <th>UPL / Self-Help Guardrail</th>
+        </tr></thead>
+        <tbody>${rows.map((r, i) => {
+          const isCtrl = r.category === 'control' || r.category === 'marketing_copy';
+          const tagCls = i < 4 ? 'tag-cobalt' : (i < 7 ? 'tag-mango' : (isCtrl ? 'tag-crimson' : 'tag-slate'));
+          return `<tr>
+            <td class="mono"><strong>#${i + 1}</strong></td>
+            <td><strong>${r.name}</strong><br><span style="font-size:11.5px;color:#4B5563;">${r.tagline}</span></td>
+            <td style="font-size:12px;">${r.replaces_role}<br><span class="mono" style="color:#6B7280;">₱${r.human_cost_php_min.toLocaleString()}–₱${r.human_cost_php_max.toLocaleString()}</span></td>
+            <td class="mono"><span class="tag ${tagCls}">${r.live_score.toFixed(1)}</span></td>
+            <td class="mono"><strong>${r.impulse_buy_rate_pct}%</strong></td>
+            <td class="mono">${r.chatgpt_defensibility_pct}%</td>
+            <td class="mono">${r.human_cost_savings_x}x</td>
+            <td class="mono">${Math.round(r.speed_multiplier).toLocaleString()}x</td>
+            <td class="mono">₱${r.recommended_sachet_php} / ₱${r.recommended_bundle_php}</td>
+            <td style="font-size:11.5px;"><strong>${r.upl_risk_level}</strong>: ${r.upl_compliance_guardrail}</td>
+          </tr>`;
+        }).join('')}</tbody>
+      `;
+
+      document.getElementById('discoveryLineupTable').innerHTML = `
+        <thead><tr>
+          <th>Lineup Architecture (N=10,000 MSMEs)</th>
+          <th class="mono">D1 Impulse</th><th class="mono">All-Desks Attach</th>
+          <th class="mono">D90 Active</th><th class="mono">90d Net Margin</th><th class="mono">Lift</th>
+        </tr></thead>
+        <tbody>${mc.map((m, idx) => `<tr>
+          <td><strong>${m.name}</strong><br><span style="font-size:11.5px;color:#4B5563;">${m.desks.join(' + ')}</span></td>
+          <td class="mono">${m.day1_impulse_conv_pct}%</td>
+          <td class="mono">${m.all_desks_attach_pct}%</td>
+          <td class="mono">${m.d90_active_buyers.toLocaleString()} (${m.d90_active_pct}%)</td>
+          <td class="mono"><strong>${FMT_PHP(m.net_margin_90d_php.mean)}</strong><br><span style="font-size:11px;color:#6B7280;">P10 ${FMT_PHP(m.net_margin_90d_php.p10)}</span></td>
+          <td class="mono"><span class="tag ${idx === mc.length - 1 ? 'tag-cattleya' : (idx === 0 ? 'tag-crimson' : 'tag-mango')}">${m.net_lift_vs_baseline_x}x</span></td>
+        </tr>`).join('')}</tbody>
+      `;
+
+      renderDiscoveryFeeds();
+      drawDiscoveryCharts();
+    }
+
+    function renderDiscoveryFeeds() {
+      const disc = STATE.discovery;
+      const gFilter = document.getElementById('discGroupFilter').value;
+      const debates = (disc.debates || []).filter(d => gFilter === 'ALL' || d.group_code === gFilter);
+
+      document.getElementById('discoveryDebatesFeed').innerHTML = debates.map(d => {
+        const isKill = d.target_candidate.startsWith('CTRL_') || d.target_candidate.includes('BENTA');
+        return `<div class="post-card ${isKill ? 'neg' : 'pos'}">
+          <div class="post-head">
+            <div><strong>${d.agent_name}</strong> · <span class="tag tag-slate">Group ${d.group_code}</span> · <span class="tag tag-cobalt">${d.stance}</span></div>
+            <div class="post-meta">Bundle WTP: <strong>${FMT_PHP(d.bundle_wtp_php)}</strong></div>
+          </div>
+          <div class="post-body">"${d.quote}"</div>
+          <div class="thought-box">
+            <strong>Top-3 Impulse:</strong> ${(d.top3_impulse || []).join(', ')}<br>
+            <strong>ChatGPT Kill-Test:</strong> ${d.chatgpt_kill_note}<br>
+            <strong>Wildcard Pain:</strong> ${d.wildcard_suggestion}
+          </div>
+        </div>`;
+      }).join('');
+
+      const topDesks = (disc.candidates || []).slice(0, 7);
+      document.getElementById('discoveryBlueprintsFeed').innerHTML = topDesks.map(c => `
+        <div class="post-card">
+          <div class="post-head">
+            <div><strong>#${c.rank_order} ${c.name}</strong></div>
+            <div class="post-meta">Save ${c.human_cost_savings_x}x · Speed ${Math.round(c.speed_multiplier)}x · Moat ${c.chatgpt_defensibility_pct}%</div>
+          </div>
+          <div style="font-size:12px;color:#374151;margin-bottom:6px;">
+            ${(c.three_action_cards || []).map((card, i) => `<div><strong>Card ${i + 1}: ${card.card}</strong> — <em>${card.deterministic_engine}</em> -> ${card.output}</div>`).join('')}
+          </div>
+          <div class="thought-box"><strong>Human Handoff / UPL:</strong> ${c.upl_compliance_guardrail}</div>
+        </div>
+      `).join('');
+    }
+
+    function drawDiscoveryCharts() {
+      const rows = computeLiveCandidates();
+      const qCanvas = document.getElementById('discoveryQuadrantChart');
+      if (!qCanvas || !rows.length) return;
+      const qCtx = qCanvas.getContext('2d');
+      const W = qCanvas.width, H = qCanvas.height;
+      qCtx.clearRect(0, 0, W, H);
+      const pad = { l: 58, r: 26, t: 28, b: 44 };
+      const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+
+      // Quadrant shading
+      qCtx.fillStyle = '#FEF2F2';
+      qCtx.fillRect(pad.l, pad.t + ph * 0.5, pw * 0.5, ph * 0.5);
+      qCtx.fillStyle = '#ECFDF5';
+      qCtx.fillRect(pad.l + pw * 0.5, pad.t, pw * 0.5, ph * 0.5);
+
+      qCtx.strokeStyle = '#D1D5DB'; qCtx.lineWidth = 1;
+      for (let g = 0; g <= 5; g++) {
+        const y = pad.t + ph * (1 - g / 5);
+        const x = pad.l + pw * (g / 5);
+        qCtx.beginPath(); qCtx.moveTo(pad.l, y); qCtx.lineTo(W - pad.r, y); qCtx.stroke();
+        qCtx.beginPath(); qCtx.moveTo(x, pad.t); qCtx.lineTo(x, H - pad.b); qCtx.stroke();
+        qCtx.fillStyle = '#4B5563'; qCtx.font = '11px "IBM Plex Mono"';
+        qCtx.fillText((g * 20) + '', 20, y + 4);
+        qCtx.fillText((g * 20) + '%', x - 10, H - pad.b + 16);
+      }
+
+      qCtx.fillStyle = '#991B1B'; qCtx.font = 'bold 11.5px "DM Sans"';
+      qCtx.fillText('FREE-CHATGPT GRAVEYARD (Kill / Replace)', pad.l + 10, H - pad.b - 10);
+      qCtx.fillStyle = '#1D3557'; qCtx.font = 'bold 11.5px "DM Sans"';
+      qCtx.fillText('NO-BRAINER IMPULSE-BUY ZONE (Build / Anchor)', pad.l + pw * 0.52, pad.t + 18);
+      qCtx.fillStyle = '#111827'; qCtx.font = '12px "DM Sans"';
+      qCtx.fillText('ChatGPT Defensibility Moat (%) ->', pad.l + pw * 0.34, H - 8);
+
+      rows.forEach(r => {
+        const xVal = r.chatgpt_defensibility_pct;
+        const yVal = 0.55 * r.avg_u + 0.45 * r.avg_h;
+        const x = pad.l + (xVal / 100) * pw;
+        const y = pad.t + (1 - yVal / 100) * ph;
+        const rad = Math.max(7, (r.avg_t / 100) * 18);
+        const color = r.live_score >= 70 ? '#1D3557' : (r.live_score >= 44 ? '#E5A00D' : '#B91C1C');
+        qCtx.globalAlpha = 0.84;
+        qCtx.fillStyle = color;
+        qCtx.beginPath(); qCtx.arc(x, y, rad, 0, Math.PI * 2); qCtx.fill();
+        qCtx.globalAlpha = 1.0;
+        qCtx.strokeStyle = '#FFFFFF'; qCtx.lineWidth = 1.5; qCtx.stroke();
+
+        const shortLabel = r.candidate_code.replace('AGT_', '').replace('CTRL_', '');
+        qCtx.fillStyle = '#111827'; qCtx.font = 'bold 10.5px "IBM Plex Mono"';
+        const lx = x > W - 150 ? x - 78 : x + rad + 4;
+        qCtx.fillText(shortLabel, lx, y + 3);
+      });
+
+      // Lineup Bar Chart
+      const mc = STATE.discovery?.summary?.monte_carlo_lineups?.lineups || [];
+      const lCanvas = document.getElementById('discoveryLineupChart');
+      if (!lCanvas || !mc.length) return;
+      const lCtx = lCanvas.getContext('2d');
+      const LW = lCanvas.width, LH = lCanvas.height;
+      lCtx.clearRect(0, 0, LW, LH);
+      const lPad = { l: 74, r: 22, t: 28, b: 44 };
+      const lpw = LW - lPad.l - lPad.r, lph = LH - lPad.t - lPad.b;
+      const maxNet = 5400000;
+
+      for (let g = 0; g <= 4; g++) {
+        const val = (maxNet * g) / 4;
+        const y = lPad.t + lph * (1 - g / 4);
+        lCtx.strokeStyle = '#E5E7EB'; lCtx.beginPath(); lCtx.moveTo(lPad.l, y); lCtx.lineTo(LW - lPad.r, y); lCtx.stroke();
+        lCtx.fillStyle = '#4B5563'; lCtx.font = '11px "IBM Plex Mono"';
+        lCtx.fillText('₱' + (val / 1000000).toFixed(1) + 'M', 8, y + 4);
+      }
+
+      const barColors = ['#B91C1C', '#E5A00D', '#7E22CE', '#1D3557'];
+      const bw = 68;
+      mc.forEach((m, i) => {
+        const x = lPad.l + (i + 0.5) * (lpw / mc.length) - bw / 2;
+        const mean = m.net_margin_90d_php?.mean || 0;
+        const bh = (mean / maxNet) * lph;
+        lCtx.fillStyle = barColors[i] || '#1D3557';
+        lCtx.fillRect(x, lPad.t + lph - bh, bw, bh);
+        lCtx.fillStyle = '#111827'; lCtx.font = 'bold 11.5px "IBM Plex Mono"';
+        lCtx.fillText(FMT_PHP(mean), x - 4, lPad.t + lph - bh - 6);
+        lCtx.fillText(m.lineup_code.replace('LINEUP_', '').slice(0, 10), x + 2, LH - 14);
+      });
+    }
+
+    async function boot() {
+      setupTabs();
+      const [summary, graph, rounds, agents, darwin, darwin50k, discovery] = await Promise.all([
+        fetchJson('/api/summary'),
+        fetchJson('/api/graph'),
+        fetchJson('/api/rounds'),
+        fetchJson('/api/agents'),
+        fetchJson('/api/darwin'),
+        fetchJson('/api/darwin50k'),
+        fetchJson('/api/agent-discovery'),
+      ]);
+      STATE.summary = summary;
+      STATE.graph = graph;
+      STATE.rounds = rounds;
+      STATE.agents = agents;
+      STATE.darwin = darwin;
+      STATE.darwin50k = darwin50k;
+      STATE.discovery = discovery;
+
+      renderTopKpis();
+      renderOverview();
+      initKgEvents();
+      ['feedRoundFilter','feedGroupFilter','feedSentFilter','showThoughtsToggle'].forEach(id => {
+        document.getElementById(id).addEventListener('change', renderFeed);
+      });
+      renderFeed();
+      renderPricingTable();
+      setupWhatIf();
+      renderMonteCarloAndAgents();
+      renderDarwin();
+      renderDarwin50k();
+      ['wUrgency', 'wHire', 'wMoat', 'wTam', 'wSpeed', 'discViewMode'].forEach(id => {
+        document.getElementById(id).addEventListener('input', renderDiscovery);
+        document.getElementById(id).addEventListener('change', renderDiscovery);
+      });
+      document.getElementById('discGroupFilter').addEventListener('change', renderDiscoveryFeeds);
+      renderDiscovery();
+    }
+
+    boot().catch(err => {
+      document.getElementById('dbStatusBadge').textContent = 'Error: ' + err.message;
+    });
+  </script>
+</body>
+</html>

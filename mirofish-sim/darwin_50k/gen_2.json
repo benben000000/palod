@@ -1,0 +1,131 @@
+{
+  "gen_num": 2,
+  "codename": "Gen-2 50k-Beta",
+  "mandate": "Earn > ₱50,000 (>= ₱50,001 settled cash) in 168 hours using ₱0 tools + Gen-1 survival laws or get DELETED.",
+  "inherited_rules_count": 5,
+  "avg_ticket_target_php": 4917,
+  "strategy_summary": "Zero-PII Proof-First High-Ticket Backlog & Payroll Rescue Engine: pivoted from micro-sachets to ₱1,500 Pilots, ₱4,500 3-mo e-com sprints, ₱5,500 2-cutoff 3PL/commissary payroll rescues, and ₱7,500 3-store/5-client batches using 10s Masked Variance PNG + 60s Loom proofs and BPI/UnionBank InstaPay.",
+  "survived": false,
+  "status": "DELETED",
+  "death_hour": 168,
+  "first_sale_hour": 16,
+  "total_outreach": 176,
+  "total_replies": 52,
+  "demos_or_audits": 21,
+  "paid_deals": 10,
+  "revenue_php": 21750,
+  "shortfall_or_surplus_php": -28251,
+  "autopsy_cause": "Gen-2 fixed Gen-1's trust floor (7.4x higher revenue via Masked PNG/Loom proofs and BPI/UnionBank InstaPay), yet died at ₱21,750 (-₱28,251 shortfall) due to three structural 168-hour cashflow traps: (1) 60% of buyers opted for ₱1,500 Pilots instead of ₱4,500–₱7,500 sprints; (2) Tier-2 150-doc gathering and Tranche-A/B splits pushed ₱2,250+ balances past Hour 168 ('Monday pa check ng CPA'); and (3) pitching ₱5,500 payroll rescues to SEC-registered 3PLs and food commissaries hit an immediate BIR COR / Official Sales Invoice / Form 2307 wall. You cannot clear ₱50,001 in 7 days when half your pipeline is stuck in ₱1,500 pilots, multi-client CSV herding, and uncollected Tranche B promises.",
+  "what_worked": [
+    "10s Masked PNG + 60s Loom walkthroughs plus BPI/UnionBank InstaPay instantly eliminated the 'anonymous scammer' stigma from Gen-1, unlocking first cash at Hour 16 and 10 paid deals total.",
+    "r/taxPH and r/smallbusinessPH non-2307 sole-prop sellers and freelance bookkeepers responded strongly to single-period redacted proof, accounting for 9 of the 10 closed buyers.",
+    "Day 1 Tranche A -> Day 5 Tranche B (₱1,500 + ₱3,000 = ₱4,500) proved milestone-based e-com sprints CAN settle full ₱4,500 when the seller actually uploads docs by mid-week."
+  ],
+  "what_failed": [
+    "Tranche-B & 150-doc spillover: asking busy Shopee sellers to gather 3 months of CSVs + 150 redacted supplier docs took 3–5 days, pushing Day 2's ₱2,250 Tranche B (and weekend upsells) past Hour 168.",
+    "3PL / Commissary Form 2307 wall (Day 4): 8–25 staff 3PL warehouses and commissaries are registered VAT/Corp/OPC entities requiring BIR Official Sales Invoice + COR + 2% EWT Form 2307; zero ₱5,500 deals closed without formal B2B invoicing.",
+    "5-Client Bookkeeper CSV collection lag (Days 3 & 5): bookkeepers who loved the ₱1,500 pilot could not herd 5 separate clients' CSVs within 48 hours to justify a ₱7,500 pack—capping expansion to one extra ₱1,500 store.",
+    "LinkedIn cold DMs to PH Shopee/TikTok founders (Day 2) saw low open rates because local online sellers operate on Viber, FB Messenger, and Reddit rather than LinkedIn.",
+    "Over-reliance on ₱1,500 manual pilots starved total cash velocity: 6 of 10 deals settled at ₱1,500 (₱9,000 combined), making ₱50,001 mathematically unreachable in 168 hours."
+  ],
+  "survival_laws_for_next_gen": [
+    "KILL TRANCHE B INSIDE A 7-DAY SPRINT: Charge 100% upfront for a tightly scoped single-period deliverable (current month / 1 cutoff / <=25 files the client already has on hand) so zero cash spills past Hour 168.",
+    "STOP PITCHING SEC-REGISTERED 3PLs/COMMISSARIES WITHOUT BIR COR + SALES INVOICE: Either bring a verifiable BIR-registered billing entity for Form 2307 corporate buyers, or stay laser-focused on non-2307 sole-prop online mega-sellers, cash-paying clinic/store owners, and solo bookkeepers paying out of pocket.",
+    "ELIMINATE THE MANUAL ₱1,500 PILOT TRAP: Replace ₱1,500 pilots with a free 5-row live sandbox / 60s Loom audit on the client's own redacted file that closes straight into a ₱4,500–₱7,500 full-pay sprint (or a self-serve ₱50–₱149 PayMongo sachet tripwire).",
+    "NEVER SELL '5-CLIENT PACKS' REQUIRING 5 CLIENTS TO SEND FILES IN 48H: Sell a '1-Bookkeeper Backlog Rescue Pass' for files already sitting on the bookkeeper's desktop so settlement happens on Day 1 without client-herding lag.",
+    "TARGET AT LEAST ₱5,000+ AVERAGE SETTLED CASH PER DEAL ACROSS 11+ FULL-PAY CLOSES: With zero ad spend in 168 hours, survival (>=₱50,001) requires high-urgency deadline buyers (monthly/quarterly BIR VAT/Percentage Tax filing week or 13th/28th payroll rush) paying 100% upfront."
+  ],
+  "daily_logs": [
+    {
+      "day_num": 1,
+      "hour_mark": 24,
+      "free_tool": "Loom + Masked PNG + Reddit (r/taxPH, r/ShopeePH) + Warm Messenger",
+      "target_persona": "Sole-Prop Shopee/TikTok Sellers & Gen-1 Warm Evaluators",
+      "offer_ticket_php": 1500,
+      "action_taken": "Sent 10s Masked PNG + 60s Loom teardowns to 10 Gen-1 warm leads, posted technical breakdowns on r/taxPH & r/ShopeePH, and handled 6 thread DMs (18 touches).",
+      "exact_copy": "Zero-PII proof: black out supplier TINs & names—here's a 60s Loom of our deterministic BIR 8%/12% VAT + RA 11976 workbook from 1 anonymized batch. ₱1,500 1-mo Pilot or ₱1,500 Tranche A to start your 3-mo sprint via BPI/GCash.",
+      "market_reaction": "r/ShopeePH thread got light traction before promo lock, while r/taxPH and Gen-1 warm leads trusted the Masked PNG + BPI InstaPay option: 1 Gen-1 lead paid ₱1,500 Pilot and 1 r/taxPH sole-prop paid ₱1,500 Tranche A (first sale Hour 16).",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 3000,
+      "cumulative_cash_php": 3000
+    },
+    {
+      "day_num": 2,
+      "hour_mark": 48,
+      "free_tool": "Reddit (r/smallbusinessPH) + LinkedIn DMs + BPI InstaPay",
+      "target_persona": "E-Commerce Founders (Non-2307 Sole Props)",
+      "offer_ticket_php": 4500,
+      "action_taken": "Followed up on Day 1 Tranche B, posted 1 r/smallbusinessPH VAT-cliff teardown, sent 25 LinkedIn cold DMs to e-com founders, and ran 5 follow-ups (31 touches).",
+      "exact_copy": "Drop your redacted Shopee payout CSV + 10 masked bills—we return a trial balance + BIR VAT/Percentage summary in 24h. ₱4,500 3-mo sprint (₱2,250 Tranche A today, ₱2,250 on delivery).",
+      "market_reaction": "Day 1 Tranche A buyer delayed uploading 150 docs ('packing payday orders, send by Thursday' -> ₱0 Tranche B). LinkedIn cold e-com DMs mostly went unread. r/smallbusinessPH yielded 1 ₱1,500 Pilot and 1 ₱2,250 Tranche A.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 3750,
+      "cumulative_cash_php": 6750
+    },
+    {
+      "day_num": 3,
+      "hour_mark": 72,
+      "free_tool": "LinkedIn DMs + Google Meet + Loom",
+      "target_persona": "Freelance Bookkeepers & E-Com Operations VAs",
+      "offer_ticket_php": 7500,
+      "action_taken": "Sent 30 LinkedIn DMs with Masked PNGs to freelance bookkeepers and e-com VAs; hosted 4 10-min Google Meets pitching the ₱1,500 pilot -> ₱7,500 5-client/3-store batch.",
+      "exact_copy": "Stop burning 6 hours encoding thermal receipts per client. Test 1 anonymized client batch for ₱1,500 today, then scale 5 clients/3 stores for ₱7,500.",
+      "market_reaction": "8 replies and 4 Google Meets. Bookkeepers refused to buy ₱7,500 upfront without testing 1 client first (plus 1 agency VA blocked on needing BIR COR/Sales Invoice). 2 bookkeepers paid ₱1,500 each for a 1-client pilot.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 3000,
+      "cumulative_cash_php": 9750
+    },
+    {
+      "day_num": 4,
+      "hour_mark": 96,
+      "free_tool": "Viber + Cold Phone Calls + LinkedIn",
+      "target_persona": "8–25 Staff 3PL Trucking, Food Commissaries & Clinics",
+      "offer_ticket_php": 5500,
+      "action_taken": "Executed 35 Viber, phone, and LinkedIn touches to 3PL logistics supervisors, commissary ops managers, and multi-chair clinic admins pitching the ₱5,500 2-cutoff payroll rescue.",
+      "exact_copy": "Clean biometrics DTR + overnight ND + OT + SSS/PhilHealth/Pag-IBIG + 2-up PDF payslips for up to 25 staff across 2 cutoffs—₱5,500 flat rescue sprint.",
+      "market_reaction": "11 live responses, 2 sample walkthroughs, 0 closed deals: registered Corp/OPC/VAT 3PLs and commissaries demanded BIR COR + Official Sales Invoice for Form 2307 (2% EWT), while HR/admins stalled on partner sign-off.",
+      "outcome_code": "NO_COR_INVOICE",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 9750
+    },
+    {
+      "day_num": 5,
+      "hour_mark": 120,
+      "free_tool": "Messenger/LinkedIn Follow-ups + r/taxPH",
+      "target_persona": "Day 3 Pilot Bookkeepers & r/taxPH Sole Props",
+      "offer_ticket_php": 7500,
+      "action_taken": "Ran 8 48h VA/bookkeeper expansion follow-ups, published 2nd r/taxPH RA 11976 teardown, and worked 12 thread DMs + Day 1 Tranche B collection (21 touches).",
+      "exact_copy": "Your 1-client test cleared cleanly—ready to unlock the 5-client ₱7,500 batch before weekend filing? Plus Day 1 Tranche B workbook is ready for final release.",
+      "market_reaction": "Day 1 Tranche A seller finally uploaded 150 redacted docs and settled ₱3,000 Tranche B via InstaPay. Day 3 bookkeepers couldn't gather 5 clients' CSVs in 48h—only 1 added a single extra store (₱1,500). 2nd r/taxPH post closed 1 new ₱1,500 Pilot.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 6000,
+      "cumulative_cash_php": 15750
+    },
+    {
+      "day_num": 6,
+      "hour_mark": 144,
+      "free_tool": "Viber + Messenger + Verified GCash/QR Ph",
+      "target_persona": "Weekend Commissary Leads & Active E-Com Sellers",
+      "offer_ticket_php": 4500,
+      "action_taken": "Sent 14 weekend commissary/3PL Viber follow-ups and 12 active e-com seller DMs using Day 5 completed anonymized workbook screenshots (26 touches).",
+      "exact_copy": "Weekend sprint slot open: send your redacted 3-mo Shopee CSV + receipts today, get full COA journals, Trial Balance & P&L by Sunday night—₱4,500 complete.",
+      "market_reaction": "All 14 commissary/3PL payroll follow-ups stayed dead on Form 2307 / partner sign-off. Among e-com sellers, 1 urgent tax-filing sole-prop paid the full ₱4,500 upfront and 1 seller paid a ₱1,500 Pilot.",
+      "outcome_code": "PAID_DEAL",
+      "cash_delta_php": 6000,
+      "cumulative_cash_php": 21750
+    },
+    {
+      "day_num": 7,
+      "hour_mark": 168,
+      "free_tool": "Messenger + Viber + Reddit DMs",
+      "target_persona": "Open Masked PNG Prospects & Pending Tranche B",
+      "offer_ticket_php": 4500,
+      "action_taken": "Pushed 15 Sunday-night closing DMs to collect Day 2's ₱2,250 Tranche B and close 4 open Masked PNG evaluators before Hour 168.",
+      "exact_copy": "Wrapping up the week's batch tonight—settle Tranche B / lock your sprint before midnight so your clean P&L and VAT summary is ready Monday 8AM.",
+      "market_reaction": "Day 2 Tranche A buyer replied 'Monday pa check ng accountant ko yung Tranche B' (spilling past Hour 168), and open Masked PNG leads deferred to next week/15th cutoff. ₱0 new settled cash on Day 7.",
+      "outcome_code": "STALLED_15TH",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 21750
+    }
+  ]
+}

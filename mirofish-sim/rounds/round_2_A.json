@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "aling_nena",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.46,
+    "adopt_prob": 48,
+    "share_prob": 16,
+    "retention_prob": 34,
+    "internal_thought": "Malapit na 1701Q deadline at namumuti na yung mga thermal receipt sa lata ng biskwit ko. Sinubukan ko yung free ChatGPT sabi nung sa TikTok pero mali-mali yung suma niya—kaya pala sabi ni Kuya Migs may palya talaga libre AI. Hindi kaya ng Peddlr gumawa ng Trial Balance para sa bookkeeper ko. Natatakot lang ako sa sinabi ni Tito Bong tungkol sa BIR at kay Aling Rosa na nasayang yung 52 credits sa 24 hours.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 20, "content": "Same fear ate Rosa! Kaya di pa ako nagbabayad ng ₱50 hanggang ngayon. Kaso deadline na ng 1701Q next week at nag-error yung free ChatGPT sa 20 kong Puregold/Dali receipts (tama si Kuya Migs). Kung gagamitin ko man 'to, ihahanda ko muna lahat ng resibo sa gabi bago mag-GCash para di sayang yung 24h.", "upvotes": 23, "downvotes": 2, "sentiment": 0.05}]
+  },
+  {
+    "agent_id": "mang_boyet",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.10,
+    "adopt_prob": 2,
+    "share_prob": 28,
+    "retention_prob": 2,
+    "internal_thought": "Tama si Tito Bong at yung abugado sa FB. Ngayon pang mainit yung RR 15-2024 at usap-usapan sa Divisoria yung tax-mapping, maglalagay ka pa ng GCash KYC at resibo sa cloud app? Cash at notebook pa rin.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 18, "content": "100% korek ka dyan Tito Bong! Lalo ngayong nagkalat balita sa RR 15-2024 at Oplan Kandado. Bakit ka magpapahabol ng digital trail gamit GCash KYC + resibo sa app na hindi naman BIR CAS? Dito sa Divisoria marami na nag-iingat, iwas na sa ganyang app.", "upvotes": 54, "downvotes": 5, "sentiment": -0.88}]
+  },
+  {
+    "agent_id": "ate_marites",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.26,
+    "adopt_prob": 8,
+    "share_prob": 22,
+    "retention_prob": 10,
+    "internal_thought": "Buti na lang di ako nagmadali bumili! Nawalan ng 52 unused credits si Aling Rosa pagka-24 hours. Dito sa Pavia nagloloko signal, Smart Magic Data walang expiration, at Peddlr/Lista libre forever.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 20, "content": "Korek gid si Aling Rosa! ₱50 tapos pag nag-expire ang 24 hours tapon lahat ng natirang credits? Dito sa probinsya mahina signal, baka kalahati ng oras ubos lang sa kaka-upload. Dun na lang ako sa Peddlr at Lista PH na 100% libre forever—parang Smart Magic Data lang, walang nakakahinayang na expiry!", "upvotes": 31, "downvotes": 3, "sentiment": -0.68}]
+  },
+  {
+    "agent_id": "kuya_toto",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.39,
+    "adopt_prob": 25,
+    "share_prob": 14,
+    "retention_prob": 26,
+    "internal_thought": "Totoo ngang sablay ChatGPT sa pag-sum ng resibo kumpara sa Palod, pero nakakatakot yung post ni Tito Bong at Atty. Taxwatch tungkol sa Data Privacy Act at hindi siya BIR CAS. Wait muna ako ng klaro.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 17, "content": "Atty, tanong lang para sa mga maliliit na talyer/auto shop dito sa Davao: kung gagamitin lang yung Excel Trial Balance at Sweldo payslip para sa internal checking at hindi pang-official BIR CAS, delikado pa rin ba sa RA 10173 or tax-mapping? Gusto ko sana itry yung ₱50 pass after makita test ni Kuya Migs, pero nag-pause muna ako dahil dito.", "upvotes": 18, "downvotes": 1, "sentiment": -0.15}]
+  },
+  {
+    "agent_id": "nanay_lorna",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.52,
+    "adopt_prob": 55,
+    "share_prob": 32,
+    "retention_prob": 40,
+    "internal_thought": "Tinesting ko na rin yung isang ₱50 pass nitong weekend. Sakto yung Trial Balance ng Palod sa 22 kong resibo at na-refund yung 2 malabong scan. PERO nasayang 34 unused credits after 24h at inedit ko pa Benta captions.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 10, "content": "Nag-trial ako ng ₱50 pass this weekend dahil sa RR 15-2024 kaba! Honest review: sa Resibo panalo talaga vs ChatGPT Free—tugma centavos ng 22 pastry supply receipts ko at binalik yung credits sa 2 malabong resibo. Pero may catch: nasayangan din ako sa 34 unused credits pag-expire ng 24h (relate kay @aling_rosa!), at yung Benta captions kailangan ko pa rin i-edit para di tunog AI.", "upvotes": 29, "downvotes": 4, "sentiment": 0.18}]
+  }
+]

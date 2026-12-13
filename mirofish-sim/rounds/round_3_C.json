@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "chef_marco",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.71,
+    "adopt_prob": 84,
+    "share_prob": 60,
+    "retention_prob": 74,
+    "internal_thought": "Sweldo for 6 overnight crew + GrabFood CSV is now automatic on payday. Wet-market no-invoice slips remain tedious, so using Palod strictly for Sweldo + formal supplier SIs.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 36, "content": "Totoo sabi ni @kuya_migs sa VAT math vs ChatGPT—naging payday habit ko na yung ₱50 para sa Sweldo ng 6 overnight crew ko plus GrabFood CSV. Pero warning sa kapwa food biz: nakakaumay mag-categorize ng 40 daily palengke wet-market slips sa Resibo dahil puro walang BIR invoice. Pang-payroll at formal supplier SI ko na lang siya ginagamit.", "upvotes": 48, "downvotes": 3, "sentiment": 0.38}]
+  },
+  {
+    "agent_id": "dra_camille",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.69,
+    "adopt_prob": 76,
+    "share_prob": 48,
+    "retention_prob": 68,
+    "internal_thought": "Retainer bookkeeper loved the 8-sheet XLSX for quarter-end VAT, but my receptionist got cut off mid-upload by the 24h timer during busy clinic hours.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 47, "content": "Nangyari rin ito sa clinic kahapon @aling_rosa—na-cut off yung receptionist ko mid-upload ng 24h timer habang busy sa walk-ins! Good news lang, forever free pa rin ma-edit at ma-export yung mga na-process na rows. Sobrang nagustuhan ng retainer bookkeeper namin yung 8-sheet .XLSX export for quarter-end VAT, nakatipid siya ng ilang araw na encoding.", "upvotes": 52, "downvotes": 2, "sentiment": 0.30}]
+  },
+  {
+    "agent_id": "kuya_rodel",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.22,
+    "adopt_prob": 7,
+    "share_prob": 18,
+    "retention_prob": 8,
+    "internal_thought": "Daughter wants me to try Resibo for 2551Q RA 11976 check, pero cloud privacy + 24h expiry + slow bodega internet keep me on manual books.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 45, "content": "Pinipilit na ako ng anak ko dito sa hardware na gamitin daw 'yan sa quarter-end 2551Q para sa RA 11976 receipts, pero agree pa rin ako kay @tito_bong. Hangga't nasa cloud ang records at may 24h expiry habang mabagal ang internet sa bodega, sa manual ledger muna kami.", "upvotes": 37, "downvotes": 4, "sentiment": -0.68}]
+  },
+  {
+    "agent_id": "ms_tanya",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.23,
+    "adopt_prob": 4,
+    "share_prob": 25,
+    "retention_prob": 5,
+    "internal_thought": "19 salon techs across 3 branches on pure commission + tips split cannot use fixed daily-rate Sweldo.",
+    "posts": [{"platform": "Reddit PH", "action_type": "POST", "reply_to_post_id": null, "content": "Quarter-end check-in for salon/spa owners: kung 15+ staff kayo across branches na naka-percentage commission + service tips, huwag na ipilit sa Sweldo. Pang fixed daily-rate talaga siya. Stick muna kami sa custom Excel para sa 19 nail techs namin.", "upvotes": 29, "downvotes": 1, "sentiment": -0.58}]
+  },
+  {
+    "agent_id": "engr_dennis",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.46,
+    "adopt_prob": 38,
+    "share_prob": 20,
+    "retention_prob": 30,
+    "internal_thought": "Still rejecting Sweldo for vale/delayed 2307s, pero eyeing ₱50 pass just to screen supplier Sales Invoices before 2550Q.",
+    "posts": [{"platform": "FB Group", "action_type": "REPLY", "reply_to_post_id": 39, "content": "Same problem sa construction materials @dra_camille—ang daming hardware suppliers sa probinsya na old OR pa rin binibigay! Pass pa rin ako sa Sweldo dahil di kaya yung site vale at delayed Form 2307 ng gencon, pero iniisip ko mag-₱50 sa Resibo para lang i-screen yung quarter-end supplier SIs bago mag-2550Q.", "upvotes": 21, "downvotes": 0, "sentiment": 0.08}]
+  }
+]

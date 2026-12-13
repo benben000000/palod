@@ -1,0 +1,147 @@
+[
+  {
+    "agent_id": "carlo_pos",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.16,
+    "adopt_prob": 1,
+    "share_prob": 78,
+    "retention_prob": 2,
+    "internal_thought": "Day 60 equilibrium is clear: Palod survived by pivoting away from daily sari-sari ops into a periodic 7-day receipt/tax-close pass. Even Aling Rosa (#97) admitted she uses Peddlr 365 days a year and only touches Palod for quarterly filings. For daily retail, 100% free forever still wins—I will never pay a centavo for a time-boxed pass.",
+    "pricing_vote": {
+      "too_cheap_php": 0,
+      "bargain_php": 0,
+      "getting_expensive_php": 0,
+      "too_expensive_php": 0,
+      "preferred_model": "none",
+      "max_monthly_spend_php": 0,
+      "rationale": "Peddlr and Lista PH provide daily POS, inventory, and utang ledgers 100% free forever; micro-retailers should never pay recurring fees for basic recordkeeping."
+    },
+    "posts": [
+      {
+        "platform": "facebook_group",
+        "action_type": "reply",
+        "reply_to_post_id": 97,
+        "content": "Notice the pattern sa Day 60 feedback ni @aling_rosa (#97) at iba pang tindahan: araw-araw sa buong taon, Peddlr o Lista PH pa rin ang gamit nila kasi 100% LIBRE at walang expiration. Kung gagamitin lang ng iba yung Palod 4 times a year para mag-scan ng supplier receipts, malinaw na hindi siya pang-araw-araw ng sari-sari store. Protect your margins—₱0 daily software pa rin ang panalo sa MSMEs!",
+        "upvotes": 109,
+        "downvotes": 24,
+        "sentiment": -0.68
+      }
+    ]
+  },
+  {
+    "agent_id": "atty_taxwatch",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.55,
+    "adopt_prob": 38,
+    "share_prob": 65,
+    "retention_prob": 45,
+    "internal_thought": "At Day 60, Palod has settled into a legitimate pre-filing working-paper niche—not a BIR CAS, not an eBIRForms replacement, just a deterministic receipt-to-trial-balance converter with RA 10173 file deletion. Priced around ₱75–₱149 for a 7-day pass, it is economically fair versus ₱1,500+/mo CAS tools or manual encoding errors, though anything below ₱35 feels suspiciously underpriced for secure cloud infrastructure.",
+    "pricing_vote": {
+      "too_cheap_php": 35,
+      "bargain_php": 75,
+      "getting_expensive_php": 149,
+      "too_expensive_php": 249,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 150,
+      "rationale": "Under ₱35 raises data-monetization red flags; ₱75-₱149 for a 7-day rollover pass is fair vs ₱1,500+/mo BIR CAS tools as a working-paper aid, while ₱249+/week approaches actual bookkeeper retainer rates."
+    },
+    "posts": [
+      {
+        "platform": "facebook_page",
+        "action_type": "reply",
+        "reply_to_post_id": 94,
+        "content": "Day 60 Regulatory Check on Palod (#94): Mukhang nakuha nila yung tamang lane bilang pre-filing working-paper tool—hindi nagpapanggap na BIR CAS at may RA 10173 Delete Raw Files button na. Fair market benchmark para sa 7-Day Pass: ₱75–₱149 lang dapat (pag bumaba ng ₱35 nakakaduda na kung paano binabayaran ang security; pag lumagpas ng ₱249/week, mag-retainer na lang kayo ng licensed bookkeeper). Still waiting on their public NPC DPO seal, pero usable na with proper data hygiene.",
+        "upvotes": 148,
+        "downvotes": 9,
+        "sentiment": 0.31
+      }
+    ]
+  },
+  {
+    "agent_id": "tito_bong",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.04,
+    "adopt_prob": 0,
+    "share_prob": 86,
+    "retention_prob": 0,
+    "internal_thought": "Kahit bumaba pa presyo niyan o gawing ₱10, hinding-hindi ako mag-uupload ng sales receipts at TIN sa cloud! Soft delete or hard delete, walang makakapag-verify kung may shadow backup sila pag nagka-subpoena o breach. Sa Caloocan cash market, notebook at calculator pa rin ang hari.",
+    "pricing_vote": {
+      "too_cheap_php": 0,
+      "bargain_php": 0,
+      "getting_expensive_php": 0,
+      "too_expensive_php": 0,
+      "preferred_model": "none",
+      "max_monthly_spend_php": 0,
+      "rationale": "Refuses to digitize physical cash receipts or link KYC QR Ph payments to any cloud accounting app due to permanent BIR tax-mapping and shadow-backup distrust."
+    },
+    "posts": [
+      {
+        "platform": "facebook_group",
+        "action_type": "reply",
+        "reply_to_post_id": 95,
+        "content": "Day 60 at ganun pa rin stand ko (#95): kahit gawin pang ₱20 o libre yung 7-day pass nila, HINDI KO PA RIN ILALAGAY sa cloud yung resibo ng tindahan ko! Walang independent audit sa 'Delete' button nila kung may backup logs pa sa server. Kayong mga nag-QR Ph at nag-upload ng per-TIN folders, good luck na lang pag naghigpit ang BIR tax-mapping next year. Physical notebook pa rin!",
+        "upvotes": 98,
+        "downvotes": 67,
+        "sentiment": -0.93
+      }
+    ]
+  },
+  {
+    "agent_id": "gem_diy",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.26,
+    "adopt_prob": 22,
+    "share_prob": 48,
+    "retention_prob": 20,
+    "internal_thought": "Let's be real on Day 60: if Palod keeps a 7-day rollover pass around ₱50, my 'free ChatGPT + Google Sheets' tutorial loses on 50+ crumpled receipts because viewers value 2 hours of saved manual cleanup more than ₱50. Once Palod hits ₱149+, though, my ChatGPT prompt pack wins back thrifty freelancers immediately.",
+    "pricing_vote": {
+      "too_cheap_php": 20,
+      "bargain_php": 50,
+      "getting_expensive_php": 99,
+      "too_expensive_php": 149,
+      "preferred_model": "magic_no_expiry_credits",
+      "max_monthly_spend_php": 99,
+      "rationale": "At ₱50 for 7 days, manual ChatGPT batching is not worth the effort on 50+ crumpled receipts; at ₱99 it gets borderline, and at ₱149+ free ChatGPT + Google Sheets prompt packs beat it easily."
+    },
+    "posts": [
+      {
+        "platform": "tiktok",
+        "action_type": "reply",
+        "reply_to_post_id": 96,
+        "content": "Day 60 creator verdict (#96): Kung mananatili sa ₱50–₱75 yung 7-Day Pass ng Palod (lalo kung may no-expiry credits option sana), talo talaga yung Free ChatGPT + Sheets method pag 50+ lukot na resibo na ang habol mo sa deadline—hindi worth it yung 2 hours manual fixing. PERO pag tinaas nila yan to ₱149+, balik na lang kayo sa pinned ChatGPT Prompt Pack ko na ₱0 gastos!",
+        "upvotes": 114,
+        "downvotes": 23,
+        "sentiment": -0.08
+      }
+    ]
+  },
+  {
+    "agent_id": "aling_rosa",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.68,
+    "adopt_prob": 82,
+    "share_prob": 66,
+    "retention_prob": 74,
+    "internal_thought": "Day 60 na at ito na naging sistema ko sa tindahan: libreng Peddlr sa araw-araw, tapos QR Ph reload sa Palod 7-Day Pass pag nag-iipon ng supplier receipts at nag-coclose ng quarterly tax. ₱50–₱59 para sa 7 days na may rollover ay parang pang-load lang—sobrang sulit. Pag umabot ng ₱99 medyo masakit na sa bulsa, at pag ₱150 na balik manual calculator na lang ako.",
+    "pricing_vote": {
+      "too_cheap_php": 25,
+      "bargain_php": 59,
+      "getting_expensive_php": 99,
+      "too_expensive_php": 150,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 120,
+      "rationale": "₱59 for a 7-day QR Ph rollover pass feels like familiar mobile load promo pricing for monthly/quarterly receipt sweeps; ₱99 feels steep and ₱150+ pushes me back to manual calculation."
+    },
+    "posts": [
+      {
+        "platform": "facebook_group",
+        "action_type": "reply",
+        "reply_to_post_id": 87,
+        "content": "Agree ako sa Day 60 review ni @kuya_migs (#87)! From galit na nag-churn sa 24h expiry to regular quarterly user dahil sa 7-Day Pass + QR Ph rollover + Delete Raw Files. Para sa mga ka-sari-sari ko sa Pasay, sweet spot talaga yung ₱50–₱59 per 7 days—parang nagpa-load ka lang ng Unli Data pag tax close, tapos libre Peddlr pa rin sa daily benta. Basta huwag lang nila gawing ₱150 ha, magno-notebook ulit ako pag nagmahal!",
+        "upvotes": 195,
+        "downvotes": 7,
+        "sentiment": 0.72
+      }
+    ]
+  }
+]

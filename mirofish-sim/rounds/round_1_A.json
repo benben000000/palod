@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "aling_nena",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.43,
+    "adopt_prob": 22,
+    "share_prob": 12,
+    "retention_prob": 25,
+    "internal_thought": "Libre naman si Peddlr sa POS ko at sanay na ako sa lista sa notebook. Yung lata ko ng resibo sa Puregold at Dali nakakairita nga pag malapit na 8% filing, pero ₱50 para sa 24 hours lang? Baka maubos oras ko kakabenta sa bintana, expired na agad load ko sa app bago ko ma-picturan lahat. Hintay muna ako kung may gumamit na sa Cavite.",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "Nakita ko tong bagong Palod app today—₱50 daw for 24 hrs para sa resibo at Excel reports. Tanong ko lang sa mga kapwa sari-sari dito sa Cavite, sulit ba yan kung libre naman si Peddlr at Lista PH? Ang bilis ng 24 hours pag panay pa-load at tingi sa tindahan tapos may expiration pala yung ₱50.", "upvotes": 27, "downvotes": 4, "sentiment": -0.25}]
+  },
+  {
+    "agent_id": "mang_boyet",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.15,
+    "adopt_prob": 4,
+    "share_prob": 18,
+    "retention_prob": 5,
+    "internal_thought": "Kalokohan 'to. Bakit ako magbabayad ng ₱50 sa app na may 'RA 11976 BIR checker' pa? Halos lahat ng benta ko dito sa Divisoria cash at walang resibo. Pag pinasok mo record mo sa online app, baka matunton ka pa sa tax mapping. Mas safe pa yung maliit kong ballpen at notebook sa ilalim ng estante.",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "Ingat kayo sa mga bagong app na may pa-BIR RA 11976 checker kuno. Sa Divisoria 95% cashan tayo at walang thermal receipt—bakit mo ipapasok sa ulap yung galaw ng pera mo tapos sisingilin ka pa ng ₱50 araw-araw? Ekis agad yan, notebook lang sapat na.", "upvotes": 41, "downvotes": 6, "sentiment": -0.78}]
+  },
+  {
+    "agent_id": "ate_marites",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.34,
+    "adopt_prob": 14,
+    "share_prob": 15,
+    "retention_prob": 18,
+    "internal_thought": "Hina-hina ng signal diri sa Pavia, minsan 1 bar lang data ko. Smart Magic Data nga binibili ko para hindi ma-expire load ko, tapos itong Palod ₱50 ma-expire sa 24 hours? Paano kung mag-loading lang habang nag-uupload ng resibo? Libre naman Lista PH sa mga utang at benta.",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "Mga ka-tindahan sa Iloilo, nakita nyo na ba yung Palod? ₱50 for 24 hours daw. Grabe naman yung 24-hour expiry—pati ba naman bookkeeping may unli-promo expiration na? Smart Magic Data nga no-expiry binibili namin dito kasi mahina signal sa probinsya. Sa Lista PH na lang muna ako, 100% free pa.", "upvotes": 19, "downvotes": 2, "sentiment": -0.45}]
+  },
+  {
+    "agent_id": "kuya_toto",
+    "adoption_state": "AWARE",
+    "trust_score": 0.44,
+    "adopt_prob": 32,
+    "share_prob": 10,
+    "retention_prob": 30,
+    "internal_thought": "Medyo interesting yung Sweldo part kung kaya niya ayusin yung lingguhang cash at vale ng tatlo kong mekaniko dito sa Matina—laging nagkakagulo pag Sabado kung magkano na nabawas sa cash advance. ₱50 lang naman kung Sabado gagamitin, walang monthly.",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "May nakasubok na ba dito sa Davao nung Palod app, lalo yung Sweldo DTR-to-payslip? Tatlo mekaniko ko weekly cash sahod tapos sabog-sabog lagi yung mga vale sa karton. Okay sana yung ₱50 walang monthly subscription kung Sabado lang gagamitin, kaso bagong launch pa—legit ba pag-compute niya o nakaka-aberya?", "upvotes": 11, "downvotes": 2, "sentiment": 0.08}]
+  },
+  {
+    "agent_id": "nanay_lorna",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.50,
+    "adopt_prob": 46,
+    "share_prob": 24,
+    "retention_prob": 38,
+    "internal_thought": "Hindi ako makabayad ng ₱999/month sa mga marketing at accounting apps kasi seasonal lang naman malakas ang orders ko sa pastry. Yung ₱50 tingi pass pwede ko itesting sa Sabado.",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "Pinag-iisipan kong subukan this weekend yung ₱50 24-hr pass ng Palod para sa pastry reselling ko—gusto ko makita kung maayos yung Benta social posts at Resibo Excel sheet nila pag bagsak ng maraming order. Ang ayaw ko lang usually sa mga AI caption eh halatang robot mag-Taglish. Balitaan ko kayo kung sulit yung ₱50 sa GCash.", "upvotes": 16, "downvotes": 3, "sentiment": 0.22}]
+  }
+]

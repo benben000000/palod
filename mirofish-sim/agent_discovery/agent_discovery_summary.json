@@ -1,0 +1,1170 @@
+{
+  "meta": {
+    "title": "MiroFish PH MSME Urgent-Agent Discovery Tournament (M8)",
+    "date": "2026-12-02",
+    "persona_count": 25,
+    "candidate_count": 12,
+    "total_votes": 300,
+    "default_weights": {
+      "urgency_score": 0.25,
+      "hire_cost_score": 0.2,
+      "complexity_moat_score": 0.2,
+      "universal_need_score": 0.2,
+      "impulse_speed_score": 0.15
+    }
+  },
+  "candidates": [
+    {
+      "candidate_code": "AGT_BIR_LOA_SHIELD",
+      "name": "BIR 2307 & Open-Case Shield",
+      "tagline": "Form 2307 SAWT/QAP Harvester + RDO Open-Case CMS & Subpoena Triage",
+      "category": "tax_compliance",
+      "replaces_role": "Tax Fixer / RDO Liaison / Senior Tax CPA",
+      "human_cost_php_min": 15000,
+      "human_cost_php_max": 100000,
+      "human_turnaround_hours": 40.0,
+      "palod_turnaround_sec": 90,
+      "recommended_sachet_php": 149,
+      "recommended_bundle_php": 499,
+      "chatgpt_defensibility_pct": 94,
+      "upl_risk_level": "CRITICAL",
+      "three_action_cards": [
+        {
+          "card": "2307 Stack -> SAWT/QAP",
+          "input": "Batch Shopee/TikTok/HMO/B2B 2307 PDFs",
+          "deterministic_engine": "ATC tax-base & EWT centavo cross-check + SAWT schema",
+          "output": "SAWT/QAP .xlsx/.csv + missing-2307 chaser list"
+        },
+        {
+          "card": "RDO Open-Case & Penalty Triage",
+          "input": "CMS Open-Case printout + eBIR emails",
+          "deterministic_engine": "RA 11976 Micro (<P3M) 10% interest / reduced compromise matrix",
+          "output": "Stop-gap filing checklist + penalty budget sheet"
+        },
+        {
+          "card": "LOA / Subpoena Pre-Audit Pack",
+          "input": "Notice/eLA/SDT scan + prior Resibo runs",
+          "deterministic_engine": "SLS/SLP & Financial Statement vs 2307 tie-out",
+          "output": "Reconciled CPA handoff binder + red-flag brief"
+        }
+      ],
+      "upl_compliance_guardrail": "Pre-Filing Working-Paper Tool + Deterministic Form 2307 SAWT/QAP Reconciler + Informational Notice Triage Checklist.",
+      "guardrail_detail": {
+        "upl_risk_level": "CRITICAL",
+        "safe_positioning": "Pre-Filing Working-Paper Tool + Deterministic Form 2307 SAWT/QAP Reconciler + Informational Notice Triage Checklist.",
+        "mandatory_human_handoff": "Immediate escalation banner to BIR-Accredited CPA or Tax Lawyer upon detecting eLA/LOA, Subpoena Duces Tecum (SDT), PAN, FAN, or FDDA.",
+        "required_ui_disclaimer": "Palod is NOT a BIR-accredited CAS or Tax Agent. Immediately consult a BIR-accredited CPA or Tax Lawyer upon receiving an eLA, SDT, PAN, or FAN."
+      },
+      "unweighted_index": 81.3,
+      "dti_weighted_index": 74.69,
+      "blended_priority_index": 77.66,
+      "axis_means": {
+        "urgency_score": 79.8,
+        "hire_cost_score": 88.4,
+        "complexity_moat_score": 89.9,
+        "universal_need_score": 73.6,
+        "impulse_speed_score": 73.2
+      },
+      "axis_dti": {
+        "urgency_score": 69.7,
+        "hire_cost_score": 85.3,
+        "complexity_moat_score": 87.6,
+        "universal_need_score": 66.6,
+        "impulse_speed_score": 62.3
+      },
+      "segment_scores": {
+        "sari_sari_retail": 66.4,
+        "online_sellers": 85.0,
+        "food_carinderia": 69.4,
+        "services_contractors": 81.8,
+        "clinics_salons": 92.4,
+        "bookkeepers_kols": 88.7
+      },
+      "impulse_buy_rate_pct": 84.0,
+      "impulse_buyers_count": 21,
+      "mean_wtp_php": 138.9,
+      "speed_multiplier": 1600.0,
+      "human_cost_savings_x": 385.9,
+      "rank_order": 1
+    },
+    {
+      "candidate_code": "AGT_SINGIL_UTANG",
+      "name": "Singil & BP 22 Receivable Collector",
+      "tagline": "Utang/DR Aging + 6% Nacar Interest + 4-Stage Escalation & BP 22 Dishonor Pack",
+      "category": "collections_legal",
+      "replaces_role": "Collection Agency (25% Cut) / Demand-Letter Lawyer",
+      "human_cost_php_min": 3500,
+      "human_cost_php_max": 15000,
+      "human_turnaround_hours": 16.0,
+      "palod_turnaround_sec": 65,
+      "recommended_sachet_php": 79,
+      "recommended_bundle_php": 249,
+      "chatgpt_defensibility_pct": 85,
+      "upl_risk_level": "HIGH",
+      "three_action_cards": [
+        {
+          "card": "Utang & Carbon DR Aging Ledger",
+          "input": "Unpaid invoices/DR photos/Viber logs",
+          "deterministic_engine": "Day-count aging buckets + 6% Nacar / stipulated centavo interest",
+          "output": "Collectible SOA + priority cash-recovery table"
+        },
+        {
+          "card": "Taglish-to-Formal Escalation Scripts",
+          "input": "Aged debtor row + customer tone",
+          "deterministic_engine": "RA 10173 anti-harassment compliance filter",
+          "output": "4-stage polite Viber/SMS + Final Demand Letter"
+        },
+        {
+          "card": "BP 22 Dishonor & Kasunduan Pack",
+          "input": "Returned/DAIF check photo + stamp date",
+          "deterministic_engine": "5-banking-day service deadline & Small Claims P1M threshold check",
+          "output": "Creditor Notice of Dishonor + Kasunduan Promissory Note"
+        }
+      ],
+      "upl_compliance_guardrail": "Self-Help Receivable Ledger + Deterministic Interest & BP 22 Deadline Calculator + Creditor-Signed Draft Notice Generator.",
+      "guardrail_detail": {
+        "upl_risk_level": "HIGH",
+        "safe_positioning": "Self-Help Receivable Ledger + Deterministic Interest & BP 22 Deadline Calculator + Creditor-Signed Draft Notice Generator.",
+        "mandatory_human_handoff": "Creditor signs and serves BP 22 Notice of Dishonor personally/registered mail within 5 banking days; PH Counsel for Prosecutor/Small Claims filing.",
+        "required_ui_disclaimer": "Palod computes aging and 6% interest deterministically and formats draft notices for YOU to sign as creditor. Zero automated debt-shaming blasts."
+      },
+      "unweighted_index": 77.71,
+      "dti_weighted_index": 76.09,
+      "blended_priority_index": 76.82,
+      "axis_means": {
+        "urgency_score": 79.1,
+        "hire_cost_score": 78.4,
+        "complexity_moat_score": 77.9,
+        "universal_need_score": 75.9,
+        "impulse_speed_score": 76.7
+      },
+      "axis_dti": {
+        "urgency_score": 77.7,
+        "hire_cost_score": 76.1,
+        "complexity_moat_score": 74.1,
+        "universal_need_score": 76.5,
+        "impulse_speed_score": 75.5
+      },
+      "segment_scores": {
+        "sari_sari_retail": 83.5,
+        "online_sellers": 67.8,
+        "food_carinderia": 62.6,
+        "services_contractors": 88.7,
+        "clinics_salons": 66.2,
+        "bookkeepers_kols": 80.2
+      },
+      "impulse_buy_rate_pct": 88.0,
+      "impulse_buyers_count": 22,
+      "mean_wtp_php": 103.1,
+      "speed_multiplier": 886.0,
+      "human_cost_savings_x": 117.1,
+      "rank_order": 2
+    },
+    {
+      "candidate_code": "AGT_PRESYO_COSTING",
+      "name": "Presyo & True-Margin Guard",
+      "tagline": "Receipt-to-BOM Recipe/SKU Landed Cost + Shopee/Grab 18-30% Reverse-Pricer",
+      "category": "margin_pricing",
+      "replaces_role": "Menu/Pricing Consultant & Cost Accountant",
+      "human_cost_php_min": 15000,
+      "human_cost_php_max": 40000,
+      "human_turnaround_hours": 28.0,
+      "palod_turnaround_sec": 70,
+      "recommended_sachet_php": 79,
+      "recommended_bundle_php": 199,
+      "chatgpt_defensibility_pct": 84,
+      "upl_risk_level": "LOW",
+      "three_action_cards": [
+        {
+          "card": "Supplier Receipt -> BOM Coster",
+          "input": "Palengke/supplier receipts + recipe/pack weights",
+          "deterministic_engine": "Unit gram/ml yield, spoilage % & packaging centavo BOM",
+          "output": "True landed cost per dish/SKU + price-hike alert"
+        },
+        {
+          "card": "Marketplace Fee Reverse-Pricer",
+          "input": "Target net margin % + Shopee/TikTok/Grab channel",
+          "deterministic_engine": "Commission + transaction fee + VAT-on-fee + RTS + 1% CWT solver",
+          "output": "Minimum safe SRP & exact net take-home per channel"
+        },
+        {
+          "card": "Margin-Locked Promo Builder",
+          "input": "Safe SKUs + promo discount budget",
+          "deterministic_engine": "Profit-floor guard blocking negative-margin bundles",
+          "output": "Profitable bundle offers + live-selling/menu callouts"
+        }
+      ],
+      "upl_compliance_guardrail": "Deterministic calculator + structured schema working paper (no licensed signatory claim).",
+      "guardrail_detail": {},
+      "unweighted_index": 75.89,
+      "dti_weighted_index": 75.86,
+      "blended_priority_index": 75.87,
+      "axis_means": {
+        "urgency_score": 77.9,
+        "hire_cost_score": 69.5,
+        "complexity_moat_score": 78.3,
+        "universal_need_score": 78.7,
+        "impulse_speed_score": 74.1
+      },
+      "axis_dti": {
+        "urgency_score": 79.2,
+        "hire_cost_score": 67.2,
+        "complexity_moat_score": 76.0,
+        "universal_need_score": 81.1,
+        "impulse_speed_score": 74.7
+      },
+      "segment_scores": {
+        "sari_sari_retail": 66.3,
+        "online_sellers": 87.1,
+        "food_carinderia": 91.0,
+        "services_contractors": 61.0,
+        "clinics_salons": 86.8,
+        "bookkeepers_kols": 77.3
+      },
+      "impulse_buy_rate_pct": 84.0,
+      "impulse_buyers_count": 21,
+      "mean_wtp_php": 88.5,
+      "speed_multiplier": 1440.0,
+      "human_cost_savings_x": 348.1,
+      "rank_order": 3
+    },
+    {
+      "candidate_code": "AGT_PERMISO_LGU",
+      "name": "Permiso & LGU/BIR Renewal Pack",
+      "tagline": "January LBT Gross-Receipts Estimator, Over-Assessment Check & Renewal Dossier",
+      "category": "lgu_permits",
+      "replaces_role": "City Hall Liaison / LGU Permit Fixer",
+      "human_cost_php_min": 5000,
+      "human_cost_php_max": 20000,
+      "human_turnaround_hours": 36.0,
+      "palod_turnaround_sec": 70,
+      "recommended_sachet_php": 79,
+      "recommended_bundle_php": 199,
+      "chatgpt_defensibility_pct": 78,
+      "upl_risk_level": "MEDIUM_HIGH",
+      "three_action_cards": [
+        {
+          "card": "LBT Assessment & Situs Audit",
+          "input": "Prior Mayor's Permit + summary gross receipts",
+          "deterministic_engine": "RA 7160 LBT retailer/wholesaler/essential-goods bracket math",
+          "output": "Expected LBT range vs City Hall over-assessment variance"
+        },
+        {
+          "card": "Affidavit & Sec Cert Formatter",
+          "input": "Owner/Corp details + zero-sales/branch specs",
+          "deterministic_engine": "2004 Notarial Rules Jurat/Acknowledgment blank validation",
+          "output": "Unexecuted Affidavit of Gross/No-Op + Sec Cert/SPA"
+        },
+        {
+          "card": "Q1 Renewal Master Checklist",
+          "input": "LGU + industry (F&B/clinic/ecom)",
+          "deterministic_engine": "BFP FSIC, Sanitary, DOLE 1020, SEC GIS & BIR 1701 deadlines",
+          "output": "Step-by-step routing binder + fee budget"
+        }
+      ],
+      "upl_compliance_guardrail": "Self-Help LGU Renewal Checklist + Deterministic LBT Gross-Receipts Estimator + Unexecuted Affidavit/Sec-Cert Formatter.",
+      "guardrail_detail": {
+        "upl_risk_level": "MEDIUM_HIGH",
+        "safe_positioning": "Self-Help LGU Renewal Checklist + Deterministic LBT Gross-Receipts Estimator + Unexecuted Affidavit/Sec-Cert Formatter.",
+        "mandatory_human_handoff": "Personal appearance before Notary Public for Affidavits/Sec Certs; CPA/Tax Counsel for formal LGC Sec. 195 Treasurer assessment protests.",
+        "required_ui_disclaimer": "LBT estimates are working papers only. Final assessment belongs to your City/Municipal Treasurer, and affidavits require personal notarization."
+      },
+      "unweighted_index": 76.49,
+      "dti_weighted_index": 73.93,
+      "blended_priority_index": 75.08,
+      "axis_means": {
+        "urgency_score": 76.4,
+        "hire_cost_score": 77.8,
+        "complexity_moat_score": 75.0,
+        "universal_need_score": 81.9,
+        "impulse_speed_score": 69.6
+      },
+      "axis_dti": {
+        "urgency_score": 72.9,
+        "hire_cost_score": 76.0,
+        "complexity_moat_score": 72.8,
+        "universal_need_score": 80.6,
+        "impulse_speed_score": 65.5
+      },
+      "segment_scores": {
+        "sari_sari_retail": 73.0,
+        "online_sellers": 67.9,
+        "food_carinderia": 79.6,
+        "services_contractors": 76.7,
+        "clinics_salons": 85.6,
+        "bookkeepers_kols": 79.8
+      },
+      "impulse_buy_rate_pct": 88.0,
+      "impulse_buyers_count": 22,
+      "mean_wtp_php": 94.4,
+      "speed_multiplier": 1851.0,
+      "human_cost_savings_x": 158.2,
+      "rank_order": 4
+    },
+    {
+      "candidate_code": "AGT_KONTRATA_LEGAL",
+      "name": "Kontrata & DOLE Legal Shield",
+      "tagline": "Contract Trap Scanner, Art. 296 Contracts, DOLE Twin-Notice NTE & Jurat Drafts",
+      "category": "collections_legal",
+      "replaces_role": "Retained Corporate / Labor Lawyer (Contract Drafting & NTE)",
+      "human_cost_php_min": 5000,
+      "human_cost_php_max": 25000,
+      "human_turnaround_hours": 32.0,
+      "palod_turnaround_sec": 75,
+      "recommended_sachet_php": 99,
+      "recommended_bundle_php": 299,
+      "chatgpt_defensibility_pct": 86,
+      "upl_risk_level": "HIGH",
+      "three_action_cards": [
+        {
+          "card": "Lease & Supplier Trap Scanner",
+          "input": "Commercial lease / MCN / supplier PDF",
+          "deterministic_engine": "CUSA/escalation compounder + PH statutory red-flag rules",
+          "output": "Risk scorecard + counter-proposal redlines"
+        },
+        {
+          "card": "DOLE Twin-Notice NTE & Decision",
+          "input": "Incident memo + DTR/evidence + employee info",
+          "deterministic_engine": "5-calendar-day response & hearing timeline lock (D.O. 147-15)",
+          "output": "1st Notice (NTE) + Hearing Minutes + 2nd Notice Draft"
+        },
+        {
+          "card": "Art. 296 Contract & Accountability Pack",
+          "input": "Role, pay, KPI standards & duties",
+          "deterministic_engine": "6-month probationary calendar + Labor Code Art. 114 check",
+          "output": "Probationary/Project Contract + NDA + Jurat Shell"
+        }
+      ],
+      "upl_compliance_guardrail": "Self-Help Business Template + Deterministic Timeline Calculator + Clause Risk Flagging Tool (never a law firm or e-notary).",
+      "guardrail_detail": {
+        "upl_risk_level": "HIGH",
+        "safe_positioning": "Self-Help Business Template + Deterministic Timeline Calculator + Clause Risk Flagging Tool (never a law firm or e-notary).",
+        "mandatory_human_handoff": "Commissioned Notary Public (personal appearance for Jurat/Affidavits/Quitclaims) & Licensed PH Labor Counsel prior to contested 2nd-Notice termination.",
+        "required_ui_disclaimer": "Palod is a self-help template and clause risk-flagging tool, NOT a law firm. Generated contracts and Jurats remain unexecuted drafts until signed and notarized."
+      },
+      "unweighted_index": 76.55,
+      "dti_weighted_index": 70.57,
+      "blended_priority_index": 73.26,
+      "axis_means": {
+        "urgency_score": 73.6,
+        "hire_cost_score": 86,
+        "complexity_moat_score": 82.2,
+        "universal_need_score": 72.1,
+        "impulse_speed_score": 67.3
+      },
+      "axis_dti": {
+        "urgency_score": 64.1,
+        "hire_cost_score": 83.0,
+        "complexity_moat_score": 79.4,
+        "universal_need_score": 67.2,
+        "impulse_speed_score": 57.6
+      },
+      "segment_scores": {
+        "sari_sari_retail": 63.0,
+        "online_sellers": 69.4,
+        "food_carinderia": 75.6,
+        "services_contractors": 87.3,
+        "clinics_salons": 92.0,
+        "bookkeepers_kols": 79.6
+      },
+      "impulse_buy_rate_pct": 76.0,
+      "impulse_buyers_count": 19,
+      "mean_wtp_php": 117.2,
+      "speed_multiplier": 1536.0,
+      "human_cost_savings_x": 151.5,
+      "rank_order": 5
+    },
+    {
+      "candidate_code": "AGT_PANINDA_KUPIT",
+      "name": "Paninda & Kupit Stock-Variance",
+      "tagline": "Count Sheet + POS/Order CSV + Supplier DR Recon for Pilferage & RTS Gaps",
+      "category": "inventory_audit",
+      "replaces_role": "Outsourced Inventory Auditor / Stock Controller",
+      "human_cost_php_min": 12000,
+      "human_cost_php_max": 25000,
+      "human_turnaround_hours": 24.0,
+      "palod_turnaround_sec": 80,
+      "recommended_sachet_php": 79,
+      "recommended_bundle_php": 249,
+      "chatgpt_defensibility_pct": 74,
+      "upl_risk_level": "LOW",
+      "three_action_cards": [
+        {
+          "card": "DR vs Stock-Count Reconciler",
+          "input": "Handwritten count sheet + supplier DR photos",
+          "deterministic_engine": "Beginning + In - Sales - Ending variance in units & centavos",
+          "output": "Missing SKU & short-delivery exception report"
+        },
+        {
+          "card": "RTS & Courier Short-Credit Audit",
+          "input": "Shopee/TikTok order CSV + RTS return log",
+          "deterministic_engine": "Waybill matching & uncredited RTS peso exposure",
+          "output": "Dispute-ready J&T/SPX claim schedule"
+        },
+        {
+          "card": "Kitchen/Backbar Spoilage Guard",
+          "input": "POS item sales + recipe BOM + count",
+          "deterministic_engine": "Theoretical vs actual gram/ml usage variance",
+          "output": "Over-portioning & pilferage suspect list"
+        }
+      ],
+      "upl_compliance_guardrail": "Deterministic calculator + structured schema working paper (no licensed signatory claim).",
+      "guardrail_detail": {},
+      "unweighted_index": 70.6,
+      "dti_weighted_index": 72.51,
+      "blended_priority_index": 71.65,
+      "axis_means": {
+        "urgency_score": 73.2,
+        "hire_cost_score": 64.7,
+        "complexity_moat_score": 72.4,
+        "universal_need_score": 73.6,
+        "impulse_speed_score": 67.8
+      },
+      "axis_dti": {
+        "urgency_score": 76.8,
+        "hire_cost_score": 64.2,
+        "complexity_moat_score": 71.6,
+        "universal_need_score": 77.3,
+        "impulse_speed_score": 71.4
+      },
+      "segment_scores": {
+        "sari_sari_retail": 70.2,
+        "online_sellers": 69.8,
+        "food_carinderia": 83.1,
+        "services_contractors": 70.4,
+        "clinics_salons": 82.6,
+        "bookkeepers_kols": 65.2
+      },
+      "impulse_buy_rate_pct": 68.0,
+      "impulse_buyers_count": 17,
+      "mean_wtp_php": 83.1,
+      "speed_multiplier": 1080.0,
+      "human_cost_savings_x": 234.2,
+      "rank_order": 6
+    },
+    {
+      "candidate_code": "AGT_TAO_DOLE_HR",
+      "name": "Sweldo & DOLE HR Pro (Deep Upgrade)",
+      "tagline": "Multi-Rate Payroll, SSS/PH/Pag-IBIG Schedules, 13th-Month & Final Backpay/2316",
+      "category": "hr_payroll",
+      "replaces_role": "Outsourced PH HR/Payroll Retainer & Specialist",
+      "human_cost_php_min": 8000,
+      "human_cost_php_max": 25000,
+      "human_turnaround_hours": 24.0,
+      "palod_turnaround_sec": 85,
+      "recommended_sachet_php": 99,
+      "recommended_bundle_php": 299,
+      "chatgpt_defensibility_pct": 91,
+      "upl_risk_level": "MEDIUM",
+      "three_action_cards": [
+        {
+          "card": "Multi-Rate DTR & Remittance Run",
+          "input": "Per-staff roster (rate/commission/De Minimis/vale) + DTR photos",
+          "deterministic_engine": "DOLE Regular/Special Holiday x Rest Day x OT x ND matrix + SSS/PH/Pag-IBIG tables",
+          "output": "Cutoff payroll + ER/EE SSS/PH/HDMF schedules"
+        },
+        {
+          "card": "13th-Month & Tax 2316 Builder",
+          "input": "YTD payroll runs + employee TINs",
+          "deterministic_engine": "PD 851 basic-salary proration + P90k tax-exempt cap + BIR 2316 annualization",
+          "output": "13th-month payout sheet + BIR 2316 working papers"
+        },
+        {
+          "card": "Resignation Backpay & Quitclaim",
+          "input": "Separation date + unused SIL + advances + DTR",
+          "deterministic_engine": "DOLE 30-day final pay math + net-off & quitclaim packet",
+          "output": "Itemized Final Pay breakdown + COE + Release/Quitclaim draft"
+        }
+      ],
+      "upl_compliance_guardrail": "Deterministic PH Payroll Calculator + Statutory Schedule Formatter + Draft Quitclaim & BIR 2316 Working-Paper Generator.",
+      "guardrail_detail": {
+        "upl_risk_level": "MEDIUM",
+        "safe_positioning": "Deterministic PH Payroll Calculator + Statutory Schedule Formatter + Draft Quitclaim & BIR 2316 Working-Paper Generator.",
+        "mandatory_human_handoff": "Official submission via SSS My.SSS, PhilHealth EPRS, Pag-IBIG Virtual, and BIR eBIRForms; Notary/SEnA witnessing for contested quitclaims.",
+        "required_ui_disclaimer": "Follows deterministic DOLE, SSS, PhilHealth, Pag-IBIG, and BIR formulas as working papers only. Quitclaims require voluntary execution and lawful consideration."
+      },
+      "unweighted_index": 73.8,
+      "dti_weighted_index": 65.93,
+      "blended_priority_index": 69.47,
+      "axis_means": {
+        "urgency_score": 70.3,
+        "hire_cost_score": 78.2,
+        "complexity_moat_score": 86.5,
+        "universal_need_score": 67.8,
+        "impulse_speed_score": 64.9
+      },
+      "axis_dti": {
+        "urgency_score": 58.1,
+        "hire_cost_score": 74.3,
+        "complexity_moat_score": 83.9,
+        "universal_need_score": 60.0,
+        "impulse_speed_score": 51.8
+      },
+      "segment_scores": {
+        "sari_sari_retail": 55.9,
+        "online_sellers": 66.2,
+        "food_carinderia": 77.2,
+        "services_contractors": 75.1,
+        "clinics_salons": 93.2,
+        "bookkeepers_kols": 82.5
+      },
+      "impulse_buy_rate_pct": 72.0,
+      "impulse_buyers_count": 18,
+      "mean_wtp_php": 115.6,
+      "speed_multiplier": 1016.0,
+      "human_cost_savings_x": 166.7,
+      "rank_order": 7
+    },
+    {
+      "candidate_code": "AGT_FDA_IMPORT",
+      "name": "FDA LTO/CPR & Customs Coster",
+      "tagline": "Cosmetic/Food FDA Dossier Checker + China-PH HS Tariff Landed-Cost Engine",
+      "category": "regulatory_niche",
+      "replaces_role": "FDA Regulatory Consultant / Customs Broker Pre-Audit",
+      "human_cost_php_min": 15000,
+      "human_cost_php_max": 50000,
+      "human_turnaround_hours": 48.0,
+      "palod_turnaround_sec": 95,
+      "recommended_sachet_php": 149,
+      "recommended_bundle_php": 499,
+      "chatgpt_defensibility_pct": 87,
+      "upl_risk_level": "HIGH",
+      "three_action_cards": [
+        {
+          "card": "FDA LTO/CPR Gap Checker",
+          "input": "Product label/ingredients + facility SOP",
+          "deterministic_engine": "RA 9711 labeling & banned cosmetic/food claim screener",
+          "output": "Pre-filing deficiency report + Pharmacist handoff"
+        },
+        {
+          "card": "China-PH CBM & HS Tariff Coster",
+          "input": "1688 proforma invoice + carton CBM/kg",
+          "deterministic_engine": "CIF + AHTN HS duty + 12% Import VAT + brokerage landed math",
+          "output": "True landed cost per piece at warehouse door"
+        },
+        {
+          "card": "Marketplace Compliance Vault",
+          "input": "Supplier CPR + DTI/FDA certs",
+          "deterministic_engine": "Expiry alert tracker for Shopee/TikTok takedown defense",
+          "output": "Verified compliance folder"
+        }
+      ],
+      "upl_compliance_guardrail": "Deterministic calculator + structured schema working paper (no licensed signatory claim).",
+      "guardrail_detail": {},
+      "unweighted_index": 50.93,
+      "dti_weighted_index": 47.06,
+      "blended_priority_index": 48.8,
+      "axis_means": {
+        "urgency_score": 38.1,
+        "hire_cost_score": 77.5,
+        "complexity_moat_score": 83.1,
+        "universal_need_score": 24.2,
+        "impulse_speed_score": 29.6
+      },
+      "axis_dti": {
+        "urgency_score": 29.3,
+        "hire_cost_score": 76.6,
+        "complexity_moat_score": 82.4,
+        "universal_need_score": 22.2,
+        "impulse_speed_score": 23.2
+      },
+      "segment_scores": {
+        "sari_sari_retail": 40.7,
+        "online_sellers": 59.2,
+        "food_carinderia": 42.2,
+        "services_contractors": 32.7,
+        "clinics_salons": 78.7,
+        "bookkeepers_kols": 57.5
+      },
+      "impulse_buy_rate_pct": 16.0,
+      "impulse_buyers_count": 4,
+      "mean_wtp_php": 135.5,
+      "speed_multiplier": 1819.0,
+      "human_cost_savings_x": 218.1,
+      "rank_order": 8
+    },
+    {
+      "candidate_code": "AGT_BID_PROPOSAL",
+      "name": "PhilGEPS & Corporate Bid/BOQ",
+      "tagline": "Itemized B2B/Gov Quotation & BOQ (12% VAT/EWT), NFCC & Omnibus Statement Pack",
+      "category": "procurement_niche",
+      "replaces_role": "PhilGEPS Bid Preparer / Quantity Estimator",
+      "human_cost_php_min": 10000,
+      "human_cost_php_max": 30000,
+      "human_turnaround_hours": 32.0,
+      "palod_turnaround_sec": 90,
+      "recommended_sachet_php": 149,
+      "recommended_bundle_php": 399,
+      "chatgpt_defensibility_pct": 80,
+      "upl_risk_level": "MEDIUM",
+      "three_action_cards": [
+        {
+          "card": "VAT/EWT BOQ Quotation Builder",
+          "input": "Material/service RFQ PDF + unit cost markup",
+          "deterministic_engine": "VAT-ex/inc + 5% gov VAT + 1%/2% EWT tie-out",
+          "output": "Locked B2B/LGU quotation (.xlsx/.pdf)"
+        },
+        {
+          "card": "NFCC & Eligibility Checker",
+          "input": "Audited FS current assets/liabilities + ongoing contracts",
+          "deterministic_engine": "RA 9184 NFCC K-factor computation",
+          "output": "Signed NFCC sheet + PhilGEPS Platinum checklist"
+        },
+        {
+          "card": "Omnibus Sworn Statement Draft",
+          "input": "Bidder entity & project BAC details",
+          "deterministic_engine": "GPPB prescribed clause integrity validator",
+          "output": "Notarization-ready OSS & Secretary's Cert"
+        }
+      ],
+      "upl_compliance_guardrail": "Deterministic calculator + structured schema working paper (no licensed signatory claim).",
+      "guardrail_detail": {},
+      "unweighted_index": 49.47,
+      "dti_weighted_index": 41.32,
+      "blended_priority_index": 44.99,
+      "axis_means": {
+        "urgency_score": 40.0,
+        "hire_cost_score": 69.6,
+        "complexity_moat_score": 73.5,
+        "universal_need_score": 29.6,
+        "impulse_speed_score": 33.0
+      },
+      "axis_dti": {
+        "urgency_score": 27.0,
+        "hire_cost_score": 62.7,
+        "complexity_moat_score": 69.6,
+        "universal_need_score": 24.3,
+        "impulse_speed_score": 21.8
+      },
+      "segment_scores": {
+        "sari_sari_retail": 33.4,
+        "online_sellers": 39.2,
+        "food_carinderia": 41.8,
+        "services_contractors": 78.5,
+        "clinics_salons": 46.3,
+        "bookkeepers_kols": 52.9
+      },
+      "impulse_buy_rate_pct": 12.0,
+      "impulse_buyers_count": 3,
+      "mean_wtp_php": 124.8,
+      "speed_multiplier": 1280.0,
+      "human_cost_savings_x": 134.2,
+      "rank_order": 9
+    },
+    {
+      "candidate_code": "CTRL_SWELDO_V1",
+      "name": "Current Sweldo v1 (Benchmark)",
+      "tagline": "Flat Single-Rate DTR Logbook -> Payslip Generator",
+      "category": "control",
+      "replaces_role": "Junior Payroll Encoder (Basic DTR)",
+      "human_cost_php_min": 2500,
+      "human_cost_php_max": 6000,
+      "human_turnaround_hours": 6.0,
+      "palod_turnaround_sec": 75,
+      "recommended_sachet_php": 50,
+      "recommended_bundle_php": 149,
+      "chatgpt_defensibility_pct": 54,
+      "upl_risk_level": "LOW",
+      "three_action_cards": [
+        {
+          "card": "Scan Handwritten DTR",
+          "input": "Logbook photos + flat rate + single vale",
+          "deterministic_engine": "Overnight 22:00-06:00 DTR parser math",
+          "output": "Editable DTR shifts table"
+        },
+        {
+          "card": "Compute Payroll",
+          "input": "Approved DTR rows",
+          "deterministic_engine": "SSS/PhilHealth/Pag-IBIG/MWE centavo math",
+          "output": "Cutoff payroll run table"
+        },
+        {
+          "card": "Generate Payslips",
+          "input": "Locked payroll run",
+          "deterministic_engine": "@react-pdf/renderer 2-up A4",
+          "output": "Payslip PDF + bank CSV"
+        }
+      ],
+      "upl_compliance_guardrail": "Deterministic calculator + structured schema working paper (no licensed signatory claim).",
+      "guardrail_detail": {},
+      "unweighted_index": 41.76,
+      "dti_weighted_index": 34.07,
+      "blended_priority_index": 37.53,
+      "axis_means": {
+        "urgency_score": 43.8,
+        "hire_cost_score": 38.6,
+        "complexity_moat_score": 41.2,
+        "universal_need_score": 47.4,
+        "impulse_speed_score": 35.8
+      },
+      "axis_dti": {
+        "urgency_score": 35.4,
+        "hire_cost_score": 31.3,
+        "complexity_moat_score": 33.3,
+        "universal_need_score": 40.6,
+        "impulse_speed_score": 27.9
+      },
+      "segment_scores": {
+        "sari_sari_retail": 30.2,
+        "online_sellers": 34.2,
+        "food_carinderia": 38.1,
+        "services_contractors": 32.7,
+        "clinics_salons": 43.2,
+        "bookkeepers_kols": 57.8
+      },
+      "impulse_buy_rate_pct": 8.0,
+      "impulse_buyers_count": 2,
+      "mean_wtp_php": 55.7,
+      "speed_multiplier": 288.0,
+      "human_cost_savings_x": 85.0,
+      "rank_order": 10
+    },
+    {
+      "candidate_code": "AGT_BENTA_ADS_V2",
+      "name": "Benta 2.0 (Pure Ad/Live Scripts)",
+      "tagline": "60-Min TikTok Live-Selling Run-of-Show & Meta Ad Hook Matrix (No BOM Math)",
+      "category": "marketing_copy",
+      "replaces_role": "Social Media Scriptwriter / Creative Copywriter",
+      "human_cost_php_min": 3000,
+      "human_cost_php_max": 10000,
+      "human_turnaround_hours": 8.0,
+      "palod_turnaround_sec": 55,
+      "recommended_sachet_php": 49,
+      "recommended_bundle_php": 149,
+      "chatgpt_defensibility_pct": 14,
+      "upl_risk_level": "LOW",
+      "three_action_cards": [
+        {
+          "card": "60-Min TikTok Live Run-of-Show",
+          "input": "SKU list + promo hook",
+          "deterministic_engine": "Minute-by-minute pacing template",
+          "output": "Host spiel cue cards"
+        },
+        {
+          "card": "Meta Ads Hook Matrix",
+          "input": "Target audience + offer",
+          "deterministic_engine": "None (LLM copy)",
+          "output": "15 hook/body/CTA ad pairs"
+        },
+        {
+          "card": "Messenger Closing Scripts",
+          "input": "FAQ objections",
+          "deterministic_engine": "None (LLM copy)",
+          "output": "Taglish DM reply macros"
+        }
+      ],
+      "upl_compliance_guardrail": "Deterministic calculator + structured schema working paper (no licensed signatory claim).",
+      "guardrail_detail": {},
+      "unweighted_index": 27.86,
+      "dti_weighted_index": 27.56,
+      "blended_priority_index": 27.7,
+      "axis_means": {
+        "urgency_score": 27.5,
+        "hire_cost_score": 24.0,
+        "complexity_moat_score": 17.4,
+        "universal_need_score": 46.2,
+        "impulse_speed_score": 23.2
+      },
+      "axis_dti": {
+        "urgency_score": 26.9,
+        "hire_cost_score": 24.4,
+        "complexity_moat_score": 17.3,
+        "universal_need_score": 45.4,
+        "impulse_speed_score": 22.6
+      },
+      "segment_scores": {
+        "sari_sari_retail": 20.7,
+        "online_sellers": 30.6,
+        "food_carinderia": 39.3,
+        "services_contractors": 20.1,
+        "clinics_salons": 52.4,
+        "bookkeepers_kols": 25.8
+      },
+      "impulse_buy_rate_pct": 0.0,
+      "impulse_buyers_count": 0,
+      "mean_wtp_php": 43.4,
+      "speed_multiplier": 524.0,
+      "human_cost_savings_x": 132.7,
+      "rank_order": 11
+    },
+    {
+      "candidate_code": "CTRL_BENTA_V1",
+      "name": "Current Benta v1 (Benchmark)",
+      "tagline": "7-Day Product Captions, Ad Hooks & 30-Day Payday Calendar",
+      "category": "control",
+      "replaces_role": "Freelance Social Media Captioner",
+      "human_cost_php_min": 1500,
+      "human_cost_php_max": 5000,
+      "human_turnaround_hours": 4.0,
+      "palod_turnaround_sec": 45,
+      "recommended_sachet_php": 49,
+      "recommended_bundle_php": 149,
+      "chatgpt_defensibility_pct": 8,
+      "upl_risk_level": "LOW",
+      "three_action_cards": [
+        {
+          "card": "7-Day Product Posts",
+          "input": "Product photo + promo line",
+          "deterministic_engine": "None (pure LLM copy)",
+          "output": "7 Taglish/EN posts (.csv/.xlsx)"
+        },
+        {
+          "card": "Promo Ad Hooks",
+          "input": "Product name + price",
+          "deterministic_engine": "None (pure LLM copy)",
+          "output": "Hook variations table"
+        },
+        {
+          "card": "30-Day Payday Calendar",
+          "input": "Shop type + 15th/30th focus",
+          "deterministic_engine": "Asia/Manila calendar dates",
+          "output": "30-row content schedule"
+        }
+      ],
+      "upl_compliance_guardrail": "Deterministic calculator + structured schema working paper (no licensed signatory claim).",
+      "guardrail_detail": {},
+      "unweighted_index": 19.68,
+      "dti_weighted_index": 19.25,
+      "blended_priority_index": 19.44,
+      "axis_means": {
+        "urgency_score": 18.4,
+        "hire_cost_score": 15.0,
+        "complexity_moat_score": 10.5,
+        "universal_need_score": 39.1,
+        "impulse_speed_score": 14.3
+      },
+      "axis_dti": {
+        "urgency_score": 18.2,
+        "hire_cost_score": 14.6,
+        "complexity_moat_score": 10.3,
+        "universal_need_score": 37.9,
+        "impulse_speed_score": 14.2
+      },
+      "segment_scores": {
+        "sari_sari_retail": 16.7,
+        "online_sellers": 18.2,
+        "food_carinderia": 26.5,
+        "services_contractors": 15.6,
+        "clinics_salons": 31.4,
+        "bookkeepers_kols": 19.7
+      },
+      "impulse_buy_rate_pct": 0.0,
+      "impulse_buyers_count": 0,
+      "mean_wtp_php": 26.6,
+      "speed_multiplier": 320.0,
+      "human_cost_savings_x": 66.3,
+      "rank_order": 12
+    }
+  ],
+  "monte_carlo_lineups": {
+    "n_msmes_simulated": 10000,
+    "horizon_days": 90,
+    "segment_weights_pct": {
+      "sari_sari_retail": 44.0,
+      "online_sellers": 24.0,
+      "food_carinderia": 15.0,
+      "services_contractors": 9.0,
+      "clinics_salons": 5.0,
+      "bookkeepers_kols": 3.0
+    },
+    "lineups": [
+      {
+        "lineup_code": "LINEUP_A_BASELINE",
+        "name": "Lineup A · Current Baseline (Resibo + Sweldo v1 + Benta v1)",
+        "desks": [
+          "Resibo",
+          "CTRL_SWELDO_V1",
+          "CTRL_BENTA_V1"
+        ],
+        "day1_impulse_conv_pct": 20.8,
+        "d90_active_buyers": 4775,
+        "d90_active_pct": 47.8,
+        "all_desks_attach_pct": 11.9,
+        "b2b_pack_buyers": 55,
+        "avg_cycles_per_active_90d": 1.95,
+        "arpu_90d_active_php": 199.72,
+        "gross_rev_90d_php": {
+          "mean": 951368.0,
+          "p10": 889573.0,
+          "p90": 1019048.0
+        },
+        "net_margin_90d_php": {
+          "mean": 759192.0,
+          "p10": 709879.0,
+          "p90": 813200.0
+        },
+        "net_margin_pct": 79.8,
+        "net_lift_vs_baseline_x": 1.0
+      },
+      {
+        "lineup_code": "LINEUP_B_COSMETIC",
+        "name": "Lineup B · Cosmetic Upgrade (Resibo + Sweldo Pro + Benta 2.0 Ads)",
+        "desks": [
+          "Resibo",
+          "AGT_TAO_DOLE_HR",
+          "AGT_BENTA_ADS_V2"
+        ],
+        "day1_impulse_conv_pct": 36.7,
+        "d90_active_buyers": 6885,
+        "d90_active_pct": 68.8,
+        "all_desks_attach_pct": 23.4,
+        "b2b_pack_buyers": 291,
+        "avg_cycles_per_active_90d": 2.14,
+        "arpu_90d_active_php": 322.26,
+        "gross_rev_90d_php": {
+          "mean": 2215950.0,
+          "p10": 2117826.0,
+          "p90": 2316480.0
+        },
+        "net_margin_90d_php": {
+          "mean": 1834807.0,
+          "p10": 1753560.0,
+          "p90": 1918045.0
+        },
+        "net_margin_pct": 82.8,
+        "net_lift_vs_baseline_x": 2.42
+      },
+      {
+        "lineup_code": "LINEUP_C_FORTRESS_3DESK",
+        "name": "Lineup C · 3-Desk Compliance Fortress (Resibo/BIR + Sweldo HR Pro + Singil & Kontrata)",
+        "desks": [
+          "Resibo + AGT_BIR_LOA_SHIELD",
+          "AGT_TAO_DOLE_HR",
+          "AGT_SINGIL_UTANG + AGT_KONTRATA_LEGAL"
+        ],
+        "day1_impulse_conv_pct": 55.0,
+        "d90_active_buyers": 8700,
+        "d90_active_pct": 87.0,
+        "all_desks_attach_pct": 48.6,
+        "b2b_pack_buyers": 710,
+        "avg_cycles_per_active_90d": 2.51,
+        "arpu_90d_active_php": 481.77,
+        "gross_rev_90d_php": {
+          "mean": 4196861.0,
+          "p10": 4072336.0,
+          "p90": 4315702.0
+        },
+        "net_margin_90d_php": {
+          "mean": 3558938.0,
+          "p10": 3453341.0,
+          "p90": 3659715.0
+        },
+        "net_margin_pct": 84.8,
+        "net_lift_vs_baseline_x": 4.69
+      },
+      {
+        "lineup_code": "LINEUP_D_NEGOSYO_OS_4DESK",
+        "name": "Lineup D · 4-Desk PH Negosyo OS (+ Presyo Margin Guard replacing Benta v1)",
+        "desks": [
+          "Resibo & BIR Shield",
+          "Sweldo & DOLE HR Pro",
+          "Singil & Kontrata Legal",
+          "Presyo True-Margin Guard (+ Permiso Q1)"
+        ],
+        "day1_impulse_conv_pct": 63.5,
+        "d90_active_buyers": 9279,
+        "d90_active_pct": 92.8,
+        "all_desks_attach_pct": 61.6,
+        "b2b_pack_buyers": 878,
+        "avg_cycles_per_active_90d": 2.93,
+        "arpu_90d_active_php": 602.72,
+        "gross_rev_90d_php": {
+          "mean": 5595216.0,
+          "p10": 5450842.0,
+          "p90": 5748776.0
+        },
+        "net_margin_90d_php": {
+          "mean": 4778315.0,
+          "p10": 4655019.0,
+          "p90": 4909455.0
+        },
+        "net_margin_pct": 85.4,
+        "net_lift_vs_baseline_x": 6.29
+      }
+    ]
+  },
+  "legal_guardrails": {
+    "AGT_KONTRATA_LEGAL": {
+      "upl_risk_level": "HIGH",
+      "safe_positioning": "Self-Help Business Template + Deterministic Timeline Calculator + Clause Risk Flagging Tool (never a law firm or e-notary).",
+      "mandatory_human_handoff": "Commissioned Notary Public (personal appearance for Jurat/Affidavits/Quitclaims) & Licensed PH Labor Counsel prior to contested 2nd-Notice termination.",
+      "required_ui_disclaimer": "Palod is a self-help template and clause risk-flagging tool, NOT a law firm. Generated contracts and Jurats remain unexecuted drafts until signed and notarized."
+    },
+    "AGT_SINGIL_UTANG": {
+      "upl_risk_level": "HIGH",
+      "safe_positioning": "Self-Help Receivable Ledger + Deterministic Interest & BP 22 Deadline Calculator + Creditor-Signed Draft Notice Generator.",
+      "mandatory_human_handoff": "Creditor signs and serves BP 22 Notice of Dishonor personally/registered mail within 5 banking days; PH Counsel for Prosecutor/Small Claims filing.",
+      "required_ui_disclaimer": "Palod computes aging and 6% interest deterministically and formats draft notices for YOU to sign as creditor. Zero automated debt-shaming blasts."
+    },
+    "AGT_PERMISO_LGU": {
+      "upl_risk_level": "MEDIUM_HIGH",
+      "safe_positioning": "Self-Help LGU Renewal Checklist + Deterministic LBT Gross-Receipts Estimator + Unexecuted Affidavit/Sec-Cert Formatter.",
+      "mandatory_human_handoff": "Personal appearance before Notary Public for Affidavits/Sec Certs; CPA/Tax Counsel for formal LGC Sec. 195 Treasurer assessment protests.",
+      "required_ui_disclaimer": "LBT estimates are working papers only. Final assessment belongs to your City/Municipal Treasurer, and affidavits require personal notarization."
+    },
+    "AGT_BIR_LOA_SHIELD": {
+      "upl_risk_level": "CRITICAL",
+      "safe_positioning": "Pre-Filing Working-Paper Tool + Deterministic Form 2307 SAWT/QAP Reconciler + Informational Notice Triage Checklist.",
+      "mandatory_human_handoff": "Immediate escalation banner to BIR-Accredited CPA or Tax Lawyer upon detecting eLA/LOA, Subpoena Duces Tecum (SDT), PAN, FAN, or FDDA.",
+      "required_ui_disclaimer": "Palod is NOT a BIR-accredited CAS or Tax Agent. Immediately consult a BIR-accredited CPA or Tax Lawyer upon receiving an eLA, SDT, PAN, or FAN."
+    },
+    "AGT_TAO_DOLE_HR": {
+      "upl_risk_level": "MEDIUM",
+      "safe_positioning": "Deterministic PH Payroll Calculator + Statutory Schedule Formatter + Draft Quitclaim & BIR 2316 Working-Paper Generator.",
+      "mandatory_human_handoff": "Official submission via SSS My.SSS, PhilHealth EPRS, Pag-IBIG Virtual, and BIR eBIRForms; Notary/SEnA witnessing for contested quitclaims.",
+      "required_ui_disclaimer": "Follows deterministic DOLE, SSS, PhilHealth, Pag-IBIG, and BIR formulas as working papers only. Quitclaims require voluntary execution and lawful consideration."
+    }
+  },
+  "organic_wildcards": [
+    {
+      "agent_id": "aling_nena",
+      "agent_name": "Aling Nena",
+      "segment": "sari_sari_retail",
+      "wildcard_suggestion": "AGT_GCASH_LOAD_RECON — GCash Cash-In/Out & E-Load Float Ledger Guard (catches ₱500-₱2k/mo send-money errors and fake screenshots)."
+    },
+    {
+      "agent_id": "mang_boyet",
+      "agent_name": "Mang Boyet",
+      "segment": "sari_sari_retail",
+      "wildcard_suggestion": "AGT_TALBOG_SUPPLIER_CHECKER — Scans messy Divisoria supplier receipts for unit price spikes and short dozens."
+    },
+    {
+      "agent_id": "ate_marites",
+      "agent_name": "Ate Marites",
+      "segment": "sari_sari_retail",
+      "wildcard_suggestion": "AGT_SARI_RESTOCK_CAPITAL — Tiny-Capital Restock Prioritizer for ₱50k-₱80k stores."
+    },
+    {
+      "agent_id": "kuya_toto",
+      "agent_name": "Kuya Toto",
+      "segment": "services_contractors",
+      "wildcard_suggestion": "AGT_JOB_ORDER_WARRANTY — Auto/Repair Shop Job-Order & Pre-Existing Damage Waiver Shield."
+    },
+    {
+      "agent_id": "nanay_lorna",
+      "agent_name": "Nanay Lorna",
+      "segment": "food_carinderia",
+      "wildcard_suggestion": "AGT_PALENGKE_ORDER_SHEET — Messenger Bulk-Order & Palengke Prep Market-List Consolidator."
+    },
+    {
+      "agent_id": "ate_bea",
+      "agent_name": "Ate Bea",
+      "segment": "online_sellers",
+      "wildcard_suggestion": "AGT_RTS_DISPUTE — Courier RTS & Damaged-Parcel J&T/SPX Seller Center Dispute Packet Builder."
+    },
+    {
+      "agent_id": "jomar",
+      "agent_name": "Jomar",
+      "segment": "online_sellers",
+      "wildcard_suggestion": "AGT_SHOP_BAN_APPEAL — Shopee/TikTok Shop Account Violation & Suspension POA Appeal Builder."
+    },
+    {
+      "agent_id": "clarisse",
+      "agent_name": "Clarisse",
+      "segment": "online_sellers",
+      "wildcard_suggestion": "AGT_RECON_PAYOUT_3WAY — Marketplace Escrow, Payout & Bank 3-Way Reconciler (>1,000 CSV rows)."
+    },
+    {
+      "agent_id": "coach_renz",
+      "agent_name": "Coach Renz",
+      "segment": "services_contractors",
+      "wildcard_suggestion": "AGT_RETAINER_SCOPE_GUARD — Freelancer/Coach Scope-Creep & Milestone Change-Order Enforcer."
+    },
+    {
+      "agent_id": "kuya_migs",
+      "agent_name": "Migs",
+      "segment": "bookkeepers_kols",
+      "wildcard_suggestion": "AGT_AFFILIATE_MCN_AUDIT — TikTok Affiliate Sample-ROI & Commission Payout Auditor."
+    },
+    {
+      "agent_id": "chef_marco",
+      "agent_name": "Chef Marco",
+      "segment": "food_carinderia",
+      "wildcard_suggestion": "GrabFood / Foodpanda Payout, Ad-Spend & Penalty Reconciler."
+    },
+    {
+      "agent_id": "dra_camille",
+      "agent_name": "Dra. Camille",
+      "segment": "clinics_salons",
+      "wildcard_suggestion": "HMO Claims & 2307 Auto-Reconciler + DOH/PRC Clinic Audit Shield."
+    },
+    {
+      "agent_id": "kuya_rodel",
+      "agent_name": "Kuya Rodel",
+      "segment": "services_contractors",
+      "wildcard_suggestion": "Cash-Advance (Vale), COD Collection & Tool Accountability Ledger."
+    },
+    {
+      "agent_id": "ms_tanya",
+      "agent_name": "Ms. Tanya",
+      "segment": "clinics_salons",
+      "wildcard_suggestion": "Mall Lease CUSA/Escalation & Tenant-Penalty Auditor."
+    },
+    {
+      "agent_id": "engr_dennis",
+      "agent_name": "Engr. Dennis",
+      "segment": "services_contractors",
+      "wildcard_suggestion": "DOLE Construction Safety (CHSP) & PCAB Renewal Pack Builder."
+    },
+    {
+      "agent_id": "carlo_pos",
+      "agent_name": "Carlo Reyes",
+      "segment": "bookkeepers_kols",
+      "wildcard_suggestion": "Ingest Peddlr/Loyverse CSVs directly into Presyo & DOLE HR Pro to complement free POS instead of fighting it."
+    },
+    {
+      "agent_id": "atty_taxwatch",
+      "agent_name": "Atty. TaxWatch",
+      "segment": "bookkeepers_kols",
+      "wildcard_suggestion": "Mandatory Pre-Export 'Lawyer / CPA Handoff Gate' highlighting UPL/SDT/PAN/Notary boundaries."
+    },
+    {
+      "agent_id": "tito_bong",
+      "agent_name": "Tito Bong",
+      "segment": "sari_sari_retail",
+      "wildcard_suggestion": "Zero-TIN / Summary-Only Anonymous Mode for Singil Utang, Kontrata Legal & Permiso LGU."
+    },
+    {
+      "agent_id": "gem_diy",
+      "agent_name": "Gem DIY",
+      "segment": "online_sellers",
+      "wildcard_suggestion": "Publish an honest 'Don't Pay Us for Captions' table showing exact ChatGPT failure modes on PH centavo math & SSS brackets."
+    },
+    {
+      "agent_id": "aling_rosa",
+      "agent_name": "Aling Rosa",
+      "segment": "sari_sari_retail",
+      "wildcard_suggestion": "Pre-Checkout 'Peso Saved / Recovered Calculator' Preview showing exact leaked/collectible pesos before QR Ph checkout."
+    },
+    {
+      "agent_id": "kuya_jun_cpa",
+      "agent_name": "Kuya Jun, CPA",
+      "segment": "bookkeepers_kols",
+      "wildcard_suggestion": "AGT_ALPHALIST_EAFS — BIR 1604C/1604E Alphalist .DAT Validator & eAFS PDF Binder Splitter."
+    },
+    {
+      "agent_id": "ate_mildred",
+      "agent_name": "Ate Mildred",
+      "segment": "bookkeepers_kols",
+      "wildcard_suggestion": "AGT_BIR_CLOSURE_RETIREMENT — Business Closure & RDO 1905/LGU Retirement Pack."
+    },
+    {
+      "agent_id": "marco_fintech",
+      "agent_name": "Marco Fintech",
+      "segment": "bookkeepers_kols",
+      "wildcard_suggestion": "AGT_QRPH_RECON_SETTLEMENT — PayMongo/Maya/Grab Payout & MDR Reconciler."
+    },
+    {
+      "agent_id": "vc_patricia",
+      "agent_name": "Patricia Lim",
+      "segment": "bookkeepers_kols",
+      "wildcard_suggestion": "AGT_LOAN_READINESS_PASSPORT — Lender-Verified MSME Credit Dossier with rollforward & AR aging."
+    },
+    {
+      "agent_id": "boom_lending",
+      "agent_name": "Boom Lending",
+      "segment": "bookkeepers_kols",
+      "wildcard_suggestion": "AGT_DSCR_CASHFLOW_STRESS — Borrower DSCR & 13th-Month Cash Stress Simulator."
+    }
+  ]
+}

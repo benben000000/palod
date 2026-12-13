@@ -1,0 +1,102 @@
+[
+  {
+    "agent_id": "kuya_jun_cpa",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.78,
+    "adopt_prob": 86,
+    "share_prob": 70,
+    "retention_prob": 82,
+    "internal_thought": "Palod actually shipped the exact practitioner fixes we asked for: isolated multi-TIN client workspaces, 5,000-row CSV batch mode, explicit Non-CAS disclaimer, RA 10173 Data Delete, and ocr_verified vs user_edited provenance flags. That flips this from an emergency quarter-end hack into a permanent intake SOP for my Cebu firm. One caveat I still have to enforce with my juniors: always filter and re-check every user_edited row so clients don't manually override disallowed ORs back into claimable input VAT.",
+    "posts": [
+      {
+        "platform": "LinkedIn",
+        "action_type": "comment",
+        "reply_to_post_id": 69,
+        "content": "Credit where it's due—Palod actually listened and shipped isolated multi-TIN workspaces, 5,000-row CSV batching, explicit Non-CAS disclaimers, RA 10173 Data Delete, and ocr_verified vs user_edited provenance flags. That makes it viable as our firm's standard pre-accounting intake tool. Practitioners still need to audit any user_edited overrides before tax filing, of course, but this cuts junior shoebox prep dramatically.",
+        "upvotes": 74,
+        "downvotes": 2,
+        "sentiment": 0.65
+      }
+    ]
+  },
+  {
+    "agent_id": "ate_mildred",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.74,
+    "adopt_prob": 90,
+    "share_prob": 15,
+    "retention_prob": 80,
+    "internal_thought": "Sobrang laking ginhawa ng hiwalay na multi-TIN client workspaces plus 72h/7-day rollover—hindi na naghahalo yung Cash/AP balances ng 15 kong kliyente sa Caloocan, at hindi na rin nasasayang yung natitirang credits pagkatapos ng isang gabi! Pero may bago akong inaalala: sana yung bayad ay nasa iisang practitioner credit wallet lang at hindi per-client workspace subscription, kasi kung sisingilin per TIN baka kainin naman yung ₱1,000/qtr fee ko.",
+    "posts": [
+      {
+        "platform": "Facebook Group",
+        "action_type": "comment",
+        "reply_to_post_id": 49,
+        "content": "Update po: malaking tulong yung hiwalay na multi-TIN workspaces at 72h/7-day rollover—hindi na naghahalo yung balances ng iba't ibang tindahan at hindi agad napapanis ang load. Isang tanong na lang para sa mga bookkeeper: iisang credit wallet lang ba ang gamit sa lahat ng client folders, o may hiwalay na bayad per TIN workspace?",
+        "upvotes": 41,
+        "downvotes": 0,
+        "sentiment": 0.45
+      }
+    ]
+  },
+  {
+    "agent_id": "marco_fintech",
+    "adoption_state": "AWARE",
+    "trust_score": 0.58,
+    "adopt_prob": 42,
+    "share_prob": 65,
+    "retention_prob": 40,
+    "internal_thought": "Smart execution shipping QR Ph primary checkout (~1.0% MDR) alongside 72h/7-day sachet passes and credit rollover—that directly kills the ₱15 PayMongo e-wallet fee floor AND stops the 24h expiry rage. Margin math now survives ₱50–₱150 tickets. Still keeping a sharp eye on one stubborn PH UX hurdle: single-phone Android users still fumble QR Ph screenshot-and-upload flows compared to 1-tap GCash deep-linking, so checkout conversion rate is the metric to watch.",
+    "posts": [
+      {
+        "platform": "X/Twitter",
+        "action_type": "comment",
+        "reply_to_post_id": 50,
+        "content": "Respect the shipping speed from @PalodPH: moving primary checkout to QR Ph (~1.0% MDR) + adding 72h/7-day rollover fixes both the ₱15 e-wallet fee floor and the 24h expiry backlash. Unit economics actually pencil out now. Next bottleneck to watch in PH mobile UX: single-device QR Ph save-image/upload friction vs stubborn 1-tap GCash habits—let's see checkout completion rates hold up.",
+        "upvotes": 63,
+        "downvotes": 1,
+        "sentiment": 0.25
+      }
+    ]
+  },
+  {
+    "agent_id": "vc_patricia",
+    "adoption_state": "AWARE",
+    "trust_score": 0.66,
+    "adopt_prob": 55,
+    "share_prob": 60,
+    "retention_prob": 58,
+    "internal_thought": "Rare to see an early-stage PH SaaS team diagnose feedback and ship QR Ph, credit rollover, multi-TIN isolation, and audit provenance this cleanly inside 30 days. That de-risks the B2B2C practitioner wedge and unit economics bleed. Two commercial questions left for an IC memo: (1) what's the pricing sweet spot between ₱50 micro-load and a higher-ARPU multi-TIN bookkeeper tier, and (2) how does live Gemini 2.5 Flash OCR accuracy hold up under 5,000-row and crumpled thermal loads in production?",
+    "posts": [
+      {
+        "platform": "LinkedIn",
+        "action_type": "comment",
+        "reply_to_post_id": 51,
+        "content": "Impressive ship velocity from Palod—QR Ph (~1.0% MDR), 72h/7-day rollover, multi-TIN client isolation, and ocr_verified provenance address almost every Week 2 structural risk. Now the real Series-Seed diligence begins: (1) finding the ARPU sweet spot between ₱50 pa-load entry and multi-TIN practitioner packs, and (2) tracking live Gemini OCR precision & COGS on messy thermal receipts at scale.",
+        "upvotes": 68,
+        "downvotes": 1,
+        "sentiment": 0.40
+      }
+    ]
+  },
+  {
+    "agent_id": "boom_lending",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.65,
+    "adopt_prob": 68,
+    "share_prob": 45,
+    "retention_prob": 62,
+    "internal_thought": "Isolated multi-TIN workspaces plus immutable ocr_verified vs user_edited provenance flags on .XLSX and .JSON exports directly solve our two biggest fraud concerns—commingled bookkeeper ledgers and silent revenue padding. Combined with 7-day rollover encouraging steadier bookkeeping, we can actually run a shadow MSME underwriting pilot on consenting borrowers. Last gap to close: borrowers could still edit a downloaded .XLSX locally before emailing it to us, so we'll want a signed JSON hash or direct read-only lender share link.",
+    "posts": [
+      {
+        "platform": "LinkedIn",
+        "action_type": "comment",
+        "reply_to_post_id": 73,
+        "content": "The new ocr_verified vs user_edited provenance flags on .XLSX/.JSON alongside isolated multi-TIN workspaces are a major unlock for MSME credit scoring—we can finally separate verified receipt/POS telemetry from manual adjustments and avoid commingled ledgers. We're ready to test this in a shadow underwriting pilot; adding a signed export hash or direct read-only lender link would seal post-download tampering too.",
+        "upvotes": 44,
+        "downvotes": 0,
+        "sentiment": 0.50
+      }
+    ]
+  }
+]

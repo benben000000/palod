@@ -1,0 +1,102 @@
+[
+  {
+    "agent_id": "chef_marco",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.80,
+    "adopt_prob": 92,
+    "share_prob": 72,
+    "retention_prob": 88,
+    "internal_thought": "Finally! The 1-tap Palengke / Informal Cash tag solved my biggest daily headache—40 wet-market slips go straight into kitchen COGS tally without throwing false VAT warnings, separate from our formal meat/packaging Sales Invoices. Plus the 7-day pass with credit rollover means my unused Akinse credits roll cleanly to Katapusan. Now my GrabFood CSV, Sweldo overnight DTRs, and palengke COGS all live in one flow. Just have to prep for VAT registration since my ₱3M gauge is already warning me.",
+    "posts": [
+      {
+        "platform": "facebook",
+        "action_type": "post",
+        "reply_to_post_id": null,
+        "content": "Solid yung bagong update ng Palod para sa mga food business. Yung 1-tap 'Palengke / Informal Cash' tag, diretso na sa COGS tally yung 40 daily market slips ko nang hindi nag-e-error sa VAT alerts. Tapos with the 7-day pass + credit rollover, hindi na nasasayang unused credits ko from Akinse to Katapusan Sweldo!",
+        "upvotes": 64,
+        "downvotes": 2,
+        "sentiment": 0.72
+      }
+    ]
+  },
+  {
+    "agent_id": "dra_camille",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.81,
+    "adopt_prob": 90,
+    "share_prob": 65,
+    "retention_prob": 86,
+    "internal_thought": "The 7-day pass + credit rollover completely fixed our clinic bottleneck—my receptionist can now scan dental lab invoices in batches between patient check-ins without panicking over a 24h cutoff. Even better is the RA 10173 'Delete Uploaded Files After Export' button and clear Non-CAS Working-Paper banner: once I export the 8-sheet .XLSX to my ₱5k/mo retainer bookkeeper, we wipe the raw clinic receipt images right away. Best of both worlds.",
+    "posts": [
+      {
+        "platform": "facebook",
+        "action_type": "reply",
+        "reply_to_post_id": 47,
+        "content": "Update kay @aling_rosa at sa mga clinic owners: may 7-day pass + credit rollover na sila, so hindi na na-cut off yung receptionist ko mid-afternoon! Plus may 1-click 'Delete Uploaded Files After Export' na for RA 10173 privacy—pagka-send ng .XLSX sa retainer bookkeeper namin, burado agad raw receipt photos.",
+        "upvotes": 59,
+        "downvotes": 1,
+        "sentiment": 0.68
+      }
+    ]
+  },
+  {
+    "agent_id": "kuya_rodel",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.36,
+    "adopt_prob": 32,
+    "share_prob": 12,
+    "retention_prob": 28,
+    "internal_thought": "Hindi pa rin ako bilib sa mga app, pero pinakita ng anak ko yung 'Delete Uploaded Files After Export' button at yung 7-day pass. Pumayag akong subukan niya yung 7-day test strictly para lang i-check kung valid sa RA 11976 yung mga supplier Sales Invoices namin sa hardware—pero bawal i-upload yung handwritten carbon DRs at cash sales ledger ko. Pag sumablay o nagka-aberya, tigil agad.",
+    "posts": [
+      {
+        "platform": "facebook",
+        "action_type": "reply",
+        "reply_to_post_id": 45,
+        "content": "Update lang @tito_bong—nakita ng anak ko na may 'Delete Uploaded Files After Export' na raw at 7-day pass. Pinayagan ko siyang mag-testing sa supplier Sales Invoices lang ng hardware para iwas penalty sa RA 11976, pero hindi ko pa rin ipapapasok yung carbon DRs at cash ledger namin. Bantay-sarado pa rin.",
+        "upvotes": 28,
+        "downvotes": 3,
+        "sentiment": -0.15
+      }
+    ]
+  },
+  {
+    "agent_id": "ms_tanya",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.22,
+    "adopt_prob": 3,
+    "share_prob": 28,
+    "retention_prob": 4,
+    "internal_thought": "Saw the changelog: 7-day passes, privacy delete, 5,000-row CSVs, and palengke tags. Still ZERO support for pure percentage commission, tiered service rates, or pooled GCash tips in Sweldo. For a 3-branch nail lounge with 19 techs on commission, Palod remains completely unusable for payroll.",
+    "posts": [
+      {
+        "platform": "reddit",
+        "action_type": "post",
+        "reply_to_post_id": null,
+        "content": "Checked Palod's latest v1.1 updates—maganda yung 7-day pass at privacy delete for retail/clinics, pero Sweldo STILL doesn't support pure percentage commissions or pooled tips split. Hard pass pa rin for salons, spas, and nail lounges. Stuck with our multi-branch Excel sheets.",
+        "upvotes": 36,
+        "downvotes": 1,
+        "sentiment": -0.62
+      }
+    ]
+  },
+  {
+    "agent_id": "engr_dennis",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.56,
+    "adopt_prob": 64,
+    "share_prob": 30,
+    "retention_prob": 58,
+    "internal_thought": "Sweldo is still a non-starter for our Laguna subcon—walang maayos na tracker para sa site vale/cash advances ng mga tao at sa delayed client Form 2307s. Pero with the 7-day pass, 5,000-row CSV limit, and Delete Files After Export, sulit na gamitin ang Resibo purely to screen our monthly cement/rebar supplier Sales Invoices bago mag-2550Q VAT filing. Half-user lang ako: Resibo yes, Sweldo no.",
+    "posts": [
+      {
+        "platform": "facebook",
+        "action_type": "post",
+        "reply_to_post_id": null,
+        "content": "Fair review sa bagong update: gagamitin ko na regularly yung Resibo with the 7-day pass + Delete Files After Export strictly para sa 2550Q supplier invoice screening namin (laking tulong laban sa invalid ORs). Pero sa Sweldo, pass pa rin ako—wala pa ring solusyon sa construction site vale/cash advances at delayed client Form 2307.",
+        "upvotes": 33,
+        "downvotes": 1,
+        "sentiment": 0.22
+      }
+    ]
+  }
+]

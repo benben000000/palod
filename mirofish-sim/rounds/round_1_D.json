@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "carlo_pos",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.18,
+    "adopt_prob": 4,
+    "share_prob": 78,
+    "retention_prob": 5,
+    "internal_thought": "Peddlr and Lista PH give inventory, utang tracking, and basic P&L 100% free forever. ₱50/24h is completely disconnected from micro sari-sari margins.",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "Real talk sa mga kapwa tindahan at MSMEs: bakit kayo magbabayad ng ₱50 para sa 24 hours sa Palod kung yung Peddlr at Lista PH ay 100% LIBRE FOREVER?! Sa sari-sari store, ₱2 lang tubo sa isang de-lata—tapos magtatapon ka ng ₱50 araw-araw na may 24-hour expiration pa yung credits?! Kung nag-compute ka, ₱1,500/month din yan kung araw-araw mo gagamitin. Huwag magpabudol sa 'sachet' gimmick.", "upvotes": 84, "downvotes": 9, "sentiment": -0.82}]
+  },
+  {
+    "agent_id": "atty_taxwatch",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.22,
+    "adopt_prob": 3,
+    "share_prob": 81,
+    "retention_prob": 6,
+    "internal_thought": "Palod is not a BIR-accredited CAS, cannot file eBIRForms/eFPS, and raises Data Privacy Act (RA 10173) questions on TIN/payroll storage.",
+    "posts": [{"platform": "FB Page", "action_type": "POST", "reply_to_post_id": null, "content": "PSA para sa mga freelancers, bookkeepers, at MSMEs na nakikita ang bagong 'Palod' app: Mag-ingat sa false sense of compliance. Unang-una, Palod is NOT a BIR-accredited Computerized Accounting System (CAS) at hindi ito makakapag-file directly sa eBIRForms o eFPS. Pangalawa, under the Data Privacy Act (RA 10173), siguraduhin muna kung sino ang Data Protection Officer at saan naka-store ang mga resibo, TIN, at payroll data niyo. Spreadsheet export is NOT BIR compliance.", "upvotes": 112, "downvotes": 11, "sentiment": -0.76}]
+  },
+  {
+    "agent_id": "tito_bong",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.12,
+    "adopt_prob": 2,
+    "share_prob": 89,
+    "retention_prob": 3,
+    "internal_thought": "Pay via GCash/Maya KYC name tapos i-scan lahat ng totoong benta at resibo sa cloud? Baka may link sa BIR tax-mapping!",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "Naku mga bossing sa Caloocan at Divisoria, huwag basta-basta mag-upload ng mga resibo at benta niyo diyan sa Palod na yan!! Think about it: bayad ka via GCash/Maya (verified KYC pangalan mo!), tapos lahat ng resibo at kita ng tindahan mo ipapabasa mo sa internet?! Baka may link yan sa BIR tax-mapping o Oplan Kandado! Stick to notebook at calculator mga boss, iwas sakit ng ulo!", "upvotes": 137, "downvotes": 16, "sentiment": -0.91}]
+  },
+  {
+    "agent_id": "gem_diy",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.24,
+    "adopt_prob": 5,
+    "share_prob": 85,
+    "retention_prob": 8,
+    "internal_thought": "Users can snap receipt photos into free ChatGPT or Gemini and paste into Google Sheets for ₱0 with zero expiration.",
+    "posts": [{"platform": "TikTok", "action_type": "POST", "reply_to_post_id": null, "content": "STOP paying ₱50 for AI receipt scanners!! Libre lang sa ChatGPT + Google Sheets yan guys, huwag kayo magbayad ng ₱50 sa Palod na 24 hours lang nag-eexpire agad! Watch my pinned tutorial: picturan niyo lang yung lukot na resibo, i-upload sa ChatGPT Free, i-type 'convert to table with date, vendor, amount', tapos copy-paste sa Google Sheets. ₱0 gastos, walang 24-hour timer!", "upvotes": 219, "downvotes": 18, "sentiment": -0.79}]
+  },
+  {
+    "agent_id": "aling_rosa",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.36,
+    "adopt_prob": 35,
+    "share_prob": 72,
+    "retention_prob": 14,
+    "internal_thought": "Binili ko ₱50 kagabi 10 PM, nakapag-scan lang ng 8 resibo bago antukin. Sobrang busy kanina, expired na yung natira kong 52 credits mamaya—sayang ₱43 ko!",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "Budol feel pala yung 24-hour promo ng Palod. Bumili ako kagabi ng 10 PM out of curiosity kasi ₱50 lang naman for 60 credits. Nakapag-scan ako ng 8 resibo (8 credits), tapos inantok na ako. Paggising ko kaninang umaga hanggang hapon sobrang daming customer at delivery dito sa Pasay—yung natira kong 52 CREDITS ay mag-eexpire na mamayang 10 PM!! Parang unli-load trap lang, never again sa 24h expiry, nakaka-pressure!", "upvotes": 96, "downvotes": 7, "sentiment": -0.74}]
+  }
+]

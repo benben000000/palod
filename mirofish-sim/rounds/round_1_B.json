@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "ate_bea",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.61,
+    "adopt_prob": 58,
+    "share_prob": 42,
+    "retention_prob": 48,
+    "internal_thought": "₱270k/mo na ako sa TikTok Shop at Shopee, meaning lagpas ₱3.2M annualized—kabado ako sa ₱3M VAT cliff baka bigla akong ma-audit. Pero 1,000 CSV rows per batch? Pag payday sale halos 900+ orders agad.",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "May nakapag-try na ba nitong Palod? ₱50 lang daw for 24 hrs via GCash (60 credits) tapos may TikTok/Shopee CSV to 8-sheet XLSX + ₱3M VAT cliff tracker. As someone na nasa ₱270k/mo gross na, nakakakaba yung VAT threshold kaya gusto ko i-test tonight pang-check ng Q4 numbers—pero hanggang 1,000 CSV rows lang daw per upload?", "upvotes": 19, "downvotes": 2, "sentiment": 0.35}]
+  },
+  {
+    "agent_id": "jomar",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.30,
+    "adopt_prob": 16,
+    "share_prob": 22,
+    "retention_prob": 18,
+    "internal_thought": "Bakit ako magbabayad ng ₱50 every 24 hours kung libre lang naman ChatGPT at Canva? Pang-ukay live selling ko ₱85k/mo lang, manual GCash at J&T lang kami.",
+    "posts": [{"platform": "TikTok", "action_type": "COMMENT", "reply_to_post_id": null, "content": "Wait lang ₱50 para sa AI captions at tracker na may 24-hour expiry? Free ChatGPT + Canva + Google Sheets ₱0 lang ginagawa na yan ng ukay store namin. Unless kaya niyan mag-reply sa mga 'mine' sa live, hard pass muna lol.", "upvotes": 34, "downvotes": 7, "sentiment": -0.45}]
+  },
+  {
+    "agent_id": "clarisse",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.33,
+    "adopt_prob": 14,
+    "share_prob": 35,
+    "retention_prob": 12,
+    "internal_thought": "2,500+ orders a month kami sa Shopee Mall at ₱1.45M/mo gross under 12% VAT. 1,000 CSV rows and 30 files cap? Hindi uubra sa monthly reconciliation namin—stay sa JuanTax.",
+    "posts": [{"platform": "FB Group", "action_type": "POST", "reply_to_post_id": null, "content": "PSA sa mga medium/Shopee Mall sellers na nagtatanong about Palod: cute yung ₱50 tingi pricing for sari-sari or micro-sellers, pero kung nasa 2,500+ orders/mo kayo tulad namin, hit agad kayo sa 1,000 CSV rows at 30-file cap. Hindi rin siya nagfa-file directly ng 2550Q/SLSP sa BIR. Stick with JuanTax + proper accountant if VAT-registered na.", "upvotes": 41, "downvotes": 3, "sentiment": -0.40}]
+  },
+  {
+    "agent_id": "coach_renz",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.29,
+    "adopt_prob": 18,
+    "share_prob": 30,
+    "retention_prob": 15,
+    "internal_thought": "I already pay ₱2,499/yr for Taxumo at diretso na siyang nag-fa-file ng BIR 1701Q at 1701A ko online. Palod doesn't submit directly to BIR.",
+    "posts": [{"platform": "X/Twitter", "action_type": "POST", "reply_to_post_id": null, "content": "Saw the new Palod ₱50/24hr AI bookkeeping launch. Honest take for PH freelancers on 8% flat rate: nice na may RA 11976 check & balanced trial balance XLSX, pero NO direct BIR 1701Q filing. I pay ₱2,499/yr for Taxumo and it actually files for me. Paying per-24h just for spreadsheet prep feels redundant if you only have 3-5 Upwork invoices/mo.", "upvotes": 27, "downvotes": 5, "sentiment": -0.35}]
+  },
+  {
+    "agent_id": "kuya_migs",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.50,
+    "adopt_prob": 52,
+    "share_prob": 75,
+    "retention_prob": 38,
+    "internal_thought": "Maganda yung hook na ₱50 GCash / zero subscription—pero duda ako sa OCR accuracy sa gusot na thermal receipts at kung bitin yung 1,000 CSV row cap + 24-hour expiry.",
+    "posts": [{"platform": "TikTok", "action_type": "POST", "reply_to_post_id": null, "content": "SULIT O BUDOL? Daming nagpapareview nitong bagong 'Palod' — ₱50 lang daw for 24 hours (60 credits, GCash/Maya, walang subscription). Claims: Resibo OCR to balanced Trial Balance + 8-sheet Excel, Benta captions, at Sweldo payroll. Red flags ko agad bago i-test: may 24h timer yung credits, 1,000 CSV row cap, at di siya diretso nagfa-file sa BIR. Drop niyo mga gusto niyong i-stress test ko mamaya!", "upvotes": 142, "downvotes": 11, "sentiment": 0.10}]
+  }
+]

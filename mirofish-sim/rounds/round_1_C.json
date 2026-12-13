@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "chef_marco",
+    "adoption_state": "TRIAL_PENDING",
+    "trust_score": 0.58,
+    "adopt_prob": 62,
+    "share_prob": 35,
+    "retention_prob": 48,
+    "internal_thought": "₱50 for 60 credits is cheaper than one order of liempo, so low risk to test on payday. Worry is Sweldo OCR reading ballpen logbooks for 10PM-6AM prep crew plus 24h expiry.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": null, "content": "Sakto ₱50 lang via GCash, pang-testing lang sa cutoff ng 6 staff ko sa QC. Tanong ko lang bago mag-load—nababasa ba ng Sweldo yung sulat-kamay na overnight DTR (10pm-6am) tapos automatic na ba yung 10% night diff? Baka mamaya masayang lang yung 24h credits pag sablay sa overtime.", "upvotes": 14, "downvotes": 1, "sentiment": 0.25}]
+  },
+  {
+    "agent_id": "dra_camille",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.44,
+    "adopt_prob": 14,
+    "share_prob": 12,
+    "retention_prob": 25,
+    "internal_thought": "Between root canals, I don't have 45 mins to snap receipts just to save bookkeeping. I pay ₱5,000/month retainer for BIR liability peace of mind.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": null, "content": "Interesting for micro-shops, pero for a VAT-registered dental clinic with 8 staff, hindi ba risky iasa sa ₱50 AI yung RA 11976 compliance? I pay ₱5k/mo sa retainer bookkeeper namin for peace of mind—walang oras mag-pictorial ng resibo in between surgeries, at siya rin humaharap pag may BIR audit.", "upvotes": 22, "downvotes": 2, "sentiment": -0.35}]
+  },
+  {
+    "agent_id": "kuya_rodel",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.29,
+    "adopt_prob": 6,
+    "share_prob": 5,
+    "retention_prob": 10,
+    "internal_thought": "Malabo na mata ko sa maliit na screen, carbon-copy Delivery Receipts sa hardware nababasa ng ulan, at ayoko ng 24h expiry.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": null, "content": "Pass muna diyan. Puro app, pag nag-hang o nawalan ng signal sa bodega tengga negosyo. Tsaka malalabong carbon DR gamit namin sa hardware, hindi yan mabibasa ng camera. Mas tiwala pa rin ako sa ballpen at columnar book, walang expiration.", "upvotes": 19, "downvotes": 3, "sentiment": -0.65}]
+  },
+  {
+    "agent_id": "ms_tanya",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.38,
+    "adopt_prob": 18,
+    "share_prob": 28,
+    "retention_prob": 20,
+    "internal_thought": "With 19 nail techs across 3 branches, almost all are on percentage commission + GCash tips. Sweldo assumes fixed daily-rate DTR.",
+    "posts": [{"platform": "Reddit PH", "action_type": "COMMENT", "reply_to_post_id": null, "content": "Checked Palod's Sweldo feature for our 3-branch nail lounge (19 staff). Mukhang pang fixed daily-rate DTR lang siya—walang support for pure percentage commission + tips split na standard sa salons/spas. Sayang, okay sana yung 2-up PDF payslips kung may commission-based computation.", "upvotes": 31, "downvotes": 1, "sentiment": -0.50}]
+  },
+  {
+    "agent_id": "engr_dennis",
+    "adoption_state": "AWARE",
+    "trust_score": 0.45,
+    "adopt_prob": 26,
+    "share_prob": 18,
+    "retention_prob": 30,
+    "internal_thought": "Our headache is tracking 2% EWT Form 2307 certificates from general contractors and deducting messy site cash advances (vale).",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": null, "content": "Tanong lang sa nakapag-try ng Resibo at Sweldo: kaya ba nito mag-track ng BIR Form 2307 (2% EWT from clients) at mag-bawas ng cash advance/vale ng mga tao sa site payroll? Kung pang-simpleng sari-sari receipts lang, baka kulang pa sa setup ng construction subcon.", "upvotes": 16, "downvotes": 0, "sentiment": -0.10}]
+  }
+]

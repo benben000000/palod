@@ -1,0 +1,147 @@
+[
+  {
+    "agent_id": "kuya_jun_cpa",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.81,
+    "adopt_prob": 88,
+    "share_prob": 72,
+    "retention_prob": 85,
+    "internal_thought": "Day 60 check-in: Palod is now locked into my Cebu firm's pre-accounting intake SOP for our messier e-com and clinic clients. Single-batch SMB pricing around ₱99/7d feels fair to pass on to clients, and for my firm's 35-client Multi-TIN Practitioner Wallet, I can easily justify ₱1,000–₱1,500/month if all client folders draw from ONE shared pool of non-expiring credits. Try to charge me ₱199 per client TIN seat, though, and I go straight back to Taxumo/JuanTax + junior encoders.",
+    "posts": [
+      {
+        "platform": "LinkedIn",
+        "action_type": "comment",
+        "reply_to_post_id": 101,
+        "content": "Here is the CPA firm ARPU answer, @vc_patricia: keep a ₱99 7-day pass for solo SMBs, and launch a ₱999–₱1,500/mo Multi-TIN Practitioner Wallet where all 25–35 client workspaces draw from one shared non-expiring credit pool. That replaces 15+ hours of junior shoebox encoding. Just don't price it per-TIN seat—practitioners will revolt if each dormant micro client triggers a subscription.",
+        "upvotes": 82,
+        "downvotes": 1,
+        "sentiment": 0.65
+      }
+    ],
+    "pricing_vote": {
+      "too_cheap_php": 40,
+      "bargain_php": 99,
+      "getting_expensive_php": 199,
+      "too_expensive_php": 350,
+      "preferred_model": "magic_no_expiry_credits",
+      "max_monthly_spend_php": 1500,
+      "rationale": "Single SMB batch pass sweet spot is ₱99 (vs ₱40 feeling unreliable and ₱350+ exceeding casual willingness). For a 35-client Cebu CPA firm, a shared Multi-TIN Practitioner Wallet up to ₱1,500/mo with non-expiring credits yields clear ROI over junior encoding labor, provided there are no per-TIN seat fees."
+    }
+  },
+  {
+    "agent_id": "ate_mildred",
+    "adoption_state": "HABITUAL",
+    "trust_score": 0.77,
+    "adopt_prob": 92,
+    "share_prob": 18,
+    "retention_prob": 86,
+    "internal_thought": "Day 60 na at ito na talaga ang sikreto ng Caloocan bookkeeping desk ko—₱1,000/qtr pa rin ang singil ko sa 58 micro stores ko, at sobrang bilis matapos gamit ang hiwalay na multi-TIN folders. Kayang-kaya ko magbayad ng ₱400 hanggang ₱600/buwan sa iisang shared practitioner credit wallet (lalo na kung non-expiring magic credits kasi paiba-iba magbagsak ng resibo ang mga tindahan). Pero kapag ginawa nilang per-TIN workspace ang bayad, lugi ako at babalik na lang sa mano-manong Excel.",
+    "posts": [
+      {
+        "platform": "Facebook Group",
+        "action_type": "comment",
+        "reply_to_post_id": 99,
+        "content": "Day 60 feedback para sa mga kapwa bookkeeper: basta iisang shared credit wallet lang ang nagpapatakbo sa lahat ng client TIN folders (walang per-client monthly fee), sulit na sulit kahit ₱75–₱100 per batch o ₱500–₱600/month bulk load. Pero kung per-TIN workspace ang singil, hindi kaya ng ₱1,000/qtr micro-store budget.",
+        "upvotes": 49,
+        "downvotes": 0,
+        "sentiment": 0.50
+      }
+    ],
+    "pricing_vote": {
+      "too_cheap_php": 30,
+      "bargain_php": 75,
+      "getting_expensive_php": 150,
+      "too_expensive_php": 250,
+      "preferred_model": "magic_no_expiry_credits",
+      "max_monthly_spend_php": 600,
+      "rationale": "At ₱75 per batch pass (or bulk shared wallet up to ₱600/month across 15–20 active micro-store folders), margins on ₱1,000/qtr Caloocan bookkeeping fees stay huge. Non-expiring magic credits prevent waste between irregular shoebox drop-offs; per-TIN seat subscriptions would trigger immediate churn."
+    }
+  },
+  {
+    "agent_id": "marco_fintech",
+    "adoption_state": "AWARE",
+    "trust_score": 0.64,
+    "adopt_prob": 45,
+    "share_prob": 68,
+    "retention_prob": 50,
+    "internal_thought": "Day 60 unit-econ check: switching primary checkout to QR Ph (~1.0% MDR) saved Palod from the ₱15 GCash/Maya fee floor, dropping rail cost to ~₱1 on a ₱99 checkout. Still, ₱50 sachets remain dangerously thin in absolute gross profit once you deduct Gemini 2.5 Flash tokens, Supabase storage, and support. ₱99–₱129 on a 7-day pass via QR Ph is the true minimum viable ticket where contribution margin stays healthy, even accounting for occasional GCash fallback.",
+    "posts": [
+      {
+        "platform": "X/Twitter",
+        "action_type": "comment",
+        "reply_to_post_id": 101,
+        "content": "Day 60 unit-economics benchmark for @vc_patricia: QR Ph (~1.0% MDR) successfully killed the ₱15 fee-floor bleed, but ₱50 tickets still leave razor-thin absolute margin after Gemini Flash tokens + infra. Minimum viable ticket price is ₱99–₱129 on a 7-day sachet via QR Ph—gives ~75%+ gross margin while staying firmly in Filipino 'pa-load' psychology.",
+        "upvotes": 71,
+        "downvotes": 2,
+        "sentiment": 0.35
+      }
+    ],
+    "pricing_vote": {
+      "too_cheap_php": 49,
+      "bargain_php": 99,
+      "getting_expensive_php": 179,
+      "too_expensive_php": 299,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 400,
+      "rationale": "At ₱49, even QR Ph's ~1.0% MDR leaves insufficient absolute peso gross profit after multimodal Gemini inference and cloud overhead. ₱99–₱129 over 7 days hits the minimum viable unit-economic floor with healthy contribution margin without triggering subscription resistance."
+    }
+  },
+  {
+    "agent_id": "vc_patricia",
+    "adoption_state": "AWARE",
+    "trust_score": 0.71,
+    "adopt_prob": 60,
+    "share_prob": 62,
+    "retention_prob": 64,
+    "internal_thought": "Day 60 Series-Seed IC Verdict: Palod solved four hard things fast—(1) deterministic TypeScript centavo math + RA 11976 compliance won real CPA trust, (2) QR Ph + 7d rollover fixed unit-econ bleed & 24h expiry churn, (3) Multi-TIN workspaces uncovered a massive B2B2C bookkeeper/CPA wedge, and (4) ocr_verified provenance opened fintech underwriting pull. Remaining moat & G2M risks: don't get dragged into fighting Peddlr's free POS tier for pure-cash sari-sari; double down on B2B2C CPA/bookkeeper shared wallets (₱999–₱1,500/mo ARPU) + E-Com/Sweldo employers, and watch live Gemini OCR COGS.",
+    "posts": [
+      {
+        "platform": "LinkedIn",
+        "action_type": "comment",
+        "reply_to_post_id": 98,
+        "content": "Day 60 Series-Seed IC takeaway: Palod won't beat Peddlr's free tier on casual cash sari-sari—and shouldn't try. Their real moat is deterministic RA 11976 double-entry + ocr_verified provenance powering a B2B2C wedge: CPAs (@kuya_jun_cpa), bookkeepers, E-Com sellers, and Sweldo employers. Anchor solo SMBs at ₱99–₱149 (7d) and monetize practitioners via ₱999–₱1,500/mo shared Multi-TIN wallets.",
+        "upvotes": 89,
+        "downvotes": 1,
+        "sentiment": 0.55
+      }
+    ],
+    "pricing_vote": {
+      "too_cheap_php": 50,
+      "bargain_php": 99,
+      "getting_expensive_php": 199,
+      "too_expensive_php": 349,
+      "preferred_model": "7d_sachet",
+      "max_monthly_spend_php": 1500,
+      "rationale": "Series-Seed IC sweet spot pairs a ₱99–₱149 7-day SMB entry tier (clearing QR Ph & AI COGS hurdles while dodging Peddlr's free-tier trap) with a ₱999–₱1,500/mo B2B2C Practitioner Wallet for CPAs and bookkeepers to lift blended ARPU and dampen quarterly seasonality."
+    }
+  },
+  {
+    "agent_id": "boom_lending",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.75,
+    "adopt_prob": 78,
+    "share_prob": 50,
+    "retention_prob": 76,
+    "internal_thought": "Day 60 shadow pilot verdict: We ran 40 consenting E-Com and small-employer loan applicants through Palod's Profile Rollforward (Cash/AR/AP) + Sweldo payroll exports. Having ocr_verified vs user_edited provenance flags cut our manual bank-statement reconciliation time by ~60% and caught 4 borrowers whose user_edited cash sales exceeded 35% of ledger rows! This data has genuine underwriting alpha—we're ready to subsidize borrower packs or pay up to ₱2,500/mo for verified borrower ledger pulls once cryptographically signed export hashes ship.",
+    "posts": [
+      {
+        "platform": "LinkedIn",
+        "action_type": "comment",
+        "reply_to_post_id": 102,
+        "content": "Day 60 shadow pilot verdict: across 40 consenting MSME loan applicants, Palod's Profile Rollforward + Sweldo payroll + ocr_verified provenance flags cut underwriting verification time by ~60% and flagged 4 padded applications with heavy user_edited sales ratios. Real credit-scoring alpha here—we're ready to explore subsidized borrower passes or verified ledger API pulls once signed export hashes land.",
+        "upvotes": 56,
+        "downvotes": 0,
+        "sentiment": 0.65
+      }
+    ],
+    "pricing_vote": {
+      "too_cheap_php": 50,
+      "bargain_php": 120,
+      "getting_expensive_php": 250,
+      "too_expensive_php": 450,
+      "preferred_model": "magic_no_expiry_credits",
+      "max_monthly_spend_php": 2500,
+      "rationale": "A verified Profile Rollforward + Sweldo underwriting packet saves over ₱300 in manual credit-analyst verification per borrower, making ₱120 per packet a bargain. Non-expiring credits encourage continuous weekly Cash/AR/AP telemetry, supporting up to ₱2,500/mo in lender-subsidized borrower ledger pulls."
+    }
+  }
+]

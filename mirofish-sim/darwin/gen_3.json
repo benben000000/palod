@@ -1,0 +1,121 @@
+{
+  "gen_num": 3,
+  "codename": "Gen-3 Gamma-Async",
+  "mandate": "Collect >= ₱600 (>= 5 paid buyers) by Hour 168 AND close first sale before Hour 72 using ₱0 tools or get DELETED.",
+  "inherited_rules_count": 9,
+  "strategy_summary": "Async Kaliwaan Payout-Leak Machine: replaced mandatory Google Meet calls with Async Chat + 30s Unlisted Loom + Blurred/Watermarked Preview PNG, shipped Message-1 3-Step Mobile Chrome CSV Export PNG, anchored on ₱1,840 Payout Leak Recovery, and tiered ₱99 / ₱149 / ₱299 Multi-Store VA packs.",
+  "survived": true,
+  "status": "SURVIVED",
+  "death_hour": null,
+  "first_sale_hour": 22,
+  "total_outreach": 116,
+  "total_replies": 37,
+  "free_samples_given": 16,
+  "paid_conversions": 5,
+  "revenue_php": 645,
+  "autopsy_cause": "Escaped Both Darwinian Thresholds (Hr 22 First Sale, 5 Buyers, ₱645 Cash) via Async Kaliwaan & Mobile CSV Unblocking, While Exposing Concierge & Cooldown Ceilings: Replacing mandatory Google Meet calls with Async Chat + 30s Unlisted Loom + Blurred/Watermarked Preview PNG and leading Message 1 with the 3-Step Mobile Chrome CSV Export PNG converted stalled Gen-2 leads by Hour 22 and unlocked anonymous r/taxPH and angry TikTok Shop sellers. However, Gen-3 barely cleared ₱600 (₱645) because (1) r/phclassifieds removed the Day 6 repost under its 7-day cooldown rule, (2) cold LinkedIn VAs rejected ₱299 3-store packs upfront without testing 1 store first, and (3) 11 of 16 custom Loom + Blurred PNG previews (68.8%) were non-paying tire-kickers, creating a heavy manual labor bottleneck.",
+  "what_worked": [
+    "Async Kaliwaan Default (30s Unlisted Loom + Blurred/Watermarked Preview PNG in chat) completely eliminated Google Meet call anxiety and unlocked anonymous Redditors.",
+    "Message-1 3-Step Mobile Chrome CSV Export PNG resolved mobile seller confusion immediately, enabling Hour-22 conversion of a Gen-2 stalled lead.",
+    "TikTok Shop 'kaltas / negative payout' thread captures with a dedicated TikTok Mobile CSV PNG tapped high-urgency seller anger and converted cleanly at ₱99.",
+    "₱149 Full Leak + VAT Cliff + RA 11976 bundle emerged as the highest-margin sweet spot (3 of 5 sales, ₱447 of ₱645 revenue), outperforming ₱99 single checks in total revenue.",
+    "Timestamped RA 10173 file deletion screenshot plus verified personal GCash/QR Ph satisfied async buyer trust without needing live calls."
+  ],
+  "what_failed": [
+    "r/phclassifieds 7-Day Repost Cooldown: Reposting [FOR HIRE] on Day 6 triggered automatic removal, abruptly cutting off Gen-3's highest-intent free inbound channel.",
+    "Concierge Preview Time Sink: Manually recording custom 30s Looms and blurred PNGs for 16 leads resulted in 11 non-paying tire-kickers (68.8% leak), burning hours on zero-revenue previews—especially when variance looked small (<₱300).",
+    "Cold ₱299 3-Store Pack Rejection: Multi-shop LinkedIn VAs refused to commit ₱299 upfront for 3 stores on first contact, insisting on testing 1 store at ₱149 first."
+  ],
+  "survival_laws_for_next_gen": [
+    "AUTOMATE THE BLURRED PREVIEW TO KILL THE CONCIERGE SINK: Stop recording custom 30s Looms for every ₱99 inquiry. Use 1 reusable template Loom + an automated blurred-PNG/masked-summary generator so non-paying tire-kickers cost 10 seconds of compute instead of 15 minutes of human labor.",
+    "RESPECT SUBREDDIT COOLDOWNS & DIVERSIFY THREAD CAPTURE: Treat r/phclassifieds strictly as a once-per-7-day anchor post; generate daily volume from active <24h thread diagnosis (r/ShopeePH, r/taxPH, TikTok comment sections) and direct creator/seller DMs.",
+    "LAND AT ₱149 SINGLE-STORE, EXPAND TO ₱299 MULTI-STORE AFTER DELIVERY: Never pitch ₱299 cold to VAs. Close Store #1 at ₱149 first, then trigger an automatic post-delivery 'Add 2 More Stores for +₱150' upsell right alongside the RA 10173 deletion receipt.",
+    "PRE-QUALIFY MINIMUM ORDER VOLUME BEFORE PREVIEW: Filter out micro-sellers with <30 monthly orders upfront ('Best if you have 30+ orders/month where hidden fee leaks exceed ₱500') so previews don't stall on tiny ₱110 variances."
+  ],
+  "daily_logs": [
+    {
+      "day_num": 1,
+      "hour_mark": 16,
+      "free_tool": "Messenger/Reddit Chat + 3-Step Mobile Chrome CSV PNG + 30s Unlisted Loom + Blurred PNG",
+      "target_persona": "5 Gen-2 stalled leads (call-shy/mobile-stuck) + 15 new warm contacts",
+      "action_taken": "Re-pinged 5 Gen-2 stalled leads with the new No-Call Async Kaliwaan offer and 3-Step Mobile Chrome CSV Export PNG, plus sent 15 warm Shopee/TikTok intros (₱99/₱149).",
+      "exact_copy": "Update lang: zero calls na! Hindi na kailangan mag-Google Meet or laptop. Eto 3-step Mobile Chrome PNG para ma-export yung Zero-PII Shopee CSV sa phone. Send CSV -> send ko sa chat yung 30s Loom + Blurred Preview PNG ng exact ₱ leak -> ₱99/₱149 GCash lang if gusto mo i-unlock + RA 10173 delete screenshot.",
+      "market_reaction": "7 replies! One Gen-2 mobile-stalled warm Shopee contact used the 3-step Mobile PNG right on her phone, sent her Zero-PII CSV at Hour 20, saw the 30s Loom + Blurred PNG flagging ₱940 in unverified shipping/fee deductions, and paid ₱99 via GCash at Hour 22 (receiving unlocked .XLSX + deletion screenshot). 2 others took previews and stalled.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 99,
+      "cumulative_cash_php": 99
+    },
+    {
+      "day_num": 2,
+      "hour_mark": 40,
+      "free_tool": "r/phclassifieds + Reddit Chat + 30s Unlisted Loom + Blurred PNG",
+      "target_persona": "r/phclassifieds micro-buyers + 15 urgent <24h r/ShopeePH & r/taxPH thread posters",
+      "action_taken": "Posted [FOR HIRE] NO CALLS / Async Chat + Loom on r/phclassifieds and sent 15 targeted DMs to <24h r/ShopeePH & r/taxPH threads highlighting the ₱1,840 payout leak recovery.",
+      "exact_copy": "[FOR HIRE] NO CALLS / Async Chat + Loom: Shopee/TikTok Payout Leak & BIR VAT Cliff Audit (₱99 / ₱149). Zero-PII CSV only—includes 3-Step Mobile Export PNG. Watch your masked variance in a 30s Loom + Blurred PNG right in Reddit chat before paying GCash + timestamped RA 10173 file deletion.",
+      "market_reaction": "6 replies across classifieds and DMs. 3 sellers sent CSVs for async previews; 2 tire-kickers ghosted after seeing small variances, while 1 anonymous r/taxPH Shopee seller (who specifically avoided calls) saw ₱1,620 in fee variance + ₱3M VAT cliff exposure and paid ₱149 for the Full Leak + RA 11976 bundle.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 149,
+      "cumulative_cash_php": 248
+    },
+    {
+      "day_num": 3,
+      "hour_mark": 64,
+      "free_tool": "r/SmallBusinessPH + LinkedIn Free Tier + 30s Loom + Blurred PNG",
+      "target_persona": "Small business owners on r/SmallBusinessPH + 15 LinkedIn freelance e-com VAs",
+      "action_taken": "Published a transparent ₱1,840 Payout Leak case study on r/SmallBusinessPH and sent 15 LinkedIn DMs to e-com VAs pitching ₱149 single-store / ₱299 3-store async CSV audits.",
+      "exact_copy": "Case Study: Checked a PH Shopee store's Zero-PII Income CSV and found ₱1,840 in unflagged shipping & fee clawbacks across 19 orders. If you manage multiple stores, I can run an async 30s Loom + Blurred PNG audit (Zero-PII, no calls)—₱149 single store or ₱299 3-store VA pack.",
+      "market_reaction": "5 replies. r/SmallBusinessPH generated 1 warm inquiry that stalled till weekend. On LinkedIn, 1 solo e-com VA rejected the ₱299 3-store upfront pack ('test muna natin 1 client store bago 3'), sent 1 store's CSV, loved the blurred PNG breakdown, and paid ₱149.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 149,
+      "cumulative_cash_php": 397
+    },
+    {
+      "day_num": 4,
+      "hour_mark": 88,
+      "free_tool": "LinkedIn Free Tier + Manual 30s Loom + Blurred PNGs",
+      "target_persona": "20 multi-shop VAs and e-com resellers on LinkedIn",
+      "action_taken": "Sent 20 LinkedIn DMs aggressively pitching the ₱299 3-Store Pack to multi-shop VAs/resellers with async Loom previews.",
+      "exact_copy": "For multi-store Shopee/TikTok VAs: skip weekend manual fee reconciliation. Send 3 Zero-PII Income CSVs (no client TINs/names), get 30s Loom + Blurred PNG leak previews in chat first, then ₱299 GCash for all 3 8-sheet .XLSX workbooks + RA 10173 deletion proof.",
+      "market_reaction": "5 replies, 3 sent 1-store test CSVs anyway. Spent ~50 minutes building custom 30s Looms and blurred PNGs for all 3—only for 2 tire-kickers with tiny stores (<₱250 variance) to ghost ('ok na pala boss, maliit lang') and 1 VA to refuse ₱299 upfront without single-store pricing.",
+      "outcome_code": "FREELOADER_GHOST",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 397
+    },
+    {
+      "day_num": 5,
+      "hour_mark": 112,
+      "free_tool": "TikTok Comments/DMs + TikTok Mobile Chrome CSV Export PNG",
+      "target_persona": "18 TikTok Shop & Live sellers complaining in public comment threads",
+      "action_taken": "Captured 18 public TikTok Shop seller threads complaining about 'TikTok kaltas / negative payout', dropping the TikTok Mobile CSV Export PNG and async Blurred PNG offer.",
+      "exact_copy": "Nakita ko comment mo sa TikTok kaltas/negative payout—usually galing yan sa hidden shipping adjustment & affiliate fee mismatch. Eto TikTok Mobile CSV guide (walang customer PII). Send CSV -> pakita ko sa Blurred PNG magkano nawawala bago ₱99 GCash!",
+      "market_reaction": "6 replies! TikTok fee frustration drove high urgency: 2 sellers exported TikTok Income CSVs on mobile. 1 ghosted after a minor ₱110 difference, while a frustrated apparel live seller saw a ₱1,450 shipping/commission deduction variance in the Blurred PNG and paid ₱99 via GCash.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 99,
+      "cumulative_cash_php": 496
+    },
+    {
+      "day_num": 6,
+      "hour_mark": 136,
+      "free_tool": "r/phclassifieds + r/ShopeePH + Messenger/Reddit Follow-ups",
+      "target_persona": "Weekend Reddit classifieds/Shopee traffic + 12 Day 1–5 stalled leads",
+      "action_taken": "Attempted a Weekend Sprint refresh post on r/phclassifieds + r/ShopeePH alongside 12 follow-up DMs to stalled Day 1–5 leads.",
+      "exact_copy": "Weekend Payout Leak Sprint (Zero-Call Async): Spot hidden Shopee/TikTok shipping clawbacks & check your ₱3M VAT cliff in chat. Send Zero-PII CSV using the 3-step Mobile PNG -> get 30s Loom + Blurred PNG before ₱99/₱149 GCash.",
+      "market_reaction": "r/phclassifieds repost was removed under the subreddit's 7-day repost cooldown rule, cutting off fresh weekend classifieds traffic! 12 follow-ups yielded 3 replies ('busy mag-pack ng weekend orders, check ko Sunday night'), closing 0 sales on Day 6.",
+      "outcome_code": "BANNED",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 496
+    },
+    {
+      "day_num": 7,
+      "hour_mark": 160,
+      "free_tool": "Reddit Chat + LinkedIn/TikTok Follow-ups + Verified GCash/QR Ph",
+      "target_persona": "12 warmest Day 2–6 leads (r/SmallBusinessPH, TikTok sellers, Day 3 VA)",
+      "action_taken": "Executed Sunday Night Same-Hour Async close across 12 warm leads, pairing ₱149 Full Bundle urgency with a 2nd-store upsell pitch.",
+      "exact_copy": "Sunday Night Cutoff (Same-Hour Async): Doing final 4 slots before Monday payouts—send Zero-PII CSV via Mobile PNG now, get your 30s Loom + Blurred PNG inside 15 mins, unlock full 8-sheet .XLSX + VAT cliff + RA 11976 notes for ₱149 GCash + live delete screenshot.",
+      "market_reaction": "5 replies. The Day 3 r/SmallBusinessPH seller finally opened his CSV on Sunday night, got the async Blurred PNG showing ₱1,380 in fee/shipping leaks plus VAT cliff warning, and paid ₱149 via GCash. Day 3's VA deferred her 2nd store to Monday client sign-off—leaving Gen-3 surviving at 5 unique buyers and ₱645 cash.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 149,
+      "cumulative_cash_php": 645
+    }
+  ]
+}

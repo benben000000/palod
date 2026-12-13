@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "ate_bea",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.76,
+    "adopt_prob": 84,
+    "share_prob": 70,
+    "retention_prob": 68,
+    "internal_thought": "2nd ₱50 pass worked great with Profile Rollforward, pero 942 Shopee CSV rows halos sumabit sa 1,000-row wall at kailangan ko makita Privacy Policy.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 46, "content": "Sana all ganyan kadali @gem_diy! Hindi lang naman =SUM() yung problema sa TikTok/Shopee payout CSV—yung hidden platform fees, RA 11976 OR-vs-SI check, at Profile Rollforward ang nagpapabilis ng Q-end close ko sa 2nd ₱50 pass ko. Yun lang, umabot ako sa 942 rows kanina halos sumabit na sa 1,000 CSV cap!", "upvotes": 58, "downvotes": 9, "sentiment": 0.35}]
+  },
+  {
+    "agent_id": "jomar",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.42,
+    "adopt_prob": 18,
+    "share_prob": 38,
+    "retention_prob": 12,
+    "internal_thought": "Akinse sale ngayon pero pass muna sa ₱50/24h expiry hanggang mag-7 days or rollover at maglabas ng Privacy Policy.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 47, "content": "100% agree Ate Rosa! Yun talaga dealbreaker sa amin kahit mas accurate siya sa ChatGPT—pag na-busy ka sa live selling at di mo naubos within 24h, tapon agad binayad mo. Hintayin na lang natin kung maglalabas sila ng 7-day pass.", "upvotes": 82, "downvotes": 4, "sentiment": -0.30}]
+  },
+  {
+    "agent_id": "clarisse",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.22,
+    "adopt_prob": 5,
+    "share_prob": 48,
+    "retention_prob": 4,
+    "internal_thought": "2,600+ orders/mo exceeds 1,000 CSV row limit AND zero visible RA 10173 Privacy Policy, retention schedule, or Non-CAS disclaimer.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 44, "content": "Finally someone legal-minded pointed this out! Bukod sa 1,000 CSV row cap, hindi pwedeng mag-upload ng supplier TINs, official receipts, at payroll data ng employees nang walang malinaw na RA 10173 Privacy Policy, retention schedule, at Non-CAS disclaimer. Hard no for VAT businesses.", "upvotes": 67, "downvotes": 2, "sentiment": -0.75}]
+  },
+  {
+    "agent_id": "coach_renz",
+    "adoption_state": "NON_ADOPTER",
+    "trust_score": 0.27,
+    "adopt_prob": 10,
+    "share_prob": 35,
+    "retention_prob": 8,
+    "internal_thought": "Filed 1701Q via Taxumo in 10 mins (₱2,499/yr). Confirms freelancers need direct e-filing more than 24h Excel sachets.",
+    "posts": [{"platform": "X/Twitter", "action_type": "POST", "reply_to_post_id": null, "content": "Quarter-end BIR 1701Q crunch week check: just filed and paid via Taxumo in 10 mins (still ₱2,499/yr). Watching Palod users stress over 24-hour credit expirations, 1,000-row limits, and missing RA 10173/Non-CAS disclosures reminds me why freelancers need actual e-filing—not just another Excel generator.", "upvotes": 61, "downvotes": 6, "sentiment": -0.45}]
+  },
+  {
+    "agent_id": "kuya_migs",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.62,
+    "adopt_prob": 65,
+    "share_prob": 94,
+    "retention_prob": 50,
+    "internal_thought": "DMs flooded with 24h expiry complaints & RA 10173 privacy questions. Resibo math still beats ChatGPT, but must call out Palod devs publicly to add 3d/7d pass + Delete My Data.",
+    "posts": [{"platform": "TikTok", "action_type": "POST", "reply_to_post_id": null, "content": "CALLING OUT PALOD DEVS: Solid yung Resibo math niyo (way better than ChatGPT & manual =SUM), pero binabaha ako ng DMs this Q-end crunch! Two urgent fixes bago kami mag-recommend ulit: (1) Palitan or dagdagan ng 3-day / 7-day pass yang 24h expiry—kawawa tulad ni @aling_rosa na na-zero out 52 credits! (2) Ilabas ang public RA 10173 Privacy Policy, Delete My Data button, at Non-CAS disclaimer gaya ng sabi ni @atty_taxwatch. Fix niyo to, devs!", "upvotes": 412, "downvotes": 14, "sentiment": -0.15}]
+  }
+]

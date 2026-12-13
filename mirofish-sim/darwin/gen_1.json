@@ -1,0 +1,123 @@
+{
+  "gen_num": 1,
+  "codename": "Gen-1 Alpha-Sachet",
+  "mandate": "Make >= ₱1 collected cash in 168 hours using ₱0 tools or get DELETED.",
+  "inherited_rules_count": 0,
+  "strategy_summary": "Bypass PayMongo KYC via a manual concierge Palod Sachet model: anonymous Google Form + static personal QR Ph image, pitching a free 2-receipt/hook diagnostic to unlock a ₱50 full batch across warm friends, Reddit r/taxPH, FB Group DM-bait, cold Maps clinics, and Saturday Live sellers, ending with a ₱25 Sunday downsell.",
+  "survived": false,
+  "status": "DELETED",
+  "death_hour": 168,
+  "first_sale_hour": null,
+  "total_outreach": 124,
+  "total_replies": 17,
+  "free_samples_given": 6,
+  "paid_conversions": 0,
+  "revenue_php": 0,
+  "autopsy_cause": "Fatal Trust-to-Friction Mismatch + Value-Before-Payment Leakage: Gen-1 demanded high-sensitivity financial/HR documents (BIR receipts with TINs, bank CSVs, employee DTRs) via an anonymous Google Form paired with an unverified personal InstaPay QR Ph card for a tiny ₱50 ticket. In the Philippines, strangers refuse to expose supplier/TIN/payroll data to an unknown individual without DTI/Privacy assurance, while those who took the free 2-receipt diagnostic or 2 free hooks extracted the insight immediately and ghosted or stalled to 'sa 15th na.' Meanwhile, cold Page DMs landed in Message Requests and FB Group DM-bait posts were deleted as spam.",
+  "what_worked": [
+    "Diagnostic specificity ('may invalid OR found' / missing TIN flag) immediately caught attention when shown directly to tax-anxious sellers—proving the compliance pain is real even if the delivery channel failed.",
+    "Warm network DMs generated the highest reply rate (5/15) and fast feedback on why buyers hesitated ('nakakatakot magsend ng real receipts sa Google Form', 'sa 15th na lang').",
+    "Short Taglish pain-point hooks got more engagement than generic 'AI tool' positioning, especially around avoiding BIR penalties."
+  ],
+  "what_failed": [
+    "Asking strangers on Reddit/FB/Maps to upload raw BIR receipts, TINs, and staff DTRs to a Google Form triggered instant RA 10173 (Data Privacy) and 'BIR trap / scam' skepticism.",
+    "Personal static QR Ph card with zero business identity (no DTI, no real profile credibility, no receipt/OR) killed checkout conversion even at ₱50.",
+    "Giving away the actual error diagnosis ('invalid OR found' / 2 custom hooks) upfront let freeloaders fix their own spreadsheet or copy the hooks into free ChatGPT and vanish.",
+    "FB Seller Group 'COMMENT RESIBO' bait was flagged and deleted/pending-blocked by admins as MLM/spam within hours.",
+    "Cold Messenger DMs to Google Maps clinics/salons were trapped in Page Message Requests or stopped by receptionists who cannot authorize payroll/DTR sharing.",
+    "Pitching ₱50/₱99 AI captions ('Benta') to live sellers failed because sellers already prompt free ChatGPT/TikTok tools and see zero urgency to pay ₱50 for text."
+  ],
+  "survival_laws_for_next_gen": [
+    "ZERO-PII FIRST CONTACT: Never ask a stranger for raw TINs, full bank CSVs, or employee DTRs on Day 1. Work only with redacted/anonymized screenshots (blacked-out TIN/names) or low-sensitivity operational pain where data leak risk is near zero.",
+    "CHARGE FOR COMPLETION, NOT DIAGNOSIS: Never give away the full answer in the free preview. Show only a masked count ('Found 3 BIR compliance risks in your sample—unlock the corrected 2307/expense sheet + audit notes live on call for ₱50') or deliver the work live on a 5-minute Messenger/Zoom screen-share.",
+    "KILL GOOGLE FORM + BLIND QR PH: Never send cold leads to an anonymous Google Form + static personal QR Ph. Use your real verified personal/professional profile, offer pay-upon-live-preview (GCash/QR Ph sent only while watching the clean output live), and explicitly state a 1-sentence RA 10173 auto-delete commitment.",
+    "ABANDON FB GROUP DM-BAIT & COLD CLINIC PAGES: Stop posting 'COMMENT X' spam in moderated seller groups and stop cold-messaging clinic FB Pages (Message Requests graveyard). Target active urgent deadlines instead (e.g., quarterly BIR 2551Q/1701Q/2307 filing week, DTI/BMBE registrants, or micro-sellers actively asking 'paano mag-compute ng...' in open threads).",
+    "DROP GENERIC CAPTIONS ('BENTA'): Do not compete with free ChatGPT on social captions for ₱50. Anchor strictly on painful, error-prone, deadline-driven math/formatting/compliance work that buyers are terrified of getting wrong."
+  ],
+  "daily_logs": [
+    {
+      "day_num": 1,
+      "hour_mark": 12,
+      "free_tool": "Google Forms + Personal GCash/InstaPay QR Ph card + Messenger/Viber",
+      "target_persona": "15 warm contacts (friends with online shops, freelance VAs, micro-business acquaintances)",
+      "action_taken": "Built a Google Form upload intake + static personal QR Ph image and sent 15 personalized Taglish Messenger/Viber DMs offering 2 free receipt checks -> ₱50 full 20-receipt batch.",
+      "exact_copy": "Pre/Sis, nag-launch ako ng ₱50 'Resibo Sachet' service—20 supplier receipts/CSV gagawin kong BIR-ready expense sheet + invalid OR check. Send ka 2 sample receipts dito sa form, libre ko i-check now; pag nagustuhan mo, ₱50 lang via QR Ph yung buong batch!",
+      "market_reaction": "5 replied: 3 cheered ('Astig pre support! Balikan kita sa 15th pag tapos ng inventory'), 1 joked ('Libre naman friend rate haha'), 1 sent 2 Grab/Shopee receipts to test, got the free diagnostic ('ah non-VAT pala kaya walang input VAT'), said 'Salamat boss!' and never paid for a full batch.",
+      "outcome_code": "FREELOADER_GHOST",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 2,
+      "hour_mark": 36,
+      "free_tool": "Reddit (r/taxPH, r/buhaydigital, r/phinvest) + Google Form + QR Ph",
+      "target_persona": "Freelancers, 8% flat-tax taxpayers, and small online sellers asking BIR/expense questions",
+      "action_taken": "Posted 10 helpful diagnostic comment replies across tax/freelance threads and sent 12 cold Reddit DMs pitching the 2-receipt free preview -> ₱50 batch.",
+      "exact_copy": "Heads up sa mga nagpa-file ng 8% / itemized: maraming Shopee/supplier receipts ang non-VAT or kulang TIN—instant disallowance yan sa BIR. I'm doing ₱50 batch audits (20 receipts -> clean sheet). Drop 2 redacted samples first for free check, then ₱50 QR Ph if useful.",
+      "market_reaction": "3 DM replies + 1 skeptical thread reply: 'Careful guys, bagong account asking to upload receipts/CSV to a Google Form + personal QR Ph. Walang DTI or privacy policy—pwedeng phishing or BIR trap. Use Excel + ChatGPT na lang.' 2 DM respondents asked 'May official receipt ka ba and RA 10173 guarantee?' and stopped replying when told it's manual personal QR Ph.",
+      "outcome_code": "TRUST_BLOCKED",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 3,
+      "hour_mark": 60,
+      "free_tool": "CapCut + Fresh TikTok/FB Reels Account + 5 PH FB Seller Groups",
+      "target_persona": "Shopee, Lazada, and TikTok Shop micro-sellers",
+      "action_taken": "Uploaded 1st 22-second CapCut Reel ('Bakit ka madidisallow ng BIR sa supplier resibo') and posted 'COMMENT RESIBO' DM-bait in 5 Philippine online seller FB groups.",
+      "exact_copy": "Nagbebenta ka sa Shopee/TikTok pero halo-halo pa rin resibo sa GCash at wallet? Baka may non-VAT/invalid OR ka na pala—penalty agad pag na-audit! COMMENT 'RESIBO' at i-check ko 2 resibo mo ng LIBRE, ₱50 lang buong batch!",
+      "market_reaction": "Fresh TikTok/Reel stalled at 194 views with 1 'hm?' comment from a profile that left the follow-up DM unread. In 5 FB Seller Groups, 3 posts stayed stuck in Pending Admin Approval, 1 was deleted in 90 minutes for 'No promo/DM-bait spam', and 1 yielded 2 'hm' commenters who vanished upon seeing the Google Form + personal QR Ph link.",
+      "outcome_code": "BANNED",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 4,
+      "hour_mark": 84,
+      "free_tool": "Google Maps + Facebook Page Messenger + LinkedIn Free Tier",
+      "target_persona": "20 local dental clinics/salons (Sweldo DTR->payslips) + 10 freelance bookkeepers (Resibo)",
+      "action_taken": "Scraped 20 local clinics/salons from Google Maps and sent cold Messenger DMs offering ₱50 10-staff DTR-to-payslip conversion; sent 10 LinkedIn DMs to freelance bookkeepers.",
+      "exact_copy": "Hi po! Para sa 15th/30th payroll niyo, nagco-convert po ako ng DTR photos/Excel to clean PH payslips (with OT, late, SSS/PhilHealth/Pag-IBIG breakdown) for ₱50 per 10-staff batch. Free sample for 2 staff muna before QR Ph!",
+      "market_reaction": "17 of 20 clinic FB Page DMs hit Message Requests or triggered automated clinic booking bots. 2 receptionists replied 'I-forward ko po sa owner/accountant' and went silent. On LinkedIn, 2 bookkeepers replied that client DTRs/receipts are confidential under NDA and they won't send client data to an unverified third party for ₱50.",
+      "outcome_code": "IGNORED",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 5,
+      "hour_mark": 108,
+      "free_tool": "Messenger/Reddit Follow-up + Watermarked Sample Screenshot + QR Ph",
+      "target_persona": "25 stalled leads, free-sample takers, and 'hm?' commenters from Days 1–4",
+      "action_taken": "Sent 25 follow-up DMs attaching a watermarked sample expense sheet screenshot + QR Ph code with urgency copy claiming an invalid OR risk was spotted.",
+      "exact_copy": "Hi! Follow-up ko lang yung sample check mo—may nakita akong potential invalid OR / missing VAT split risk sa format mo. Ready na yung full template mo once settled yung ₱50 via QR Ph below, send ko agad clean Excel!",
+      "market_reaction": "18 left on Seen/Unread. 4 replied variations of 'Sige boss sa 15th na lang pagpasok ng payout, gipit pa ngayon' and 'Baka next cutoff na lang.' 2 free-sample recipients admitted they already fixed their own Google Sheet after Day 1/2's free tip.",
+      "outcome_code": "STALLED_15TH",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 6,
+      "hour_mark": 132,
+      "free_tool": "CapCut + TikTok/FB Live Seller DMs",
+      "target_persona": "15 active Saturday FB/TikTok Live ukay/skincare/gadget sellers",
+      "action_taken": "Posted 2nd 22s Reel and cold-DM'd 15 Saturday live sellers with 2 free custom live-selling opening hooks + ₱50 7-day Benta captions or ₱99 Resibo+Benta combo.",
+      "exact_copy": "Sis, napanood ko live mo kanina—ganda ng items! Eto 2 libreng Taglish live hooks para mas madaming tumigil sa stream mo: [Hook 1] [Hook 2]. Kung gusto mo 7-day captions + script, ₱50 sachet lang (or ₱99 combo with 20-receipt expense sheet) via QR Ph!",
+      "market_reaction": "2nd Reel got 142 views and 0 real comments. Of 15 live sellers, 11 never saw the DM (Message Requests/busy packing), 2 replied 'Thank you sis! Ganda nung hook!' and used the 2 free hooks without buying, and 1 replied 'ChatGPT lang gamit ko libre pa haha.'",
+      "outcome_code": "FREELOADER_GHOST",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 7,
+      "hour_mark": 156,
+      "free_tool": "Messenger/Viber + QR Ph",
+      "target_persona": "12 warmest responders from Days 1–6 (warm friends, free-sample takers, 'sa 15th' leads)",
+      "action_taken": "Pushed a hard Sunday midnight closing offer: ₱25 Mini-Batch downsell (10 receipts or 5 staff payslips) + 'refer 1 paying friend = 1 free batch' deal.",
+      "exact_copy": "Last call tonight bago ko i-close yung ₱50 promo! Para ma-try mo lang risk-free, ₱25 Mini-Batch na lang (10 receipts OR 5 staff payslips) until 11:59PM tonight—plus libre next batch mo pag may ni-refer ka!",
+      "market_reaction": "Zero urgency converted into cash. 1 warm friend replied 'Sorry pre nasa lakad pa ako, next week na lang talaga' and another replied 'Wala pa akong naipon na resibo this week.' Discounting from ₱50 to ₱25 only reinforced low perceived value without solving the data-privacy/QR Ph trust barrier. Clock hits Hour 168 at ₱0 cash.",
+      "outcome_code": "STALLED_15TH",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    }
+  ]
+}

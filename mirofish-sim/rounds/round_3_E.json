@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "kuya_jun_cpa",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.66,
+    "adopt_prob": 72,
+    "share_prob": 55,
+    "retention_prob": 65,
+    "internal_thought": "Had 5 chaotic e-com/clinic clients pre-run shoeboxes on Palod before BIR quarter-end; encoding fell from 4h to 25min! High-volume clients still hit 30-file caps & 24h race.",
+    "posts": [{"platform": "LinkedIn", "action_type": "COMMENT", "reply_to_post_id": 39, "content": "Same experience on our end this BIR quarter-end peak, @dra_camille. I had 5 chaotic e-com and clinic clients pre-run their shoeboxes on Palod before sending to my firm—cut our prep from 4 hours to 25 minutes. That said, higher-volume clients are hitting the batch caps and complaining about racing the 24-hour clock. Give practitioners an extended validity pass and higher upload ceiling and this becomes standard pre-CPA intake.", "upvotes": 67, "downvotes": 1, "sentiment": 0.45}]
+  },
+  {
+    "agent_id": "ate_mildred",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.64,
+    "adopt_prob": 85,
+    "share_prob": 10,
+    "retention_prob": 68,
+    "internal_thought": "Bought 2nd ₱50 sachet to finish 15 Caloocan micro clients (₱15,000 fees vs ₱100 cost!), pero dangerously juggling 15 stores on one Profile Rollforward.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 49, "content": "Update ngayong quarter-end rush: nakakatulong talaga pabilisin yung encoding, pero sobrang nakakalito mag-juggle ng maraming kliyente sa iisang Profile Rollforward. Kailangan mong i-export at linisin bawat tapos para hindi mahalo yung Cash/AP balance ng isang tindahan sa susunod—sana maglagay na sila ng hiwalay na client profiles at mas mataas na file cap.", "upvotes": 33, "downvotes": 0, "sentiment": 0.10}]
+  },
+  {
+    "agent_id": "marco_fintech",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.40,
+    "adopt_prob": 22,
+    "share_prob": 60,
+    "retention_prob": 18,
+    "internal_thought": "Q-end surge doesn't fix the core unit economics: repeat ₱50 e-wallet checkouts burn ₱10–₱15 fee floors while retail churns on 24h expiry. Must ship QR Ph + multi-day tiers.",
+    "posts": [{"platform": "X/Twitter", "action_type": "COMMENT", "reply_to_post_id": 51, "content": "BIR quarter-end spikes will flatter any bookkeeping tool for 7 days, @vc_patricia—the real test is Days 22–45. Right now a practitioner buying multiple ₱50 sachets gets hit with PayMongo's ₱10–₱15 fee floor every single checkout, while retail MSMEs churn from 24h expiry. Before scaling spend, Palod needs two concrete fixes: QR Ph as default rail + 7-day/30-day workspace tiers.", "upvotes": 54, "downvotes": 2, "sentiment": -0.20}]
+  },
+  {
+    "agent_id": "vc_patricia",
+    "adoption_state": "AWARE",
+    "trust_score": 0.52,
+    "adopt_prob": 35,
+    "share_prob": 48,
+    "retention_prob": 36,
+    "internal_thought": "4h->25min is strong ROI, and bookkeepers processing 15 stores for ₱100 shows massive under-monetization + seasonal Q-end spikiness unless multi-client seats & longer validity launch.",
+    "posts": [{"platform": "LinkedIn", "action_type": "COMMENT", "reply_to_post_id": 48, "content": "4 hours down to 25 minutes during BIR quarter-end is real PMF signal, @kuya_jun_cpa. But looking at the Q-end surge vs the 24h-expiry churn crisis, three answers are needed before scaling: (1) multi-client practitioner workspaces so bookkeepers don't commingle ledgers, (2) tiered pricing that captures value from high-volume users without PayMongo ₱50-ticket margin bleed, and (3) non-seasonal retention hooks between tax deadlines.", "upvotes": 61, "downvotes": 1, "sentiment": 0.20}]
+  },
+  {
+    "agent_id": "boom_lending",
+    "adoption_state": "AWARE",
+    "trust_score": 0.48,
+    "adopt_prob": 30,
+    "share_prob": 25,
+    "retention_prob": 32,
+    "internal_thought": "Panic quarter-end dumps don't create weekly cashflow velocity, and practitioners commingling 15 clients on one Rollforward breaks credit scoring until per-TIN isolation & OCR provenance exist.",
+    "posts": [{"platform": "LinkedIn", "action_type": "COMMENT", "reply_to_post_id": 51, "content": "Co-signing this from the credit side, @vc_patricia. Quarter-end panic uploads don't produce underwritable cashflow velocity—we need weekly habit, which 24h expiry actively discourages. Worse, hearing practitioners juggle 15 stores on a single Profile Rollforward raises serious ledger-commingling risk. Give us strict per-TIN workspace isolation, longer credit windows, and immutable OCR provenance before we can score off these exports.", "upvotes": 37, "downvotes": 0, "sentiment": 0.05}]
+  }
+]

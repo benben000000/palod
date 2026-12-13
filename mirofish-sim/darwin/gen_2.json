@@ -1,0 +1,121 @@
+{
+  "gen_num": 2,
+  "codename": "Gen-2 Beta-Shield",
+  "mandate": "Make >= ₱1 collected cash in 168 hours using ₱0 tools & Gen-1's 5 survival laws or get DELETED.",
+  "inherited_rules_count": 5,
+  "strategy_summary": "Done-With-You 'Kaliwaan' Live Audit Sachet: eliminated Google Forms, blind QR Ph, raw TIN/DTR intake, FB DM-bait, cold clinic Pages, and Benta captions. Anchored on Zero-PII Shopee/TikTok Income CSV reconciliation + masked peso variance gating + 45s OBS/Loom proof + verified GCash/QR Ph with live RA 10173 file deletion on screen-share.",
+  "survived": true,
+  "status": "SURVIVED",
+  "death_hour": null,
+  "first_sale_hour": 138,
+  "total_outreach": 86,
+  "total_replies": 28,
+  "free_samples_given": 7,
+  "paid_conversions": 2,
+  "revenue_php": 248,
+  "autopsy_cause": "Conditional Survival via Zero-PII + Visual Proof + Payout-Leak Pivot, Capped by Call Anxiety & CSV Export Friction: Gen-2 broke the ₱0 wall by eliminating Google Forms/raw TIN uploads, showing a 45s Loom .XLSX demo upfront, gating the output behind masked peso variances instead of free full diagnostics, and pivoting on Day 6 from abstract BIR fear to tangible 'Shopee/TikTok Payout Leaks & Shipping Clawbacks.' However, forcing a live 5-min Google Meet call triggered heavy 'call anxiety' among anonymous Redditors/busy sellers, and sellers on mobile apps struggled to locate Seller Centre CSV exports—capping conversion at 2 paid buyers (₱248 total) despite 28 replies.",
+  "what_worked": [
+    "Zero-PII Shopee/TikTok Income CSV positioning virtually eliminated RA 10173 / BIR-trap paranoia compared to Gen-1's raw supplier receipt/TIN uploads.",
+    "45s OBS/Loom demo showing the actual 8-sheet .XLSX output established instant competence on r/phclassifieds and boosted reply rate from 13.7% (Gen-1) to 32.6% (Gen-2).",
+    "Masked variance gating ('Found ₱1,840 unflagged shipping & fee deductions across 19 orders') prevented freeloader leaks and created immediate curiosity to unlock the full sheet.",
+    "Pivoting the hook on Day 6 to 'Shopee/TikTok Payout Leak & Shipping Clawback Check' hit an urgent, visceral loss-aversion nerve that converted the first ₱99 sale at Hour 138.",
+    "Verified personal GCash/QR Ph + live file deletion on screen-share worked once the buyer agreed to a silent (mic-off) 5-min screen-share."
+  ],
+  "what_failed": [
+    "Mandatory 5-min Google Meet call ('Call Anxiety'): ~50% of interested Redditors (r/taxPH, r/phclassifieds) refused live voice/video calls with a stranger and dropped off when no async watermarked PNG + 30s Loom checkout path was offered.",
+    "CSV Export Confusion ('Paano kunin yung CSV?'): Non-accountant mobile-first Shopee/TikTok sellers did not know how to export desktop Income CSVs, stalling Day 1 and Day 3 leads until a 3-screenshot mobile-browser guide was added on Day 6.",
+    "Open-thread FB/TikTok replies on Day 5 still attracted casual question-askers looking for quick free formulas rather than paying buyers."
+  ],
+  "survival_laws_for_next_gen": [
+    "REPLACE MANDATORY CALLS WITH ASYNC KALIWAAN OPTION: Offer 'Silent Screen-Share OR Async 30s Loom + Watermarked Sheet Preview in Chat' as the default. Never lose an anonymous Redditor or shy seller over Google Meet anxiety.",
+    "SHIP A 3-STEP MOBILE CSV EXPORT CHEAT SHEET UPFRONT: Always include a 3-image guide ('Chrome Desktop Site -> Seller Centre -> My Income -> Export') in the very first reply so mobile-only sellers don't abandon mid-funnel.",
+    "LEAD WITH MONEY RECOVERED ('PAYOUT LEAK'), UPSELL BIR COMPLIANCE: Sellers pay immediately to catch missing payouts, hidden shipping clawbacks, and double-deducted platform fees; bundle the ₱3M VAT cliff & RA 11976 notes inside the ₱149 tier.",
+    "PRODUCTIZE INTO ASYNC SELF-SERVE OR SEMI-AUTO CHECKOUT: Replace manual 1-on-1 Meet scheduling with standardized async delivery + PayMongo/QR Ph proof-of-payment unlock to break past 2–3 sales/week."
+  ],
+  "daily_logs": [
+    {
+      "day_num": 1,
+      "hour_mark": 12,
+      "free_tool": "OBS/Loom 45s Demo + Personal Messenger",
+      "target_persona": "15 warm contacts (acquaintances selling online or doing freelance admin)",
+      "action_taken": "Recorded a 45s Loom showing dummy Shopee CSV -> 8-sheet .XLSX with VAT cliff tracker; sent 15 Zero-PII intros asking only for Shopee/TikTok Income CSV (no TIN/customer names).",
+      "exact_copy": "Pre/Sis, inayos ko na yung tool—zero customer names or TIN kailangan, Shopee/TikTok Income CSV lang. Panoorin mo tong 45s Loom: automatic 8-sheet .XLSX + ₱3M VAT cliff tracker. Kung gusto mo i-check natin sayo live sa 5-min screen-share, ₱99 lang pag nakita mo na yung output!",
+      "market_reaction": "5 replied. 2 Shopee/TikTok acquaintances liked the Loom demo ('uy malinis nga!') but stalled immediately: 'Nasa phone lang ako eh, paano kunin yung Income CSV sa Shopee app? Sa weekend na lang pag nabuksan ko laptop.' 3 others didn't sell on platforms.",
+      "outcome_code": "STALLED_15TH",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 2,
+      "hour_mark": 36,
+      "free_tool": "Reddit (r/taxPH, r/ShopeePH, r/buhaydigital) + Loom + Google Meet",
+      "target_persona": "12 users posting <24h urgent threads on Shopee gross sales vs BIR 8%/₱3M VAT panic",
+      "action_taken": "Replied/DM'd 12 active <24h panic threads offering a Zero-PII 5-min Google Meet fix (showing masked risk count + peso variance before ₱99 GCash).",
+      "exact_copy": "Heads up: Shopee's gross sales vs net payout discrepancy ang madalas magpa-overestimate sa ₱3M VAT threshold under RA 11976. Drop your Zero-PII Income CSV (walang buyer PII) in a quick 5-min Google Meet—papakita ko lang yung masked variance count first, ₱99 GCash only if you want the full 8-sheet .XLSX + live file delete.",
+      "market_reaction": "4 DM replies. 1 panicked Shopee seller engaged actively but pushed back hard on Google Meet: 'Anonymous account to boss, pass sa voice/video call. Pwede chat + screenshot na lang dito sa Reddit?' Without an async watermarked preview workflow ready, the lead cooled off.",
+      "outcome_code": "TRUST_BLOCKED",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 3,
+      "hour_mark": 60,
+      "free_tool": "r/phclassifieds + r/SmallBusinessPH + 45s Loom Video",
+      "target_persona": "Shopee/TikTok micro-sellers and small e-com owners browsing [FOR HIRE] micro-services",
+      "action_taken": "Posted [FOR HIRE] ₱99 Live 5-Min Shopee/TikTok CSV -> 8-Sheet .XLSX with Loom proof on r/phclassifieds & r/SmallBusinessPH (2 posts + 5 follow-up chat threads).",
+      "exact_copy": "[FOR HIRE] ₱99 Live 5-Min Shopee/TikTok CSV -> 8-Sheet .XLSX (Fees, Payout Variance, ₱3M VAT Cliff + RA 11976 Notes). Zero-PII (no customer/TIN data). Watch Loom demo: [link]. Kaliwaan on 5-min Meet—pay verified GCash only after seeing your sheet built live + RA 10173 live delete.",
+      "market_reaction": "Posts stayed live cleanly with zero spam removal and generated 4 chat inquiries! However, 2 sellers dropped off when confused by Seller Centre CSV export ('Order CSV lang alam ko, iba ba Income CSV?'), 1 asked for async Loom instead of Meet, and 1 received a masked count preview then went quiet.",
+      "outcome_code": "IGNORED",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 4,
+      "hour_mark": 84,
+      "free_tool": "LinkedIn Free Tier + Loom Proof",
+      "target_persona": "15 solo PH bookkeepers and e-commerce VAs managing multiple Shopee/TikTok stores",
+      "action_taken": "Sent 15 LinkedIn DMs pitching the ₱149 Zero-PII Full Bundle (8-sheet Shopee/TikTok CSV cleanup + anonymized Staff A/B payslip sheet) to save them weekend reconciliation hours.",
+      "exact_copy": "Hi! Saw you handle PH e-com bookkeeping. If you reconcile messy Shopee/TikTok Income CSVs, I built a Zero-PII ₱149 bundle (5-min live cleanup -> 8-sheet .XLSX with fee reconciliation + VAT cliff tracker, zero client TINs needed). Here's a 45s Loom—happy to run 1 store live!",
+      "market_reaction": "3 replies. 2 bookkeepers said they already use custom Excel PowerQuery templates, while 1 solo e-com VA managing 3 TikTok/Shopee shops checked a masked dummy variance and said: 'Uy helpful to for my Sunday client payout report—message me Saturday/Sunday night pag hawak ko na CSVs nila.'",
+      "outcome_code": "STALLED_15TH",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 5,
+      "hour_mark": 108,
+      "free_tool": "Verified Personal FB Profile + TikTok Comments",
+      "target_persona": "12 users asking open-thread BIR/VAT/SSS computation questions on FB & TikTok",
+      "action_taken": "Used verified personal profile (real name/face) to answer 12 public BIR/VAT/SSS questions and offer the ₱99 Zero-PII 5-min audit or anonymized 10-staff A/B payslip check.",
+      "exact_copy": "Note lang sa computation mo: Gross sales minus platform fees ≠ BIR taxable gross base sa bagong rules, plus check SSS 2025 bracket kung may staff ka. If you want an exact 8-sheet .XLSX check (Zero-PII CSV or Staff A/B only), ₱99 live screen-share lang—masked variance first bago bayad.",
+      "market_reaction": "3 replies. Real personal profile eliminated 'scam bot' accusations, and 1 seller got a masked risk check ('2 potential bracket/fee mismatches'), but still hesitated to download CSV on desktop and tried to extract the exact formula in comments for free before disappearing.",
+      "outcome_code": "FREELOADER_GHOST",
+      "cash_delta_php": 0,
+      "cumulative_cash_php": 0
+    },
+    {
+      "day_num": 6,
+      "hour_mark": 132,
+      "free_tool": "Messenger Screen-Share (Mic-Off) + 3-Step Mobile CSV Guide + Verified GCash/QR Ph",
+      "target_persona": "15 active weekend Shopee/TikTok sellers (warm + Day 1/3 leads + new seller DMs)",
+      "action_taken": "Launched Weekend 'Payout Leak Check' sprint targeting hidden commission/shipping clawbacks, attaching a 3-screenshot mobile Chrome CSV export guide and explicitly allowing silent mic-off Messenger screen-share.",
+      "exact_copy": "Weekend Payout Leak Check sa Shopee/TikTok sellers: maraming lugi nang di nila alam dahil sa hidden shipping clawbacks & double fee deductions. Eto 3-step screenshot paano kunin Income CSV kahit phone lang. Silent screen-share (no mic/cam needed)—papakita ko exact ₱ variance bago ₱99 GCash!",
+      "market_reaction": "5 replies! The mobile CSV guide + silent mic-off option unlocked friction immediately. 2 sellers exported their CSVs; 1 paused to verify with their partner, while a Shopee skincare reseller watched the masked preview ('₱1,840 unflagged shipping & fee variance across 19 orders'), hopped on a 4-minute silent Messenger screen-share, scanned ₱99 live via verified GCash/QR Ph, received the unlocked 8-sheet .XLSX, and watched live RA 10173 file deletion.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 99,
+      "cumulative_cash_php": 99
+    },
+    {
+      "day_num": 7,
+      "hour_mark": 156,
+      "free_tool": "r/phclassifieds + r/taxPH + LinkedIn Follow-up + Verified GCash/QR Ph",
+      "target_persona": "Day 4 e-com VA + Day 3/6 warm inquiries + Sunday night r/phclassifieds/r/taxPH scrollers",
+      "action_taken": "Ran Same-Hour Kaliwaan Sunday night close (2 posts + 8 warm follow-ups) citing Saturday's real anonymized ₱1,840 payout-leak catch and pitching the firm ₱149 Full Bundle (no discount).",
+      "exact_copy": "Sunday Night Same-Hour Kaliwaan: Yesterday's live 5-min Shopee CSV check caught ₱1,840 in hidden shipping/fee deductions on 19 orders. Doing last 3 slots tonight before Monday cutoff—₱99 single store or ₱149 Full Bundle (8-sheet .XLSX + VAT cliff + RA 11976 notes). Silent screen-share, pay GCash only after preview + live delete.",
+      "market_reaction": "4 replies. Saturday's real anonymized proof broke the skepticism of the Day 4 solo e-com VA reconciling 2 client stores on Sunday night; she exported the Zero-PII CSVs, watched the silent screen-share build, paid ₱149 via verified GCash/QR Ph, and confirmed RA 10173 deletion. Two other Redditors asked if async Loom delivery is available next week.",
+      "outcome_code": "PAID_CONVERSION",
+      "cash_delta_php": 149,
+      "cumulative_cash_php": 248
+    }
+  ]
+}

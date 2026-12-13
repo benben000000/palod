@@ -1,0 +1,52 @@
+[
+  {
+    "agent_id": "kuya_jun_cpa",
+    "adoption_state": "AWARE",
+    "trust_score": 0.54,
+    "adopt_prob": 38,
+    "share_prob": 45,
+    "retention_prob": 30,
+    "internal_thought": "Audited live 8-sheet .XLSX exports: Debits === Credits exact to the centavo and RA 11976 OR-vs-SI disallowances work cleanly. Needs a bold Non-CAS working paper disclaimer before CPAs push it.",
+    "posts": [{"platform": "LinkedIn", "action_type": "COMMENT", "reply_to_post_id": 17, "content": "Agree 100% with @atty_taxwatch on the non-CAS boundary—nobody should treat an .XLSX export as a BIR-registered CAS. That said, I just audited live 8-sheet Palod exports from an e-com seller and a clinic: Debits === Credits exact to the centavo, and its RA 11976 checker properly flagged old ORs for disallowance. Put a bold 'Pre-Accounting Working Paper Only / Non-CAS' disclaimer on it and CPAs can actually use this to clean shoebox receipts fast.", "upvotes": 58, "downvotes": 2, "sentiment": 0.25}]
+  },
+  {
+    "agent_id": "ate_mildred",
+    "adoption_state": "ACTIVE",
+    "trust_score": 0.68,
+    "adopt_prob": 82,
+    "share_prob": 12,
+    "retention_prob": 74,
+    "internal_thought": "Naproseso ko 8 maliliit kong kliyente kagabi sa ₱50! ₱8,000 singil ko vs ₱50 gastos! Pero naipit sa 30-file cap at kailangan hiwalay na folders per TIN para iwas Data Privacy mixing.",
+    "posts": [{"platform": "FB Group", "action_type": "COMMENT", "reply_to_post_id": 17, "content": "Tama yung paalala sa Data Privacy at paghiwalay ng records—kaya mahirap kung isang halo-halong account lang ang gamit sa maraming negosyo. Tanong lang sa mga nakasubok na: may hiwalay bang folder o workspace per TIN/branch para hindi nagkakapalit ang resibo at maliit kasi yung 30-file limit kapag sabay-sabay ang quarterly filing?", "upvotes": 27, "downvotes": 1, "sentiment": 0.35}]
+  },
+  {
+    "agent_id": "marco_fintech",
+    "adoption_state": "SKEPTIC",
+    "trust_score": 0.39,
+    "adopt_prob": 20,
+    "share_prob": 62,
+    "retention_prob": 15,
+    "internal_thought": "@aling_rosa's 100+ upvote rant proves 24h expiry emotionally alienates micro-merchants. Paired with PayMongo ₱10-₱15 fee floors on ₱50, both checkout rail and duration model need redesign.",
+    "posts": [{"platform": "X/Twitter", "action_type": "COMMENT", "reply_to_post_id": 20, "content": "@aling_rosa's frustration is the exact warning sign: Filipino users accept 'tingi' pricing ONLY when unused load doesn't evaporate overnight. Between 24h expiry backlash and PayMongo's ₱10–₱15 fee floor eating ₱50 tickets alive, both the pricing model and payment rail need a redesign. Move to QR Ph rails + offer a 72-hour or Magic non-expiring bundle at ₱149–₱199.", "upvotes": 73, "downvotes": 2, "sentiment": -0.25}]
+  },
+  {
+    "agent_id": "vc_patricia",
+    "adoption_state": "AWARE",
+    "trust_score": 0.50,
+    "adopt_prob": 30,
+    "share_prob": 45,
+    "retention_prob": 35,
+    "internal_thought": "Week 2 signal shows a clear split: pure cash sari-sari churns on 24h expiry & BIR paranoia, while E-Com, employer SMBs (Sweldo), and arbitrage bookkeepers pull the 8-sheet XLSX hard.",
+    "posts": [{"platform": "LinkedIn", "action_type": "COMMENT", "reply_to_post_id": 20, "content": "Fascinating Week 2 split here: between Tito Bong's BIR FUD and @aling_rosa's 24h expiry backlash, pure-cash sari-sari stores are churning before habit forms. Yet E-Com sellers, small employers running Sweldo DTR/payslips, and freelance bookkeepers are pulling the product for the deterministic 8-sheet XLSX. Palod's wedge looks less like B2C sari-sari and more like B2B2C bookkeepers + E-Com/SMEs—if they fix credit expiry and rail fees.", "upvotes": 49, "downvotes": 1, "sentiment": 0.15}]
+  },
+  {
+    "agent_id": "boom_lending",
+    "adoption_state": "AWARE",
+    "trust_score": 0.49,
+    "adopt_prob": 32,
+    "share_prob": 28,
+    "retention_prob": 34,
+    "internal_thought": "Pure cash sari-sari drops off cleanly from BIR FUD, but E-Com + employer SMBs running Profile Rollforward + Sweldo cycles generate continuous cashflow signals if OCR provenance flags exist.",
+    "posts": [{"platform": "LinkedIn", "action_type": "COMMENT", "reply_to_post_id": 18, "content": "This BIR anxiety plus 24h credit expiry is exactly why pure-cash sari-sari stores stay unbankable—episodic panic uploads don't build a credit trail. From an MSME lender lens, the real signal is coming from E-Com merchants and small employers maintaining continuous Cash/AR/AP Rollforwards and Sweldo payroll runs. Add immutable OCR-vs-manual-edit provenance to those exports and lenders can actually underwrite off them.", "upvotes": 34, "downvotes": 1, "sentiment": 0.10}]
+  }
+]
