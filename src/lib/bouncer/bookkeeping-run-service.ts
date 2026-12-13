@@ -19,7 +19,7 @@ import {
   type OpeningBalancesInput,
 } from '@/lib/engines/bookkeeping-types';
 import type { TaxRegime } from '@/lib/engines/vat-pnl';
-import { isSandboxMode } from '@/lib/supabase/admin';
+import { createSupabaseAdminClient, isSandboxMode } from '@/lib/supabase/admin';
 import { createSupabaseServerClient } from '@/lib/supabase/server';
 import { toManilaDateString } from '@/lib/time';
 
@@ -461,7 +461,7 @@ export async function persistBankTransactionsBatch(params: {
     return out;
   }
 
-  const supabase = await createSupabaseServerClient();
+  const supabase = createSupabaseAdminClient();
   const { data, error } = await supabase
     .from('bank_transactions')
     .insert(

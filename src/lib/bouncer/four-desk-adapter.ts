@@ -1,5 +1,5 @@
 import 'server-only';
-import { isSandboxMode } from '@/lib/supabase/admin';
+import { createSupabaseAdminClient, isSandboxMode } from '@/lib/supabase/admin';
 import { createSupabaseServerClient } from '@/lib/supabase/server';
 import type { BirShieldComputedItem, BirShieldItemKind } from '@/lib/engines/bir-shield';
 import type { LegalRiskSeverity, LegalShieldComputedItem, LegalWorkflowMode } from '@/lib/engines/legal-shield';
@@ -208,7 +208,7 @@ export async function saveBirShieldItems(params: {
     return inserted;
   }
 
-  const supabase = await createSupabaseServerClient();
+  const supabase = createSupabaseAdminClient();
   await supabase.from('bir_shield_items').delete().eq('workspace_id', params.workspaceId).eq('user_id', params.userId);
   const { data, error } = await supabase
     .from('bir_shield_items')
@@ -353,7 +353,7 @@ export async function upsertEmployeeRosterBatch(
     return;
   }
 
-  const supabase = await createSupabaseServerClient();
+  const supabase = createSupabaseAdminClient();
   await supabase.from('employee_roster_profiles').delete().eq('user_id', userId);
   await supabase.from('employee_roster_profiles').insert(
     staff.map((s) => ({
@@ -465,7 +465,7 @@ export async function savePayrollProRun(params: {
     return { run, items: outItems };
   }
 
-  const supabase = await createSupabaseServerClient();
+  const supabase = createSupabaseAdminClient();
   const { data: runRow, error: runErr } = await supabase
     .from('payroll_runs')
     .insert({
@@ -577,7 +577,7 @@ export async function saveLegalShieldItems(params: {
     return inserted;
   }
 
-  const supabase = await createSupabaseServerClient();
+  const supabase = createSupabaseAdminClient();
   await supabase.from('legal_shield_items').delete().eq('workspace_id', params.workspaceId).eq('user_id', params.userId);
   const { data, error } = await supabase
     .from('legal_shield_items')
@@ -664,7 +664,7 @@ export async function savePresyoBomItems(params: {
     return inserted;
   }
 
-  const supabase = await createSupabaseServerClient();
+  const supabase = createSupabaseAdminClient();
   await supabase.from('presyo_bom_items').delete().eq('workspace_id', params.workspaceId).eq('user_id', params.userId);
   const { data, error } = await supabase
     .from('presyo_bom_items')

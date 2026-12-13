@@ -137,6 +137,12 @@ export async function withCreditBouncer<T>(params: {
       data: result.payload,
     };
   } catch (err) {
+    console.error('[credit-bouncer]', {
+      jobId,
+      agentCode: params.agentCode,
+      actionCard: params.actionCard,
+      err,
+    });
     if (!resolved) {
       const reason = err instanceof Error ? err.message.slice(0, 200) : 'Unhandled AI execution failure';
       await rpcRefundJob(jobId, reason);
