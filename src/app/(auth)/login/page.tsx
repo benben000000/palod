@@ -32,7 +32,21 @@ function LoginInner() {
   const isLocalSandbox =
     typeof window !== 'undefined' &&
     (!process.env.NEXT_PUBLIC_SUPABASE_URL ||
-      process.env.NEXT_PUBLIC_SUPABASE_URL.includes('your-project-ref.supabase.co'));
+      process.env.NEXT_PUBLIC_SUPABASE_URL.includes('your-project-ref.supabase.co') ||
+      !(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY));
+
+  async function resolvePostAuthRoute(): Promise<string> {
+    try {
+      const profileRes = await fetch('/api/profile', { cache: 'no-store' });
+      if (profileRes.ok) {
+        const profileData = (await profileRes.json()) as { profile?: unknown };
+        return profileData.profile ? nextPath : '/onboarding';
+      }
+    } catch {
+      // Fallback to onboarding if profile lookup fails
+    }
+    return '/onboarding';
+  }
 
   async function handleSignIn(e: React.FormEvent) {
     e.preventDefault();
@@ -54,14 +68,39 @@ function LoginInner() {
       }
 
       const supabase = createSupabaseBrowserClient();
-      const { error: authErr } = await supabase.auth.signInWithOtp({
+      const { error: authErr } = await supabase.auth.signInWithPassword({
         email,
+        password,
+      });
+      if (authErr) throw authErr;
+      const dest = await resolvePostAuthRoute();
+      router.push(dest);
+      router.refresh();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Unable to sign in.');
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function handleMagicLink() {
+    if (!email.trim()) {
+      setError('Enter your email address first.');
+      return;
+    }
+    setLoading(true);
+    setError(null);
+    setMessage(null);
+    try {
+      const supabase = createSupabaseBrowserClient();
+      const { error: authErr } = await supabase.auth.signInWithOtp({
+        email: email.trim(),
         options: { emailRedirectTo: `${window.location.origin}/auth/callback` },
       });
       if (authErr) throw authErr;
       setMessage('Magic login link sent! Check your email inbox.');
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Unable to sign in.');
+      setError(err instanceof Error ? err.message : 'Unable to send magic link.');
     } finally {
       setLoading(false);
     }
@@ -73,20 +112,44 @@ function LoginInner() {
     setError(null);
     setMessage(null);
     try {
-      const res = await fetch('/api/auth/sandbox-login', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          mode: 'signup',
-          email,
-          password,
-          full_name: fullName.trim() || undefined,
-        }),
+      if (isLocalSandbox) {
+        const res = await fetch('/api/auth/sandbox-login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            mode: 'signup',
+            email,
+            password,
+            full_name: fullName.trim() || undefined,
+          }),
+        });
+        const data = (await res.json()) as { has_profile?: boolean; error?: { message?: string } };
+        if (!res.ok) throw new Error(data.error?.message || 'Account creation failed');
+        router.push(data.has_profile ? nextPath : '/onboarding');
+        router.refresh();
+        return;
+      }
+
+      const supabase = createSupabaseBrowserClient();
+      const { data: signUpData, error: signUpErr } = await supabase.auth.signUp({
+        email,
+        password,
+        options: {
+          data: { full_name: fullName.trim() || undefined },
+          emailRedirectTo: `${window.location.origin}/auth/callback`,
+        },
       });
-      const data = (await res.json()) as { has_profile?: boolean; error?: { message?: string } };
-      if (!res.ok) throw new Error(data.error?.message || 'Account creation failed');
-      router.push(data.has_profile ? nextPath : '/onboarding');
-      router.refresh();
+      if (signUpErr) throw signUpErr;
+
+      if (signUpData.session) {
+        const dest = await resolvePostAuthRoute();
+        router.push(dest);
+        router.refresh();
+        return;
+      }
+
+      setMessage('Account created! Check your email inbox to confirm your address, then sign in.');
+      setLoading(false);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Unable to create account.');
       setLoading(false);
@@ -94,6 +157,10 @@ function LoginInner() {
   }
 
   async function handleDemoEnter() {
+    if (!isLocalSandbox) {
+      router.push('/demo/try');
+      return;
+    }
     setLoading(true);
     setError(null);
     try {
@@ -156,24 +223,34 @@ function LoginInner() {
                     data-testid="signin-email-input"
                   />
                 </div>
-                {isLocalSandbox && (
-                  <div className="space-y-1.5">
-                    <Label htmlFor="signin-password">Password</Label>
-                    <Input
-                      id="signin-password"
-                      type="password"
-                      placeholder="••••••"
-                      value={password}
-                      onChange={(e) => setPassword(e.target.value)}
-                      required
-                      data-testid="signin-password-input"
-                    />
-                  </div>
-                )}
+                <div className="space-y-1.5">
+                  <Label htmlFor="signin-password">Password</Label>
+                  <Input
+                    id="signin-password"
+                    type="password"
+                    placeholder="••••••"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    required
+                    data-testid="signin-password-input"
+                  />
+                </div>
                 <Button type="submit" className="w-full" disabled={loading} data-testid="signin-submit-btn">
                   {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Lock className="h-4 w-4" />}
-                  {isLocalSandbox ? 'Sign In' : 'Send Login Link'}
+                  Sign In
                 </Button>
+                {!isLocalSandbox && (
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    className="w-full text-xs text-[#52627A]"
+                    onClick={handleMagicLink}
+                    disabled={loading}
+                    data-testid="signin-magic-link-btn"
+                  >
+                    Send magic login link instead
+                  </Button>
+                )}
               </form>
             </TabsContent>
 

@@ -104,6 +104,16 @@ export default function DashboardHomePage() {
   }, []);
 
   async function handleLandingDemo() {
+    const isLocalSandbox =
+      !process.env.NEXT_PUBLIC_SUPABASE_URL ||
+      process.env.NEXT_PUBLIC_SUPABASE_URL.includes('your-project-ref.supabase.co') ||
+      !(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY);
+
+    if (!isLocalSandbox) {
+      router.push('/demo/try');
+      return;
+    }
+
     setDemoLoading(true);
     try {
       const res = await fetch('/api/auth/sandbox-login', {
